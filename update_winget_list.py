@@ -13,9 +13,12 @@ import argparse
 import csv
 import json
 import re
+import shutil
 import sqlite3
 import sys
 import tempfile
+import time
+import urllib.error
 import urllib.request
 import zipfile
 
@@ -46,10 +49,26 @@ def is_nightly_canary(pid: str, version) -> bool:
     return False
 
 
+USER_AGENT = "focus-apps-version/1.0 (winget package list)"
+
+
 def fetch_index(cache: str) -> sqlite3.Connection:
     """Download source.msix and extract the SQLite index to a local file."""
     print("Downloading", SOURCE_URL)
-    urllib.request.urlretrieve(SOURCE_URL, cache + ".msix")
+    last_error = None
+    for attempt in range(3):
+        try:
+            request = urllib.request.Request(SOURCE_URL, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(request, timeout=120) as response, \
+                    open(cache + ".msix", "wb") as out_file:
+                shutil.copyfileobj(response, out_file)
+            break
+        except OSError as error:   # network or HTTP errors
+            last_error = error
+            print(f"Attempt {attempt + 1} failed:", error)
+            time.sleep(5 * (attempt + 1))
+    else:
+        raise SystemExit("Download failed after 3 attempts: " + str(last_error))
     with zipfile.ZipFile(cache + ".msix") as zf:
         data = zf.read("Public/index.db")
     with open(cache, "wb") as f:
