@@ -7,4 +7,10 @@ Export a simple Table (overview) of winget Applications, good for version tracki
 <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/a9ae870d-d80e-40d3-bedb-38c9a73d397f" />
 
 ## Job Runs (should run)
-MO / MI / FR um 11:23 (UTC)
+MO / MI / FR um 10:23 UTC (= 12:23 MEZ, Winterzeit; im Sommer = 11:23 MEZ)
+
+## License
+
+| License | focus-apps-version |
+| :--- | :---: |
+| [GPL-3.0](LICENSE) (copyleft) — derivatives must stay open source.<br><br>Copyright (C) 2026 dneuhaus76 | |
