@@ -10,17 +10,22 @@ permissions:
 
 jobs:
   run-script:
-    runs-on: windows-latest
-    timeout-minutes: 120
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v6
 
-      - name: Run Update-WingetPackageList
-        shell: pwsh
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run update_winget_list.py
         run: |
-          ./Update-WingetPackageList.ps1
+          mkdir -p winget-db
+          python3 update_winget_list.py --out winget-db/AllWingetPackages.csv
 
       - name: Create or Update Release
         uses: softprops/action-gh-release@v2
