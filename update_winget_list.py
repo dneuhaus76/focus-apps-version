@@ -18,7 +18,6 @@ import sqlite3
 import sys
 import tempfile
 import time
-import urllib.error
 import urllib.request
 import zipfile
 
@@ -37,7 +36,7 @@ def version_key(version: str):
     return (-pre, nums)
 
 
-def is_nightly_canary(pid: str, version) -> bool:
+def is_nightly_canary(pid: str, version: str) -> bool:
     """True for nightly/canary channel packages."""
     if re.search(r"\.(nightly|canary)(\.\w+)*$", pid, re.IGNORECASE):
         return True   # e.g. .Nightly, .Canary.arm64
