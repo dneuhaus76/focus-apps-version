@@ -1,4 +1,7 @@
 # Purpose
+
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
+
 Export a simple Table (overview) of winget Applications, good for version tracking
 <img width="1598" height="463" alt="image" src="https://github.com/user-attachments/assets/7f7ba9d0-73e2-4187-8b5b-85a9d3038da1" />
 
