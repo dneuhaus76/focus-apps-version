@@ -14,7 +14,7 @@
   {
     "Name": "scafld",
     "Id": "0state.scafld",
-    "Version": "2.5.13",
+    "Version": "2.5.15",
     "Source": "winget"
   },
   {
@@ -44,7 +44,7 @@
   {
     "Name": "DBFlux",
     "Id": "0xErwin1.DBFlux",
-    "Version": "0.12.1",
+    "Version": "0.13.0",
     "Source": "winget"
   },
   {
@@ -92,7 +92,7 @@
   {
     "Name": "123云盘",
     "Id": "123.123pan",
-    "Version": "3.3.5.0",
+    "Version": "3.3.6.0",
     "Source": "winget"
   },
   {
@@ -170,7 +170,7 @@
   {
     "Name": "Viff",
     "Id": "1lck.Viff",
-    "Version": "v0.4.13",
+    "Version": "v0.4.14",
     "Source": "winget"
   },
   {
@@ -246,6 +246,12 @@
     "Source": "winget"
   },
   {
+    "Name": "ClipToast",
+    "Id": "2harshpandey.ClipToast",
+    "Version": "1.1.6",
+    "Source": "winget"
+  },
+  {
     "Name": "Pi-Wm",
     "Id": "333-wg.Pi-Wm",
     "Version": "0.1.30",
@@ -290,7 +296,7 @@
   {
     "Name": "360 极速浏览器X",
     "Id": "360.360Chrome.X",
-    "Version": "23.1.1312.64",
+    "Version": "23.1.1341.64",
     "Source": "winget"
   },
   {
@@ -392,7 +398,7 @@
   {
     "Name": "ncmm",
     "Id": "3899.ncmm",
-    "Version": "1.3.2",
+    "Version": "1.3.3",
     "Source": "winget"
   },
   {
@@ -566,7 +572,7 @@
   {
     "Name": "Panda",
     "Id": "7788dev.Panda",
-    "Version": "1.2.17",
+    "Version": "1.2.19",
     "Source": "winget"
   },
   {
@@ -578,13 +584,13 @@
   {
     "Name": "Effie",
     "Id": "7S2P.Effie",
-    "Version": "7.5.3",
+    "Version": "7.6.1",
     "Source": "winget"
   },
   {
     "Name": "Effie",
     "Id": "7S2P.Effie.CN",
-    "Version": "7.5.3",
+    "Version": "7.6.1",
     "Source": "winget"
   },
   {
@@ -1212,6 +1218,12 @@
     "Source": "winget"
   },
   {
+    "Name": "PowerMouse",
+    "Id": "AGSoto.PowerMouse",
+    "Version": "1.0.0",
+    "Source": "winget"
+  },
+  {
     "Name": "Timeline Timer",
     "Id": "AGSoto.TimelineTimer",
     "Version": "0.1.1",
@@ -1346,7 +1358,7 @@
   {
     "Name": "TriEdit",
     "Id": "AIONS.TriEdit",
-    "Version": "1.3.30",
+    "Version": "1.3.34",
     "Source": "winget"
   },
   {
@@ -1514,7 +1526,7 @@
   {
     "Name": "Lemonade Server",
     "Id": "AMD.LemonadeServer",
-    "Version": "2026.51.5",
+    "Version": "2026.52.0",
     "Source": "winget"
   },
   {
@@ -1803,6 +1815,12 @@
     "Name": "AwaCut",
     "Id": "AYAMIM.AwaCut",
     "Version": "1.0.8",
+    "Source": "winget"
+  },
+  {
+    "Name": "Pane-Aafff623",
+    "Id": "Aafff623.Pane",
+    "Version": "0.13.8",
     "Source": "winget"
   },
   {
@@ -2180,7 +2198,7 @@
   {
     "Name": "Taskeract",
     "Id": "Acqusys.Taskeract",
-    "Version": "2.3.14",
+    "Version": "3.0.0",
     "Source": "winget"
   },
   {
@@ -2252,7 +2270,7 @@
   {
     "Name": "ActivityWatch (Tauri)",
     "Id": "ActivityWatch.ActivityWatch.Tauri",
-    "Version": "0.14.1",
+    "Version": "0.14.5",
     "Source": "winget"
   },
   {
@@ -2312,7 +2330,7 @@
   {
     "Name": "AdGuard VPN Beta",
     "Id": "AdGuard.AdGuardVPN.Beta",
-    "Version": "2.11.2394.0",
+    "Version": "2.11.2397.0",
     "Source": "winget"
   },
   {
@@ -2403,6 +2421,12 @@
     "Name": "MediaMango",
     "Id": "AdiDusi.MediaMango",
     "Version": "1.1.10",
+    "Source": "winget"
+  },
+  {
+    "Name": "HyperVoice",
+    "Id": "Adlistic.HyperVoice",
+    "Version": "0.6.29",
     "Source": "winget"
   },
   {
@@ -2618,7 +2642,7 @@
   {
     "Name": "MuseLink",
     "Id": "Aenvo.MuseLink",
-    "Version": "0.7.2",
+    "Version": "0.7.3",
     "Source": "winget"
   },
   {
@@ -2630,7 +2654,7 @@
   {
     "Name": "AetherSDR",
     "Id": "AetherSDR.AetherSDR",
-    "Version": "26.12.3",
+    "Version": "26.12.4",
     "Source": "winget"
   },
   {
@@ -2648,7 +2672,7 @@
   {
     "Name": "ZestSSH",
     "Id": "AffluentLabs.ZestSSH",
-    "Version": "6.1.0",
+    "Version": "6.1.1",
     "Source": "winget"
   },
   {
@@ -2672,7 +2696,7 @@
   {
     "Name": "AgentClash",
     "Id": "AgentClash.AgentClash",
-    "Version": "3.1.1",
+    "Version": "3.1.2",
     "Source": "winget"
   },
   {
@@ -2768,7 +2792,7 @@
   {
     "Name": "Optiscaler Client",
     "Id": "Agustinm28.OptiscalerClient",
-    "Version": "1.0.6.1",
+    "Version": "1.1.0",
     "Source": "winget"
   },
   {
@@ -2810,7 +2834,7 @@
   {
     "Name": "ClipType",
     "Id": "AhmedSamy.ClipType",
-    "Version": "3.0.0",
+    "Version": "3.0.1",
     "Source": "winget"
   },
   {
@@ -2822,7 +2846,7 @@
   {
     "Name": "PureLink",
     "Id": "AhmedSamy.PureLink",
-    "Version": "4.0.0",
+    "Version": "4.1.0",
     "Source": "winget"
   },
   {
@@ -3134,7 +3158,7 @@
   {
     "Name": "TuneFree",
     "Id": "AlanBulan.TuneFree",
-    "Version": "1.1.55",
+    "Version": "1.1.56",
     "Source": "winget"
   },
   {
@@ -3404,7 +3428,7 @@
   {
     "Name": "VIIPER",
     "Id": "Alia5.VIIPER",
-    "Version": "0.10.1",
+    "Version": "0.10.2",
     "Source": "winget"
   },
   {
@@ -3416,7 +3440,7 @@
   {
     "Name": "AliMail",
     "Id": "Alibaba.AliMail",
-    "Version": "2.15.2",
+    "Version": "2.17.15",
     "Source": "winget"
   },
   {
@@ -3428,7 +3452,7 @@
   {
     "Name": "Alibaba Cloud CLI",
     "Id": "Alibaba.AlibabaCloudCLI",
-    "Version": "3.7.3",
+    "Version": "3.7.4",
     "Source": "winget"
   },
   {
@@ -3440,7 +3464,7 @@
   {
     "Name": "CosyVoice",
     "Id": "Alibaba.CosyVoice",
-    "Version": "2.8.0",
+    "Version": "2.9.0",
     "Source": "winget"
   },
   {
@@ -3458,7 +3482,7 @@
   {
     "Name": "DingTalk Workspace CLI",
     "Id": "Alibaba.DingTalkWorkspaceCLI",
-    "Version": "1.0.73",
+    "Version": "1.0.74",
     "Source": "winget"
   },
   {
@@ -3500,13 +3524,13 @@
   {
     "Name": "Qoder",
     "Id": "Alibaba.Qoder",
-    "Version": "0.6.11",
+    "Version": "0.6.12",
     "Source": "winget"
   },
   {
     "Name": "Qoder CN",
     "Id": "Alibaba.Qoder.CN",
-    "Version": "0.6.11",
+    "Version": "0.6.12",
     "Source": "winget"
   },
   {
@@ -3518,7 +3542,7 @@
   {
     "Name": "Qoder CN CLI",
     "Id": "Alibaba.QoderCLI.CN",
-    "Version": "1.2.3",
+    "Version": "1.2.5",
     "Source": "winget"
   },
   {
@@ -3536,7 +3560,7 @@
   {
     "Name": "QoderWake",
     "Id": "Alibaba.QoderWake",
-    "Version": "1.3.5",
+    "Version": "1.3.6",
     "Source": "winget"
   },
   {
@@ -3572,7 +3596,7 @@
   {
     "Name": "千问办公",
     "Id": "Alibaba.QwenWork.CN",
-    "Version": "2.9.1",
+    "Version": "2.9.3",
     "Source": "winget"
   },
   {
@@ -3590,7 +3614,7 @@
   {
     "Name": "UC浏览器",
     "Id": "Alibaba.UC",
-    "Version": "1.1.0.23",
+    "Version": "1.1.0.24",
     "Source": "winget"
   },
   {
@@ -4598,13 +4622,13 @@
   {
     "Name": "Atlarix CLI",
     "Id": "AmariahAK.AtlarixCLI",
-    "Version": "15.36.1",
+    "Version": "15.37.0",
     "Source": "winget"
   },
   {
     "Name": "AWS Command Line Interface",
     "Id": "Amazon.AWSCLI",
-    "Version": "2.44.7",
+    "Version": "2.44.8",
     "Source": "winget"
   },
   {
@@ -4796,7 +4820,7 @@
   {
     "Name": "KiroCrew",
     "Id": "Amazon.KiroCrew",
-    "Version": "0.16.1",
+    "Version": "0.17.0",
     "Source": "winget"
   },
   {
@@ -4916,7 +4940,7 @@
   {
     "Name": "GitHub Stars Manager",
     "Id": "AmintaCCCP.GithubStarsManager",
-    "Version": "0.9.4",
+    "Version": "0.9.5",
     "Source": "winget"
   },
   {
@@ -5276,7 +5300,7 @@
   {
     "Name": "AutoLangSwitcher",
     "Id": "AniDavid.AutoLangSwitcher",
-    "Version": "1.6.2",
+    "Version": "1.6.3",
     "Source": "winget"
   },
   {
@@ -5306,7 +5330,7 @@
   {
     "Name": "SimpliPlay",
     "Id": "AnirudhSevugan.SimpliPlay",
-    "Version": "2.3.6.0",
+    "Version": "2.4.0.0",
     "Source": "winget"
   },
   {
@@ -5348,13 +5372,13 @@
   {
     "Name": "AIS",
     "Id": "Anode1.AIS",
-    "Version": "0.3.48",
+    "Version": "0.3.49",
     "Source": "winget"
   },
   {
     "Name": "OpenCode CLI",
     "Id": "Anomaly.OpenCode",
-    "Version": "2.6.5",
+    "Version": "2.6.7",
     "Source": "winget"
   },
   {
@@ -5504,13 +5528,13 @@
   {
     "Name": "Arroxy",
     "Id": "AntonioOrionus.Arroxy",
-    "Version": "1.0.1",
+    "Version": "1.1.0",
     "Source": "winget"
   },
   {
     "Name": "Tad",
     "Id": "AntonyCourtney.Tad",
-    "Version": "0.14.0",
+    "Version": "1.0.0",
     "Source": "winget"
   },
   {
@@ -5564,19 +5588,19 @@
   {
     "Name": "AnyLogic Personal Learning Edition",
     "Id": "AnyLogic.AnyLogic.Personal",
-    "Version": "8.9.10",
+    "Version": "8.9.11",
     "Source": "winget"
   },
   {
     "Name": "AnyLogic Professional",
     "Id": "AnyLogic.AnyLogic.Professional",
-    "Version": "8.9.10",
+    "Version": "8.9.11",
     "Source": "winget"
   },
   {
     "Name": "AnyLogic University",
     "Id": "AnyLogic.AnyLogic.University",
-    "Version": "8.9.10",
+    "Version": "8.9.11",
     "Source": "winget"
   },
   {
@@ -5756,7 +5780,7 @@
   {
     "Name": "AppFlowy",
     "Id": "AppFlowy.AppFlowy",
-    "Version": "0.15.3",
+    "Version": "0.16.0",
     "Source": "winget"
   },
   {
@@ -6152,7 +6176,7 @@
   {
     "Name": "areka (portable)",
     "Id": "Areka.Areka.Portable",
-    "Version": "0.3.0",
+    "Version": "0.4.0",
     "Source": "winget"
   },
   {
@@ -6182,7 +6206,7 @@
   {
     "Name": "Argente Drive Analyzer",
     "Id": "Argente.DriveAnalyzer",
-    "Version": "1.0.2.9",
+    "Version": "1.0.3.0",
     "Source": "winget"
   },
   {
@@ -6266,7 +6290,7 @@
   {
     "Name": "BRUTAL Optimizer",
     "Id": "ArhasIndia.BRUTALOptimizer",
-    "Version": "8.4.0",
+    "Version": "8.8.6",
     "Source": "winget"
   },
   {
@@ -6308,7 +6332,7 @@
   {
     "Name": "Arix CLI",
     "Id": "ArixPHP.CLI",
-    "Version": "0.4.6",
+    "Version": "0.4.8",
     "Source": "winget"
   },
   {
@@ -6470,7 +6494,7 @@
   {
     "Name": "ArtCraft Launcher",
     "Id": "ArtCraft.CraftLauncher",
-    "Version": "0.21.1",
+    "Version": "0.21.2",
     "Source": "winget"
   },
   {
@@ -6512,7 +6536,7 @@
   {
     "Name": "LightCraft",
     "Id": "ArtCraft.LightCraft",
-    "Version": "0.23.0",
+    "Version": "0.24.0",
     "Source": "winget"
   },
   {
@@ -6566,7 +6590,7 @@
   {
     "Name": "marksman",
     "Id": "Artempyanykh.Marksman",
-    "Version": "2026-02-08",
+    "Version": "2026-12-18",
     "Source": "winget"
   },
   {
@@ -6642,6 +6666,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Bunbun",
+    "Id": "AryaSharma.Bunbun",
+    "Version": "0.3.5",
+    "Source": "winget"
+  },
+  {
     "Name": "CsvPeek",
     "Id": "AryanZahir.CsvPeek",
     "Version": "1.0.0",
@@ -6650,7 +6680,7 @@
   {
     "Name": "Token Dashboard",
     "Id": "Arylmera.TokenDashboard",
-    "Version": "5.1.13",
+    "Version": "5.1.14",
     "Source": "winget"
   },
   {
@@ -6848,7 +6878,7 @@
   {
     "Name": "Aster Mail",
     "Id": "AsterPrivacy.AsterMail",
-    "Version": "1.5.3",
+    "Version": "1.5.4",
     "Source": "winget"
   },
   {
@@ -6861,6 +6891,12 @@
     "Name": "Arion",
     "Id": "AstraFoundry.Arion",
     "Version": "0.1.8",
+    "Source": "winget"
+  },
+  {
+    "Name": "Quo",
+    "Id": "AstraLabs.Quo",
+    "Version": "1.8.4",
     "Source": "winget"
   },
   {
@@ -7004,7 +7040,7 @@
   {
     "Name": "AtomCode",
     "Id": "AtomGit.AtomCode",
-    "Version": "5.3.0",
+    "Version": "5.3.1",
     "Source": "winget"
   },
   {
@@ -7362,6 +7398,12 @@
     "Source": "winget"
   },
   {
+    "Name": "AutoDoc",
+    "Id": "AutoDoc.AutoDoc",
+    "Version": "1.3.3",
+    "Source": "winget"
+  },
+  {
     "Name": "GitComet",
     "Id": "AutoExplore.GitComet",
     "Version": "0.3.6",
@@ -7590,6 +7632,18 @@
     "Source": "winget"
   },
   {
+    "Name": "AVE",
+    "Id": "Avarwand.AVE",
+    "Version": "1.7.7.28",
+    "Source": "winget"
+  },
+  {
+    "Name": "AWT",
+    "Id": "Avarwand.AWT",
+    "Version": "1.5.3.29",
+    "Source": "winget"
+  },
+  {
     "Name": "Avatar (JK)",
     "Id": "Avatar.avtr",
     "Version": "1.0.2",
@@ -7676,7 +7730,7 @@
   {
     "Name": "Bitbucket CLI",
     "Id": "AvivSinai.Bitbucket-CLI",
-    "Version": "0.44.0",
+    "Version": "0.45.0",
     "Source": "winget"
   },
   {
@@ -7706,7 +7760,7 @@
   {
     "Name": "MaxLaunchpad",
     "Id": "AwesomeDog.MaxLaunchpad",
-    "Version": "1.1.3",
+    "Version": "1.1.4",
     "Source": "winget"
   },
   {
@@ -7784,7 +7838,7 @@
   {
     "Name": "Axialis IconVectors",
     "Id": "Axialis.IconVectors",
-    "Version": "2.40.0.0",
+    "Version": "2.41.0.0",
     "Source": "winget"
   },
   {
@@ -8246,7 +8300,7 @@
   {
     "Name": "SiYuan",
     "Id": "B3log.SiYuan",
-    "Version": "3.9.0",
+    "Version": "3.9.1",
     "Source": "winget"
   },
   {
@@ -8366,13 +8420,13 @@
   {
     "Name": "filex",
     "Id": "BRFTech.filex",
-    "Version": "0.73.2",
+    "Version": "0.74.2",
     "Source": "winget"
   },
   {
     "Name": "filex",
     "Id": "BRFTech.filex-app",
-    "Version": "0.73.2",
+    "Version": "0.74.2",
     "Source": "winget"
   },
   {
@@ -8492,7 +8546,7 @@
   {
     "Name": "百度网盘",
     "Id": "Baidu.BaiduNetdisk",
-    "Version": "8.11.2",
+    "Version": "8.11.7",
     "Source": "winget"
   },
   {
@@ -8594,7 +8648,7 @@
   {
     "Name": "Weather for Command Palette",
     "Id": "BaldBeardedBuilder.WeatherforCommandPalette",
-    "Version": "1.4.0.0",
+    "Version": "1.4.1.0",
     "Source": "winget"
   },
   {
@@ -8724,6 +8778,12 @@
     "Source": "winget"
   },
   {
+    "Name": "BarSQL",
+    "Id": "Bare7a.BarSQL",
+    "Version": "1.2.8",
+    "Source": "winget"
+  },
+  {
     "Name": "Barracuda SecureEdge Agent",
     "Id": "Barracuda.SecureEdgeAgent",
     "Version": "3.1.2011",
@@ -8822,7 +8882,7 @@
   {
     "Name": "Skrin",
     "Id": "Basswaves.Kinema",
-    "Version": "0.27.0",
+    "Version": "0.27.1",
     "Source": "winget"
   },
   {
@@ -8912,7 +8972,7 @@
   {
     "Name": "BeagleEditor",
     "Id": "BeagleEditor.BeagleEditor",
-    "Version": "26.2.1",
+    "Version": "26.4.3",
     "Source": "winget"
   },
   {
@@ -9944,7 +10004,7 @@
   {
     "Name": "DariChat",
     "Id": "BeyondApp.DariChat",
-    "Version": "3.8.0",
+    "Version": "3.8.4",
     "Source": "winget"
   },
   {
@@ -10112,7 +10172,7 @@
   {
     "Name": "Chatbox",
     "Id": "Bin-Huang.Chatbox",
-    "Version": "1.25.1",
+    "Version": "1.25.2",
     "Source": "winget"
   },
   {
@@ -10122,9 +10182,15 @@
     "Source": "winget"
   },
   {
+    "Name": "Worre",
+    "Id": "Binair.Worre",
+    "Version": "0.9.2142",
+    "Source": "winget"
+  },
+  {
     "Name": "Binance",
     "Id": "BinanceTech.Binance",
-    "Version": "2.1.0",
+    "Version": "2.6.1",
     "Source": "winget"
   },
   {
@@ -10550,7 +10616,7 @@
   {
     "Name": "ParkControl",
     "Id": "BitSum.ParkControl",
-    "Version": "6.0.2.30",
+    "Version": "6.1.0.12",
     "Source": "winget"
   },
   {
@@ -10562,7 +10628,7 @@
   {
     "Name": "Process Lasso (Beta)",
     "Id": "BitSum.ProcessLasso.Beta",
-    "Version": "19.3.0.35",
+    "Version": "19.3.0.51",
     "Source": "winget"
   },
   {
@@ -10610,7 +10676,7 @@
   {
     "Name": "FerrumPix",
     "Id": "Bitpainter75.FerrumPix",
-    "Version": "1.0.4-1",
+    "Version": "1.0.5-1",
     "Source": "winget"
   },
   {
@@ -10694,7 +10760,7 @@
   {
     "Name": "agent-lsp",
     "Id": "BlackwellSystems.agent-lsp",
-    "Version": "0.30.0",
+    "Version": "0.30.1",
     "Source": "winget"
   },
   {
@@ -10716,6 +10782,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Blame",
+    "Id": "Blame.Blame",
+    "Version": "1.3.5",
+    "Source": "winget"
+  },
+  {
     "Name": "Gersemi",
     "Id": "BlankSpruce.Gersemi",
     "Version": "0.27.2",
@@ -10724,7 +10796,7 @@
   {
     "Name": "Fluent Search",
     "Id": "BlastApps.FluentSearch",
-    "Version": "1.0.1.4",
+    "Version": "1.5.0.14",
     "Source": "winget"
   },
   {
@@ -10986,6 +11058,12 @@
     "Source": "winget"
   },
   {
+    "Name": "MntWatch",
+    "Id": "BoazCohenJ.MntWatch",
+    "Version": "1.0.2",
+    "Source": "winget"
+  },
+  {
     "Name": "OutageLog",
     "Id": "BoazCohenJ.OutageLog",
     "Version": "1.0.0",
@@ -11168,7 +11246,7 @@
   {
     "Name": "boardmix",
     "Id": "Bosyun.BoardMix.CN",
-    "Version": "1.8.5",
+    "Version": "1.9.0",
     "Source": "winget"
   },
   {
@@ -11306,7 +11384,7 @@
   {
     "Name": "Brave Beta",
     "Id": "Brave.Brave.Beta",
-    "Version": "160.1.103.53",
+    "Version": "160.1.103.55",
     "Source": "winget"
   },
   {
@@ -11684,7 +11762,7 @@
   {
     "Name": "BrowserClaw Server",
     "Id": "BrowserOS.BrowserClawServer",
-    "Version": "0.0.107",
+    "Version": "0.0.116",
     "Source": "winget"
   },
   {
@@ -11696,7 +11774,7 @@
   {
     "Name": "BrowserOS neo",
     "Id": "BrowserOS.BrowserOS.Neo",
-    "Version": "155.0.8318.26",
+    "Version": "158.0.8128.18",
     "Source": "winget"
   },
   {
@@ -12020,19 +12098,19 @@
   {
     "Name": "BuildIso",
     "Id": "BuildIso.BuildIso",
-    "Version": "2027.2",
+    "Version": "2027.3",
     "Source": "winget"
   },
   {
     "Name": "Builder.io",
     "Id": "BuilderIO.BuilderIO",
-    "Version": "0.6.7.0",
+    "Version": "0.6.8.0",
     "Source": "winget"
   },
   {
     "Name": "Buildkite Agent",
     "Id": "Buildkite.Agent",
-    "Version": "4.24.0",
+    "Version": "4.25.0",
     "Source": "winget"
   },
   {
@@ -12056,7 +12134,7 @@
   {
     "Name": "Winslop",
     "Id": "Builtbybel.Winslop",
-    "Version": "26.04.04",
+    "Version": "26.06.02",
     "Source": "winget"
   },
   {
@@ -12206,7 +12284,7 @@
   {
     "Name": "Coze",
     "Id": "ByteDance.Coze",
-    "Version": "1.1.54",
+    "Version": "1.1.55",
     "Source": "winget"
   },
   {
@@ -12230,7 +12308,7 @@
   {
     "Name": "豆包输入法",
     "Id": "ByteDance.DoubaoInputMethod",
-    "Version": "1.2.1.9",
+    "Version": "1.2.1.12",
     "Source": "winget"
   },
   {
@@ -12314,7 +12392,7 @@
   {
     "Name": "Lark CLI",
     "Id": "ByteDance.LarkCLI",
-    "Version": "1.0.101",
+    "Version": "1.0.102",
     "Source": "winget"
   },
   {
@@ -12338,7 +12416,7 @@
   {
     "Name": "直播伴侣",
     "Id": "ByteDance.StreamingTool",
-    "Version": "13.5.4",
+    "Version": "13.6.2",
     "Source": "winget"
   },
   {
@@ -12356,7 +12434,7 @@
   {
     "Name": "Trae CN",
     "Id": "ByteDance.Trae.CN",
-    "Version": "3.4.42",
+    "Version": "3.4.44",
     "Source": "winget"
   },
   {
@@ -12410,7 +12488,7 @@
   {
     "Name": "CodexHost",
     "Id": "BytePioneer-AI.CodexHost",
-    "Version": "0.56.1",
+    "Version": "0.61.0",
     "Source": "winget"
   },
   {
@@ -12590,7 +12668,7 @@
   {
     "Name": "CEmu",
     "Id": "CE-Programming.CEmu",
-    "Version": "2.0",
+    "Version": "3.0.2",
     "Source": "winget"
   },
   {
@@ -12674,7 +12752,7 @@
   {
     "Name": "BiliSail",
     "Id": "CKopoer.BiliSail",
-    "Version": "1.3.4001",
+    "Version": "1.3.4002",
     "Source": "winget"
   },
   {
@@ -12896,7 +12974,7 @@
   {
     "Name": "Diffoniq",
     "Id": "CSitteSoftwaretechnik.Diffoniq",
-    "Version": "2.8.0",
+    "Version": "2.8.1",
     "Source": "winget"
   },
   {
@@ -13064,7 +13142,13 @@
   {
     "Name": "CanhCutTeam Launcher",
     "Id": "CanhCutTeam.CanhCutTeamLauncher",
-    "Version": "7.4.9",
+    "Version": "7.5.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "Sorrel",
+    "Id": "Caniko.Sorrel",
+    "Version": "0.4.0",
     "Source": "winget"
   },
   {
@@ -13224,6 +13308,12 @@
     "Source": "winget"
   },
   {
+    "Name": "C.A.R.S. Control",
+    "Id": "CarCar08.CarsControl",
+    "Version": "1.0.0",
+    "Source": "winget"
+  },
+  {
     "Name": "Carbide Create",
     "Id": "Carbide3D.CarbideCreate",
     "Version": "8.0",
@@ -13296,6 +13386,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Claudagotchi",
+    "Id": "CarlosDarko.Claudagotchi",
+    "Version": "0.5.10",
+    "Source": "winget"
+  },
+  {
     "Name": "HexWalk",
     "Id": "Carmix.HexWalk",
     "Version": "2.2.1",
@@ -13358,7 +13454,7 @@
   {
     "Name": "Mago",
     "Id": "CarthageSoftware.Mago",
-    "Version": "1.68.0",
+    "Version": "1.69.1",
     "Source": "winget"
   },
   {
@@ -13382,7 +13478,7 @@
   {
     "Name": "CassetteCat",
     "Id": "CassetteCat.CassetteCat",
-    "Version": "1.2.1",
+    "Version": "1.3.0",
     "Source": "winget"
   },
   {
@@ -13682,7 +13778,7 @@
   {
     "Name": "Certyneo Reader",
     "Id": "Certyneo.Reader",
-    "Version": "1.11.3",
+    "Version": "1.11.4",
     "Source": "winget"
   },
   {
@@ -13712,7 +13808,7 @@
   {
     "Name": "BongoCat Todo",
     "Id": "ChHsiching.BongoCatTodo",
-    "Version": "1.4.0",
+    "Version": "1.5.0",
     "Source": "winget"
   },
   {
@@ -14030,7 +14126,7 @@
   {
     "Name": "chiavdf",
     "Id": "Chia.chiavdf",
-    "Version": "1.2.6",
+    "Version": "1.2.7",
     "Source": "winget"
   },
   {
@@ -14054,7 +14150,7 @@
   {
     "Name": "Lamina",
     "Id": "Chill-Astro.Lamina",
-    "Version": "11.28000.21.0",
+    "Version": "11.28000.22.0",
     "Source": "winget"
   },
   {
@@ -14090,7 +14186,7 @@
   {
     "Name": "Spice",
     "Id": "ChilliBits.Spice",
-    "Version": "0.31.2",
+    "Version": "0.31.3",
     "Source": "winget"
   },
   {
@@ -14468,7 +14564,7 @@
   {
     "Name": "etchy",
     "Id": "Cimos.etchy",
-    "Version": "0.1.2",
+    "Version": "0.5.1",
     "Source": "winget"
   },
   {
@@ -14480,13 +14576,13 @@
   {
     "Name": "Cindy",
     "Id": "Cindy.Cindy",
-    "Version": "0.1.202",
+    "Version": "0.1.206",
     "Source": "winget"
   },
   {
     "Name": "Cindy",
     "Id": "Cindy.Cindy.CN",
-    "Version": "0.1.202",
+    "Version": "0.1.206",
     "Source": "winget"
   },
   {
@@ -14642,13 +14738,13 @@
   {
     "Name": "ego (lite)",
     "Id": "CitroLabs.EgoLite",
-    "Version": "0.6.5.39",
+    "Version": "0.6.6.28",
     "Source": "winget"
   },
   {
     "Name": "ArcThumb",
     "Id": "CitrusSoda.ArcThumb",
-    "Version": "0.13.0",
+    "Version": "0.14.0",
     "Source": "winget"
   },
   {
@@ -14816,7 +14912,7 @@
   {
     "Name": "bottom",
     "Id": "Clement.bottom",
-    "Version": "0.15.0",
+    "Version": "0.16.0",
     "Source": "winget"
   },
   {
@@ -14840,7 +14936,7 @@
   {
     "Name": "CleverCoder",
     "Id": "CleverCat.CleverCoder",
-    "Version": "1.7.2085",
+    "Version": "1.7.3001",
     "Source": "winget"
   },
   {
@@ -15080,7 +15176,7 @@
   {
     "Name": "CloudTalk Phone",
     "Id": "CloudTalk.Phone",
-    "Version": "6.1.2",
+    "Version": "6.2.0",
     "Source": "winget"
   },
   {
@@ -15122,7 +15218,13 @@
   {
     "Name": "AI 帳號管理工具",
     "Id": "CloudyWing.AiAccountManager",
-    "Version": "0.6.0",
+    "Version": "1.0.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "Legato",
+    "Id": "Clovis500c.Legato",
+    "Version": "1.1.681",
     "Source": "winget"
   },
   {
@@ -15306,6 +15408,12 @@
     "Source": "winget"
   },
   {
+    "Name": "The Tube Desktop",
+    "Id": "CodeManMike.TheTubeDesktop",
+    "Version": "1.0.1",
+    "Source": "winget"
+  },
+  {
     "Name": "MagicBox",
     "Id": "CodeMiracle.MagicBox",
     "Version": "1.1.1",
@@ -15344,7 +15452,7 @@
   {
     "Name": "Turbo Studio",
     "Id": "CodeSystems.TurboStudio",
-    "Version": "26.4.4.515",
+    "Version": "26.12.3.1446",
     "Source": "winget"
   },
   {
@@ -15446,7 +15554,7 @@
   {
     "Name": "海龟编辑器 2.0",
     "Id": "Codemao.TurtleEditor.2",
-    "Version": "2.7.6",
+    "Version": "2.7.12",
     "Source": "winget"
   },
   {
@@ -15626,13 +15734,13 @@
   {
     "Name": "Devin CLI",
     "Id": "CognitionAI.DevinCLI",
-    "Version": "3000.18.2",
+    "Version": "3000.18.13",
     "Source": "winget"
   },
   {
     "Name": "Devin",
     "Id": "CognitionAI.DevinDesktop",
-    "Version": "3.18.2",
+    "Version": "3.18.13",
     "Source": "winget"
   },
   {
@@ -15656,7 +15764,7 @@
   {
     "Name": "Cojudge",
     "Id": "Cojudge.Cojudge",
-    "Version": "0.16.1",
+    "Version": "0.16.4",
     "Source": "winget"
   },
   {
@@ -15824,7 +15932,7 @@
   {
     "Name": "ComfyUI",
     "Id": "Comfy.ComfyUI-Desktop",
-    "Version": "1.3.0",
+    "Version": "1.4.0",
     "Source": "winget"
   },
   {
@@ -15890,7 +15998,7 @@
   {
     "Name": "MAX",
     "Id": "CommunicationPlatform.MAX",
-    "Version": "26.45.1",
+    "Version": "26.46.0",
     "Source": "winget"
   },
   {
@@ -16070,7 +16178,7 @@
   {
     "Name": "PodmanTUI",
     "Id": "Containers.PodmanTUI",
-    "Version": "2.0.0",
+    "Version": "2.1.0",
     "Source": "winget"
   },
   {
@@ -16082,7 +16190,7 @@
   {
     "Name": "Contenta Converter PREMIUM",
     "Id": "ContentaSoft.ContentaConverter",
-    "Version": "9.3.4",
+    "Version": "9.3.5",
     "Source": "winget"
   },
   {
@@ -16178,7 +16286,7 @@
   {
     "Name": "Nomi",
     "Id": "Cookieboty.Nomi",
-    "Version": "2.6.7",
+    "Version": "2.6.10",
     "Source": "winget"
   },
   {
@@ -16191,6 +16299,12 @@
     "Name": "CoolDesk",
     "Id": "CoolDesk.CoolDesk",
     "Version": "2.0.22",
+    "Source": "winget"
+  },
+  {
+    "Name": "Electrik",
+    "Id": "Coolbreeze88.Electrik",
+    "Version": "0.1.0",
     "Source": "winget"
   },
   {
@@ -16544,7 +16658,7 @@
   {
     "Name": "CLI",
     "Id": "Cosine.CLI",
-    "Version": "2.0.39",
+    "Version": "2.0.40",
     "Source": "winget"
   },
   {
@@ -16670,7 +16784,7 @@
   {
     "Name": "Craftimon Studio",
     "Id": "CraftimonStudio.CraftimonStudio",
-    "Version": "0.1.34",
+    "Version": "0.1.35",
     "Source": "winget"
   },
   {
@@ -16700,7 +16814,7 @@
   {
     "Name": "MyTerminal",
     "Id": "CrazyFigure.MyTerminal",
-    "Version": "1.1.2",
+    "Version": "1.1.5",
     "Source": "winget"
   },
   {
@@ -16724,7 +16838,7 @@
   {
     "Name": "Harbor",
     "Id": "CrazyRabbit.Harbor",
-    "Version": "0.9.246",
+    "Version": "0.9.247",
     "Source": "winget"
   },
   {
@@ -16970,7 +17084,7 @@
   {
     "Name": "Jellyfin VLC Bridge",
     "Id": "CrySer66.JellyfinVlcBridge",
-    "Version": "1.21.0",
+    "Version": "1.24.1",
     "Source": "winget"
   },
   {
@@ -17018,43 +17132,43 @@
   {
     "Name": "CrystalDiskInfo",
     "Id": "CrystalDewWorld.CrystalDiskInfo",
-    "Version": "9.9.5",
+    "Version": "9.9.6",
     "Source": "winget"
   },
   {
     "Name": "CrystalDiskInfo Aoi Edition",
     "Id": "CrystalDewWorld.CrystalDiskInfo.AoiEdition",
-    "Version": "9.9.5",
+    "Version": "9.9.6",
     "Source": "winget"
   },
   {
     "Name": "CrystalDiskInfo Kurei Kei Edition",
     "Id": "CrystalDewWorld.CrystalDiskInfo.KureiKeiEdition",
-    "Version": "9.9.5",
+    "Version": "9.9.6",
     "Source": "winget"
   },
   {
     "Name": "CrystalDiskInfo Shizuku Edition",
     "Id": "CrystalDewWorld.CrystalDiskInfo.ShizukuEdition",
-    "Version": "9.9.5",
+    "Version": "9.9.6",
     "Source": "winget"
   },
   {
     "Name": "CrystalDiskMark",
     "Id": "CrystalDewWorld.CrystalDiskMark",
-    "Version": "9.0.3",
+    "Version": "9.0.4",
     "Source": "winget"
   },
   {
     "Name": "CrystalDiskMark Aoi Edition",
     "Id": "CrystalDewWorld.CrystalDiskMark.AoiEdition",
-    "Version": "9.0.3",
+    "Version": "9.0.4",
     "Source": "winget"
   },
   {
     "Name": "CrystalDiskMark Shizuku Edition",
     "Id": "CrystalDewWorld.CrystalDiskMark.ShizukuEdition",
-    "Version": "9.0.3",
+    "Version": "9.0.4",
     "Source": "winget"
   },
   {
@@ -17222,7 +17336,7 @@
   {
     "Name": "CuteCut Pro",
     "Id": "CuteCutPro.CuteCutPro",
-    "Version": "2.5.8",
+    "Version": "2.6.6",
     "Source": "winget"
   },
   {
@@ -17240,7 +17354,7 @@
   {
     "Name": "Cwdio File Manager",
     "Id": "Cwdio.CwdioFileManager",
-    "Version": "0.1.10",
+    "Version": "0.1.12",
     "Source": "winget"
   },
   {
@@ -17354,7 +17468,7 @@
   {
     "Name": "CycloneDX Generator (cdxgen)",
     "Id": "CycloneDX.cdxgen",
-    "Version": "13.11.0",
+    "Version": "13.12.0",
     "Source": "winget"
   },
   {
@@ -17372,7 +17486,7 @@
   {
     "Name": "Agent Console",
     "Id": "CylCastillo.AgentConsole",
-    "Version": "0.105.0",
+    "Version": "0.106.0",
     "Source": "winget"
   },
   {
@@ -17504,7 +17618,7 @@
   {
     "Name": "Simple Markdown Viewer",
     "Id": "DABWorx.SimpleMarkdownViewer",
-    "Version": "1.7.3",
+    "Version": "1.7.4",
     "Source": "winget"
   },
   {
@@ -17552,7 +17666,7 @@
   {
     "Name": "DBase Video & Music Downloader",
     "Id": "DBaseInRs.Downloader",
-    "Version": "1.0.15",
+    "Version": "1.0.16",
     "Source": "winget"
   },
   {
@@ -17714,7 +17828,7 @@
   {
     "Name": "Pinky",
     "Id": "DIYgod.Pinky",
-    "Version": "2026.1223.9",
+    "Version": "2026.1225.4",
     "Source": "winget"
   },
   {
@@ -17984,7 +18098,7 @@
   {
     "Name": "N Air 実験版",
     "Id": "DWANGO.NAIR.experimental",
-    "Version": "1.1.20261202-unstable.1",
+    "Version": "1.1.20261223-unstable.1",
     "Source": "winget"
   },
   {
@@ -18080,7 +18194,7 @@
   {
     "Name": "WinRemap",
     "Id": "DaikiSuganuma.WinRemap",
-    "Version": "1.0.1",
+    "Version": "2.1.0",
     "Source": "winget"
   },
   {
@@ -18204,6 +18318,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Shoal",
+    "Id": "Dangalcan.Shoal",
+    "Version": "0.10.0",
+    "Source": "winget"
+  },
+  {
     "Name": "小旺AI截图",
     "Id": "Dangbei.XiaowangScreenshot",
     "Version": "1.3.5",
@@ -18312,6 +18432,12 @@
     "Source": "winget"
   },
   {
+    "Name": "MCP Hotplug",
+    "Id": "Darek3399.MCPHotplug",
+    "Version": "0.9.89",
+    "Source": "winget"
+  },
+  {
     "Name": "APRSNET Desktop",
     "Id": "DarenLoxley.APRS-Client",
     "Version": "1.3.18",
@@ -18339,6 +18465,12 @@
     "Name": "Playlist Flow",
     "Id": "DarkRelay.PlaylistFlow",
     "Version": "1.0.2",
+    "Source": "winget"
+  },
+  {
+    "Name": "Pushback",
+    "Id": "Darkace01.Pushback",
+    "Version": "0.3.0",
     "Source": "winget"
   },
   {
@@ -18440,7 +18572,7 @@
   {
     "Name": "fairyfly",
     "Id": "DataZoo.fairyfly",
-    "Version": "2026.10.25.2",
+    "Version": "2026.12.23",
     "Source": "winget"
   },
   {
@@ -18488,7 +18620,7 @@
   {
     "Name": "Dataflare",
     "Id": "Dataflare.Dataflare",
-    "Version": "3.2.6",
+    "Version": "3.2.9",
     "Source": "winget"
   },
   {
@@ -18570,6 +18702,18 @@
     "Source": "winget"
   },
   {
+    "Name": "Netpals",
+    "Id": "DaveEuson.Netpals",
+    "Version": "0.3.2",
+    "Source": "winget"
+  },
+  {
+    "Name": "RigMatch",
+    "Id": "DaveEuson.RigMatch",
+    "Version": "0.11.2",
+    "Source": "winget"
+  },
+  {
     "Name": "Silo",
     "Id": "DaveWeaver.Silo",
     "Version": "0.82.0",
@@ -18584,7 +18728,7 @@
   {
     "Name": "Termpolis",
     "Id": "DavidEngelhart.Termpolis",
-    "Version": "1.66.2",
+    "Version": "1.66.3",
     "Source": "winget"
   },
   {
@@ -18632,7 +18776,7 @@
   {
     "Name": "Cloudroom",
     "Id": "DavidOndrej.Cloudroom",
-    "Version": "217.0.0",
+    "Version": "221.0.0",
     "Source": "winget"
   },
   {
@@ -18710,7 +18854,7 @@
   {
     "Name": "PecoFence",
     "Id": "DayuanJiang.PecoFence",
-    "Version": "0.5.6",
+    "Version": "0.5.7",
     "Source": "winget"
   },
   {
@@ -18722,7 +18866,7 @@
   {
     "Name": "Pane",
     "Id": "Dcouple.Pane",
-    "Version": "2.4.290",
+    "Version": "2.4.291",
     "Source": "winget"
   },
   {
@@ -18782,7 +18926,7 @@
   {
     "Name": "Deckloud",
     "Id": "Deckloud.Deckloud",
-    "Version": "0.10.7",
+    "Version": "0.11.1",
     "Source": "winget"
   },
   {
@@ -18866,7 +19010,7 @@
   {
     "Name": "DeepSeek Harness",
     "Id": "DeepSeek.DeepSeekHarnessDesktop",
-    "Version": "0.3.0-rc.5",
+    "Version": "0.4.0-alpha.1",
     "Source": "winget"
   },
   {
@@ -18998,7 +19142,7 @@
   {
     "Name": "SignalRGB Desktop Wallpaper",
     "Id": "Delido.SignalRGBWallpaper",
-    "Version": "2.6.0",
+    "Version": "2.8.1",
     "Source": "winget"
   },
   {
@@ -19202,7 +19346,7 @@
   {
     "Name": "VideoToAscii",
     "Id": "Der_Floh.videotoascii",
-    "Version": "1.1.9",
+    "Version": "2.0.0",
     "Source": "winget"
   },
   {
@@ -19388,7 +19532,7 @@
   {
     "Name": "DesktopPossible",
     "Id": "DevPossible.DesktopPossible",
-    "Version": "1.4.1",
+    "Version": "1.5.1",
     "Source": "winget"
   },
   {
@@ -19430,7 +19574,7 @@
   {
     "Name": "Conchshell",
     "Id": "DeveloperEva.Conchshell",
-    "Version": "2.17.0",
+    "Version": "2.17.3",
     "Source": "winget"
   },
   {
@@ -19478,7 +19622,7 @@
   {
     "Name": "GitWand",
     "Id": "Devlint.GitWand",
-    "Version": "3.15.4",
+    "Version": "3.15.6",
     "Source": "winget"
   },
   {
@@ -19502,7 +19646,7 @@
   {
     "Name": "Devolutions Cloud Services",
     "Id": "Devolutions.Cloud.Services",
-    "Version": "2027.1.1.9",
+    "Version": "2027.1.1.10",
     "Source": "winget"
   },
   {
@@ -19706,7 +19850,7 @@
   {
     "Name": "Diffusion Studio",
     "Id": "DiffusionStudio.Editor",
-    "Version": "0.209.0",
+    "Version": "0.216.0",
     "Source": "winget"
   },
   {
@@ -19766,7 +19910,7 @@
   {
     "Name": "Dopamine 3",
     "Id": "Digimezzo.Dopamine.3",
-    "Version": "3.0.13",
+    "Version": "3.0.14",
     "Source": "winget"
   },
   {
@@ -19940,7 +20084,7 @@
   {
     "Name": "Dimmy",
     "Id": "Dimmy.Dimmy",
-    "Version": "0.7.15",
+    "Version": "0.7.16",
     "Source": "winget"
   },
   {
@@ -20060,7 +20204,7 @@
   {
     "Name": "DiscWright",
     "Id": "DiscWright.DiscWright",
-    "Version": "2.2.0",
+    "Version": "2.3.0",
     "Source": "winget"
   },
   {
@@ -20090,7 +20234,7 @@
   {
     "Name": "Discord Development (arm64)",
     "Id": "Discord.Discord.Development.arm64",
-    "Version": "1.0.1045",
+    "Version": "1.0.1046",
     "Source": "winget"
   },
   {
@@ -20324,7 +20468,7 @@
   {
     "Name": "DisplayLink Graphics",
     "Id": "DisplayLink.GraphicsDriver",
-    "Version": "12.3.5011.0",
+    "Version": "12.4.2469.0",
     "Source": "winget"
   },
   {
@@ -20442,6 +20586,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Construct PDF",
+    "Id": "DmitroRussia.ConstructPDF",
+    "Version": "1.7",
+    "Source": "winget"
+  },
+  {
     "Name": "MicSwitch",
     "Id": "Dmitry-Farafonov.MicSwitch",
     "Version": "1.0.253",
@@ -20450,7 +20600,7 @@
   {
     "Name": "Aspia Client",
     "Id": "DmitryChapyshev.AspiaClient",
-    "Version": "2.7.0",
+    "Version": "3.9.3",
     "Source": "winget"
   },
   {
@@ -20612,7 +20762,7 @@
   {
     "Name": "Dolt",
     "Id": "DoltHub.Dolt",
-    "Version": "2.9.0",
+    "Version": "2.9.1",
     "Source": "winget"
   },
   {
@@ -20640,6 +20790,12 @@
     "Source": "winget"
   },
   {
+    "Name": "StayLit",
+    "Id": "DomitorAI.StayLit",
+    "Version": "0.6.2",
+    "Source": "winget"
+  },
+  {
     "Name": "XREF",
     "Id": "DonMalin.XREF",
     "Version": "1",
@@ -20661,6 +20817,42 @@
     "Name": "Bean Network Tester",
     "Id": "DonislawDev.BeanNetworkTester",
     "Version": "1.1.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "Better Windows Services",
+    "Id": "DonislawDev.BetterWindowsServices",
+    "Version": "0.5.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "Better Windows Services CLI",
+    "Id": "DonislawDev.BetterWindowsServices.CLI",
+    "Version": "0.5.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "Chrono Mock",
+    "Id": "DonislawDev.ChronoMock",
+    "Version": "0.5.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "Chrono Mock CLI",
+    "Id": "DonislawDev.ChronoMock.CLI",
+    "Version": "0.5.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "Naughty Keyboard",
+    "Id": "DonislawDev.NaughtyKeyboard",
+    "Version": "0.3.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "Naughty Keyboard CLI",
+    "Id": "DonislawDev.NaughtyKeyboard.CLI",
+    "Version": "0.3.0",
     "Source": "winget"
   },
   {
@@ -20859,6 +21051,12 @@
     "Name": "guinget",
     "Id": "DrewNaylor.guinget",
     "Version": "0.3.0.2",
+    "Source": "winget"
+  },
+  {
+    "Name": "Driveleaf",
+    "Id": "Driveleaf.Driveleaf",
+    "Version": "0.1.0",
     "Source": "winget"
   },
   {
@@ -21218,7 +21416,7 @@
   {
     "Name": "DynoTable",
     "Id": "DynoTable.DynoTable",
-    "Version": "1.26.10",
+    "Version": "1.26.15",
     "Source": "winget"
   },
   {
@@ -21386,7 +21584,7 @@
   {
     "Name": "Ekko Studio",
     "Id": "EKKOLearnAI.EkkoStudio",
-    "Version": "0.8.48",
+    "Version": "0.8.49",
     "Source": "winget"
   },
   {
@@ -21452,7 +21650,7 @@
   {
     "Name": "FlexDesigner",
     "Id": "ENIAC-Tech.FlexDesigner",
-    "Version": "2.2.5",
+    "Version": "2.2.6",
     "Source": "winget"
   },
   {
@@ -21950,7 +22148,7 @@
   {
     "Name": "easytier-gui",
     "Id": "EasyTier.EasyTierGUI",
-    "Version": "2.6.4",
+    "Version": "2.7.2",
     "Source": "winget"
   },
   {
@@ -22286,7 +22484,7 @@
   {
     "Name": "EcoPaste",
     "Id": "EcoPaste.EcoPaste",
-    "Version": "2.1.0",
+    "Version": "2.2.0",
     "Source": "winget"
   },
   {
@@ -22310,7 +22508,7 @@
   {
     "Name": "edx",
     "Id": "EdgeDelta.edx",
-    "Version": "0.21.0",
+    "Version": "0.29.0",
     "Source": "winget"
   },
   {
@@ -22544,7 +22742,7 @@
   {
     "Name": "NeoStego",
     "Id": "ElCruncharino.NeoStego",
-    "Version": "1.3.1",
+    "Version": "1.4.3",
     "Source": "winget"
   },
   {
@@ -22814,7 +23012,7 @@
   {
     "Name": "Bionic",
     "Id": "ElementLabs.Bionic",
-    "Version": "1.2.8+1",
+    "Version": "1.2.9+2",
     "Source": "winget"
   },
   {
@@ -23120,7 +23318,7 @@
   {
     "Name": "Snag",
     "Id": "EmreO33.Snag",
-    "Version": "1.7.2",
+    "Version": "1.8.1",
     "Source": "winget"
   },
   {
@@ -23138,7 +23336,7 @@
   {
     "Name": "EmEditor",
     "Id": "Emurasoft.EmEditor",
-    "Version": "26.5.1",
+    "Version": "26.5.3",
     "Source": "winget"
   },
   {
@@ -23199,6 +23397,12 @@
     "Name": "simple sync",
     "Id": "Endy1328.SimpleSync",
     "Version": "1.2.1",
+    "Source": "winget"
+  },
+  {
+    "Name": "USB Relay",
+    "Id": "Enesoglu.USBRelay",
+    "Version": "0.5.0-alpha.6",
     "Source": "winget"
   },
   {
@@ -23402,7 +23606,7 @@
   {
     "Name": "Portly",
     "Id": "ErdemSoftware.Portly",
-    "Version": "2.0.4",
+    "Version": "2.0.5",
     "Source": "winget"
   },
   {
@@ -23438,19 +23642,19 @@
   {
     "Name": "DisplayCAL",
     "Id": "ErkanOzgurYilmaz.DisplayCAL",
-    "Version": "3.10.0",
+    "Version": "3.10.1",
     "Source": "winget"
   },
   {
     "Name": "BigText",
     "Id": "Erkinbek.BigText",
-    "Version": "0.27.0",
+    "Version": "0.27.2",
     "Source": "winget"
   },
   {
     "Name": "Erlang OTP",
     "Id": "Erlang.ErlangOTP",
-    "Version": "29.2",
+    "Version": "29.2.1",
     "Source": "winget"
   },
   {
@@ -23469,6 +23673,12 @@
     "Name": "Gridea",
     "Id": "EryouHao.Gridea",
     "Version": "0.9.3",
+    "Source": "winget"
+  },
+  {
+    "Name": "Escanor",
+    "Id": "EscanorLabs.Escanor",
+    "Version": "0.10.31",
     "Source": "winget"
   },
   {
@@ -23714,7 +23924,7 @@
   {
     "Name": "Maestri",
     "Id": "EvercraftLabs.Maestri",
-    "Version": "0.35.5",
+    "Version": "0.35.6",
     "Source": "winget"
   },
   {
@@ -23726,7 +23936,7 @@
   {
     "Name": "Evernote",
     "Id": "Evernote.Evernote",
-    "Version": "11.46.6",
+    "Version": "11.48.3",
     "Source": "winget"
   },
   {
@@ -23745,6 +23955,12 @@
     "Name": "EvexiCLI",
     "Id": "Evexi.EvexiCLI",
     "Version": "0.0.2",
+    "Source": "winget"
+  },
+  {
+    "Name": "ScreenChick",
+    "Id": "EvgLans.ScreenChick",
+    "Version": "1.1.0",
     "Source": "winget"
   },
   {
@@ -23768,7 +23984,7 @@
   {
     "Name": "Evo Harness",
     "Id": "Evoelsewhere.EvoHarness",
-    "Version": "4.20.2",
+    "Version": "4.21.1",
     "Source": "winget"
   },
   {
@@ -24242,7 +24458,7 @@
   {
     "Name": "Semantic Modeler",
     "Id": "FactFoundry.SemanticModeler",
-    "Version": "0.3.29-beta",
+    "Version": "0.3.30-beta",
     "Source": "winget"
   },
   {
@@ -24266,13 +24482,13 @@
   {
     "Name": "Factory",
     "Id": "FactoryAI.Factory",
-    "Version": "1.40.0",
+    "Version": "1.42.0",
     "Source": "winget"
   },
   {
     "Name": "Fade In Professional Screenwriting Software Demo",
     "Id": "FadeIn.FadeIn",
-    "Version": "5.0.15.1057",
+    "Version": "5.0.16.1058",
     "Source": "winget"
   },
   {
@@ -24530,7 +24746,7 @@
   {
     "Name": "Fathom",
     "Id": "Fathom.Fathom",
-    "Version": "3.16.0",
+    "Version": "3.17.0",
     "Source": "winget"
   },
   {
@@ -24596,7 +24812,7 @@
   {
     "Name": "butane",
     "Id": "Fedora.CoreOS.butane",
-    "Version": "2.27.0",
+    "Version": "2.28.0",
     "Source": "winget"
   },
   {
@@ -24680,7 +24896,7 @@
   {
     "Name": "Volume Locker",
     "Id": "FelipeSantos.VolumeLocker",
-    "Version": "0.13.0",
+    "Version": "0.13.1",
     "Source": "winget"
   },
   {
@@ -24782,7 +24998,7 @@
   {
     "Name": "QtMeshEditor",
     "Id": "FernandoTonon.QtMeshEditor",
-    "Version": "4.2.0",
+    "Version": "4.3.0",
     "Source": "winget"
   },
   {
@@ -24896,7 +25112,7 @@
   {
     "Name": "Filedini",
     "Id": "Filedini.Filedini",
-    "Version": "0.7.1700.57285",
+    "Version": "0.7.1726.19873",
     "Source": "winget"
   },
   {
@@ -24908,7 +25124,7 @@
   {
     "Name": "Filemail Desktop App",
     "Id": "Filemail.DesktopApp",
-    "Version": "4.26.0",
+    "Version": "4.27.0",
     "Source": "winget"
   },
   {
@@ -24992,19 +25208,19 @@
   {
     "Name": "FinePrint",
     "Id": "FineprintSoftware.FinePrint",
-    "Version": "12.36",
+    "Version": "12.40",
     "Source": "winget"
   },
   {
     "Name": "pdfFactory",
     "Id": "FineprintSoftware.pdfFactory",
-    "Version": "9.36",
+    "Version": "9.40",
     "Source": "winget"
   },
   {
     "Name": "pdfFactory Pro",
     "Id": "FineprintSoftware.pdfFactory.Pro",
-    "Version": "9.36",
+    "Version": "9.40",
     "Source": "winget"
   },
   {
@@ -25028,7 +25244,7 @@
   {
     "Name": "Fiorilli Web Extension Client",
     "Id": "Fiorilli.FiorilliWebExtensionClient",
-    "Version": "1.41.0.0",
+    "Version": "1.42.0.0",
     "Source": "winget"
   },
   {
@@ -25160,7 +25376,7 @@
   {
     "Name": "Polypane",
     "Id": "Firstversionist.Polypane",
-    "Version": "32.1.0",
+    "Version": "32.1.2",
     "Source": "winget"
   },
   {
@@ -25586,7 +25802,7 @@
   {
     "Name": "Flockbay",
     "Id": "Flockbay.Flockbay",
-    "Version": "3.7.21",
+    "Version": "3.7.22",
     "Source": "winget"
   },
   {
@@ -25670,7 +25886,7 @@
   {
     "Name": "Noteline",
     "Id": "Flowlab.Noteline",
-    "Version": "0.2.44",
+    "Version": "0.2.45",
     "Source": "winget"
   },
   {
@@ -25742,7 +25958,7 @@
   {
     "Name": "Fluxzero CLI",
     "Id": "Fluxzero.FluxzeroCLI",
-    "Version": "1.23.0",
+    "Version": "1.23.1",
     "Source": "winget"
   },
   {
@@ -25754,7 +25970,7 @@
   {
     "Name": "flyctl",
     "Id": "Fly-io.flyctl",
-    "Version": "0.5.40",
+    "Version": "0.5.42",
     "Source": "winget"
   },
   {
@@ -25898,7 +26114,7 @@
   {
     "Name": "DriveForge",
     "Id": "ForgeLabsSoft.DriveForge",
-    "Version": "4.6.0",
+    "Version": "4.7.2",
     "Source": "winget"
   },
   {
@@ -25994,7 +26210,7 @@
   {
     "Name": "Mailspring",
     "Id": "Foundry376.Mailspring",
-    "Version": "2.0.2",
+    "Version": "2.0.3",
     "Source": "winget"
   },
   {
@@ -26076,9 +26292,15 @@
     "Source": "winget"
   },
   {
+    "Name": "FrameScale AI",
+    "Id": "FrameScale.FrameScaleAI",
+    "Version": "0.1.3",
+    "Source": "winget"
+  },
+  {
     "Name": "keyroost",
     "Id": "Framefilter.Keyroost",
-    "Version": "0.17.0",
+    "Version": "0.18.0",
     "Source": "winget"
   },
   {
@@ -26162,7 +26384,7 @@
   {
     "Name": "OpenKneeboard",
     "Id": "FredEmmott.OpenKneeboard",
-    "Version": "1.12.14",
+    "Version": "1.12.16",
     "Source": "winget"
   },
   {
@@ -26576,7 +26798,7 @@
   {
     "Name": "gam.portable",
     "Id": "GAM-Team.gam.Portable",
-    "Version": "7.57.03",
+    "Version": "7.57.04",
     "Source": "winget"
   },
   {
@@ -26844,6 +27066,12 @@
     "Source": "winget"
   },
   {
+    "Name": "NextFix",
+    "Id": "GRCSAC.NextFix",
+    "Version": "1.1.1",
+    "Source": "winget"
+  },
+  {
     "Name": "Pilaster",
     "Id": "GREG13-PRO.Pilaster",
     "Version": "1.2.1",
@@ -26913,6 +27141,12 @@
     "Name": "Brokkr Flash",
     "Id": "Gabriel2392.BrokkrFlash",
     "Version": "2.5.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "wg-launcher",
+    "Id": "GabrielHamel.WgLauncher",
+    "Version": "1.3.0",
     "Source": "winget"
   },
   {
@@ -26990,13 +27224,13 @@
   {
     "Name": "gg",
     "Id": "Gagarin.gg",
-    "Version": "0.34.1",
+    "Version": "0.69.0",
     "Source": "winget"
   },
   {
     "Name": "daslang",
     "Id": "GaijinEntertainment.daslang",
-    "Version": "0.6.4",
+    "Version": "0.6.5",
     "Source": "winget"
   },
   {
@@ -27044,7 +27278,7 @@
   {
     "Name": "WinMon",
     "Id": "GalenBlakeman.WinMon",
-    "Version": "7.0.0",
+    "Version": "7.1.0",
     "Source": "winget"
   },
   {
@@ -27080,7 +27314,7 @@
   {
     "Name": "OpenSpeedy",
     "Id": "Game1024.OpenSpeedy",
-    "Version": "3.5.1",
+    "Version": "3.6.1",
     "Source": "winget"
   },
   {
@@ -27272,7 +27506,13 @@
   {
     "Name": "Gauge",
     "Id": "Gauge.Gauge",
-    "Version": "1.6.28",
+    "Version": "1.6.44",
+    "Source": "winget"
+  },
+  {
+    "Name": "awake",
+    "Id": "GautamKhera.Awake",
+    "Version": "1.1.0",
     "Source": "winget"
   },
   {
@@ -27374,7 +27614,7 @@
   {
     "Name": "Emdash",
     "Id": "GeneralAction.Emdash",
-    "Version": "1.2.22",
+    "Version": "1.2.25",
     "Source": "winget"
   },
   {
@@ -27446,7 +27686,7 @@
   {
     "Name": "GeoD CLI",
     "Id": "GeoD.CLI",
-    "Version": "0.1.1",
+    "Version": "0.4.0",
     "Source": "winget"
   },
   {
@@ -27758,7 +27998,7 @@
   {
     "Name": "BusyBox-based MinGit",
     "Id": "Git.MinGit.BusyBox",
-    "Version": "2.56.0.4",
+    "Version": "2.56.1.2",
     "Source": "winget"
   },
   {
@@ -27866,7 +28106,7 @@
   {
     "Name": "GitHub MCP Server",
     "Id": "GitHub.github-mcp-server",
-    "Version": "2.4.1",
+    "Version": "2.4.2",
     "Source": "winget"
   },
   {
@@ -28136,7 +28376,7 @@
   {
     "Name": "Snappy Driver Installer Origin",
     "Id": "GlennDelahoy.SnappyDriverInstallerOrigin",
-    "Version": "2.0.8.891",
+    "Version": "2.0.10.898",
     "Source": "winget"
   },
   {
@@ -28244,7 +28484,7 @@
   {
     "Name": "GnuCash",
     "Id": "GnuCash.GnuCash",
-    "Version": "5.17",
+    "Version": "5.18",
     "Source": "winget"
   },
   {
@@ -28448,7 +28688,7 @@
   {
     "Name": "NetWorks",
     "Id": "GoblesWiki.NetWorks",
-    "Version": "1.6.2",
+    "Version": "1.7.0",
     "Source": "winget"
   },
   {
@@ -28514,7 +28754,7 @@
   {
     "Name": "Gologin",
     "Id": "Gologin.Gologin",
-    "Version": "4.53.2",
+    "Version": "4.61.0",
     "Source": "winget"
   },
   {
@@ -28568,13 +28808,13 @@
   {
     "Name": "Antigravity",
     "Id": "Google.Antigravity",
-    "Version": "2.43.0",
+    "Version": "2.43.1",
     "Source": "winget"
   },
   {
     "Name": "Antigravity CLI",
     "Id": "Google.AntigravityCLI",
-    "Version": "1.6.3",
+    "Version": "1.6.4",
     "Source": "winget"
   },
   {
@@ -28640,7 +28880,7 @@
   {
     "Name": "Google Cloud SDK",
     "Id": "Google.CloudSDK",
-    "Version": "596.0.1",
+    "Version": "596.0.2",
     "Source": "winget"
   },
   {
@@ -29306,7 +29546,7 @@
   {
     "Name": "PDF Lite Viewer",
     "Id": "GreenYogaInc.PDFLiteViewer",
-    "Version": "1.0.20",
+    "Version": "1.0.22",
     "Source": "winget"
   },
   {
@@ -29624,7 +29864,7 @@
   {
     "Name": "FFmpeg (Essentials Build)",
     "Id": "Gyan.FFmpeg.Essentials",
-    "Version": "9.0.2",
+    "Version": "9.1",
     "Source": "winget"
   },
   {
@@ -30038,7 +30278,7 @@
   {
     "Name": "HTTP Toolkit",
     "Id": "HTTPToolKit.HTTPToolKit",
-    "Version": "1.27.4",
+    "Version": "1.28.0",
     "Source": "winget"
   },
   {
@@ -30272,7 +30512,7 @@
   {
     "Name": "BluefinCLI",
     "Id": "Hanthor.BluefinCLI",
-    "Version": "0.15.28",
+    "Version": "0.16.0",
     "Source": "winget"
   },
   {
@@ -30314,7 +30554,7 @@
   {
     "Name": "Ship of Harkinian",
     "Id": "HarbourMasters.ShipofHarkinian",
-    "Version": "9.2.3",
+    "Version": "9.3.3",
     "Source": "winget"
   },
   {
@@ -30326,7 +30566,7 @@
   {
     "Name": "Helicon",
     "Id": "HarjjotSinghh.Helicon",
-    "Version": "0.23.9",
+    "Version": "0.23.10",
     "Source": "winget"
   },
   {
@@ -31052,13 +31292,13 @@
   {
     "Name": "High-Logic MainType",
     "Id": "High-Logic.MainType",
-    "Version": "13.0.0.1365",
+    "Version": "14.0.0.1372",
     "Source": "winget"
   },
   {
     "Name": "High-Logic Scanahand",
     "Id": "High-Logic.Scanahand",
-    "Version": "9.0.0.323",
+    "Version": "10.0.0.324",
     "Source": "winget"
   },
   {
@@ -31184,7 +31424,7 @@
   {
     "Name": "KatanA Desktop",
     "Id": "HiroyukiFuruno.katana-desktop",
-    "Version": "0.22.51",
+    "Version": "0.22.52",
     "Source": "winget"
   },
   {
@@ -31263,6 +31503,12 @@
     "Name": "HodeiShield CLI",
     "Id": "Hodeitek.HodeiShield",
     "Version": "0.7.1",
+    "Source": "winget"
+  },
+  {
+    "Name": "SystemTrayMenu",
+    "Id": "Hofknecht.SystemTrayMenu",
+    "Version": "3.1.155",
     "Source": "winget"
   },
   {
@@ -31604,19 +31850,19 @@
   {
     "Name": "Hugo",
     "Id": "Hugo.Hugo",
-    "Version": "0.173.0",
+    "Version": "0.173.1",
     "Source": "winget"
   },
   {
     "Name": "Hugo (Deploy)",
     "Id": "Hugo.Hugo.Deploy",
-    "Version": "0.173.0",
+    "Version": "0.173.1",
     "Source": "winget"
   },
   {
     "Name": "Hugo (Extended)",
     "Id": "Hugo.Hugo.Extended",
-    "Version": "0.173.0",
+    "Version": "0.173.1",
     "Source": "winget"
   },
   {
@@ -31820,7 +32066,7 @@
   {
     "Name": "Hydrus Network",
     "Id": "HydrusNetwork.HydrusNetwork",
-    "Version": "699",
+    "Version": "700",
     "Source": "winget"
   },
   {
@@ -32247,6 +32493,12 @@
     "Name": "Telelink 6",
     "Id": "ING.Telelink",
     "Version": "6.1.32.2",
+    "Source": "winget"
+  },
+  {
+    "Name": "Detour",
+    "Id": "INotSleep.Detour",
+    "Version": "0.5.0",
     "Source": "winget"
   },
   {
@@ -32780,7 +33032,7 @@
   {
     "Name": "Ikemen GO",
     "Id": "IkemenGO.IkemenGO",
-    "Version": "0.99.0",
+    "Version": "1.0.0",
     "Source": "winget"
   },
   {
@@ -33044,7 +33296,7 @@
   {
     "Name": "IATerm",
     "Id": "Infiniact.IATerm",
-    "Version": "1.2.19",
+    "Version": "1.2.21",
     "Source": "winget"
   },
   {
@@ -33068,7 +33320,7 @@
   {
     "Name": "InfluxDB CLI",
     "Id": "InfluxData.InfluxDB.CLI",
-    "Version": "2.7.5",
+    "Version": "2.9.1",
     "Source": "winget"
   },
   {
@@ -33216,6 +33468,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Lockdown Alert",
+    "Id": "InputIT.LockdownAlert",
+    "Version": "2.1.32",
+    "Source": "winget"
+  },
+  {
     "Name": "PicGuard",
     "Id": "Insco.PicGuard",
     "Version": "5.0.5",
@@ -33296,7 +33554,7 @@
   {
     "Name": "Hackolade",
     "Id": "IntegrIT.Hackolade",
-    "Version": "9.1.0",
+    "Version": "9.1.1",
     "Source": "winget"
   },
   {
@@ -33530,13 +33788,13 @@
   {
     "Name": "InternetData CLI",
     "Id": "InternetData.CLI",
-    "Version": "2.4.1",
+    "Version": "2.6.0",
     "Source": "winget"
   },
   {
     "Name": "mmdb",
     "Id": "InternetData.Mmdb",
-    "Version": "1.11.5",
+    "Version": "1.13.0",
     "Source": "winget"
   },
   {
@@ -33848,7 +34106,7 @@
   {
     "Name": "TigerSetup",
     "Id": "ItTiger.TigerSetup",
-    "Version": "0.15.0",
+    "Version": "0.16.0",
     "Source": "winget"
   },
   {
@@ -34106,7 +34364,7 @@
   {
     "Name": "JFrog CLI",
     "Id": "JFrog.Cli",
-    "Version": "2.138.1",
+    "Version": "2.139.0",
     "Source": "winget"
   },
   {
@@ -34118,7 +34376,7 @@
   {
     "Name": "draw.io",
     "Id": "JGraph.Draw",
-    "Version": "33.0.6",
+    "Version": "33.0.9",
     "Source": "winget"
   },
   {
@@ -34178,7 +34436,7 @@
   {
     "Name": "EasyEDA Pro",
     "Id": "JLC.EasyEDA.Pro",
-    "Version": "4.1.128",
+    "Version": "4.1.140",
     "Source": "winget"
   },
   {
@@ -34340,7 +34598,7 @@
   {
     "Name": "KimiCodeBar",
     "Id": "JYH1878.KimiCodeBar",
-    "Version": "1.13.0",
+    "Version": "1.14.0",
     "Source": "winget"
   },
   {
@@ -34430,7 +34688,7 @@
   {
     "Name": "Jackett",
     "Id": "Jackett.Jackett",
-    "Version": "0.25.257",
+    "Version": "0.25.273",
     "Source": "winget"
   },
   {
@@ -35096,7 +35354,7 @@
   {
     "Name": "OddSnap",
     "Id": "JasperDevs.OddSnap",
-    "Version": "0.10.24",
+    "Version": "0.11.2",
     "Source": "winget"
   },
   {
@@ -35162,7 +35420,7 @@
   {
     "Name": "mGBA",
     "Id": "JeffreyPfau.mGBA",
-    "Version": "0.10.5",
+    "Version": "0.11.0",
     "Source": "winget"
   },
   {
@@ -35217,6 +35475,12 @@
     "Name": "ClipSync",
     "Id": "Jeon1691.ClipSync",
     "Version": "0.1.14",
+    "Source": "winget"
+  },
+  {
+    "Name": "Tidy",
+    "Id": "Jeray665.Tidy",
+    "Version": "1.3.2",
     "Source": "winget"
   },
   {
@@ -35582,13 +35846,13 @@
   {
     "Name": "ThinkRail CLI",
     "Id": "JetBrains.ThinkRailCLI",
-    "Version": "0.6.0",
+    "Version": "0.6.1",
     "Source": "winget"
   },
   {
     "Name": "JetBrains Toolbox",
     "Id": "JetBrains.Toolbox",
-    "Version": "3.10.1.0",
+    "Version": "3.10.2.0",
     "Source": "winget"
   },
   {
@@ -35720,7 +35984,7 @@
   {
     "Name": "BibiGPT",
     "Id": "JimmyLv.BibiGPT",
-    "Version": "4.887.0",
+    "Version": "4.898.0",
     "Source": "winget"
   },
   {
@@ -36086,7 +36350,7 @@
   {
     "Name": "Nido",
     "Id": "Josepavese.Nido",
-    "Version": "4.9.0",
+    "Version": "4.12.0",
     "Source": "winget"
   },
   {
@@ -36110,7 +36374,7 @@
   {
     "Name": "QuickSwitch",
     "Id": "JoyHak.QuickSwitch",
-    "Version": "1.9",
+    "Version": "1.10",
     "Source": "winget"
   },
   {
@@ -36368,13 +36632,13 @@
   {
     "Name": "Zephyr",
     "Id": "Juwan.Zephyr",
-    "Version": "2.6.4",
+    "Version": "2.6.5",
     "Source": "winget"
   },
   {
     "Name": "Qt-DAB",
     "Id": "JvanKatwijk.Qt-DAB",
-    "Version": "6.9.6",
+    "Version": "7.4.1.1",
     "Source": "winget"
   },
   {
@@ -36482,13 +36746,13 @@
   {
     "Name": "bomber",
     "Id": "KDE.Bomber",
-    "Version": "master",
+    "Version": "27.03.70",
     "Source": "winget"
   },
   {
     "Name": "bovo",
     "Id": "KDE.Bovo",
-    "Version": "master",
+    "Version": "27.03.70",
     "Source": "winget"
   },
   {
@@ -36590,31 +36854,31 @@
   {
     "Name": "katomic",
     "Id": "KDE.KAtomic",
-    "Version": "master",
+    "Version": "27.03.70",
     "Source": "winget"
   },
   {
     "Name": "kblackbox",
     "Id": "KDE.KBlackbox",
-    "Version": "master",
+    "Version": "27.03.70",
     "Source": "winget"
   },
   {
     "Name": "kblocks",
     "Id": "KDE.KBlocks",
-    "Version": "master",
+    "Version": "27.03.70",
     "Source": "winget"
   },
   {
     "Name": "kbounce",
     "Id": "KDE.KBounce",
-    "Version": "master",
+    "Version": "27.03.70",
     "Source": "winget"
   },
   {
     "Name": "kbreakout",
     "Id": "KDE.KBreakOut",
-    "Version": "master",
+    "Version": "27.03.70",
     "Source": "winget"
   },
   {
@@ -36632,7 +36896,7 @@
   {
     "Name": "KDE Connect (AppX / Portable)",
     "Id": "KDE.KDEConnect.AppX",
-    "Version": "26.1200.7126.0",
+    "Version": "26.1200.7133.0",
     "Source": "winget"
   },
   {
@@ -36644,7 +36908,7 @@
   {
     "Name": "kdiamond",
     "Id": "KDE.KDiamond",
-    "Version": "master",
+    "Version": "27.03.70",
     "Source": "winget"
   },
   {
@@ -36662,7 +36926,7 @@
   {
     "Name": "kfourinline",
     "Id": "KDE.KFourInLine",
-    "Version": "master",
+    "Version": "27.03.70",
     "Source": "winget"
   },
   {
@@ -36770,7 +37034,7 @@
   {
     "Name": "kapman",
     "Id": "KDE.Kapman",
-    "Version": "master",
+    "Version": "27.03.70",
     "Source": "winget"
   },
   {
@@ -36824,13 +37088,13 @@
   {
     "Name": "killbots",
     "Id": "KDE.Killbots",
-    "Version": "master",
+    "Version": "27.03.70",
     "Source": "winget"
   },
   {
     "Name": "kiriki",
     "Id": "KDE.Kiriki",
-    "Version": "master",
+    "Version": "27.03.70",
     "Source": "winget"
   },
   {
@@ -36854,7 +37118,7 @@
   {
     "Name": "kolf",
     "Id": "KDE.Kolf",
-    "Version": "master",
+    "Version": "27.03.70",
     "Source": "winget"
   },
   {
@@ -37280,7 +37544,7 @@
   {
     "Name": "Beamer",
     "Id": "KalkmanCode.Beamer",
-    "Version": "1.6.4",
+    "Version": "1.6.5",
     "Source": "winget"
   },
   {
@@ -37370,7 +37634,7 @@
   {
     "Name": "Kangentic",
     "Id": "Kangentic.Kangentic",
-    "Version": "0.74.0",
+    "Version": "0.75.0",
     "Source": "winget"
   },
   {
@@ -37382,7 +37646,7 @@
   {
     "Name": "水豚鼠标助手",
     "Id": "Kapibala.Shuitun",
-    "Version": "2.5.8",
+    "Version": "2.6.1",
     "Source": "winget"
   },
   {
@@ -37406,7 +37670,7 @@
   {
     "Name": "Karing",
     "Id": "KaringX.Karing",
-    "Version": "1.2.29+3210",
+    "Version": "1.2.29+3212",
     "Source": "winget"
   },
   {
@@ -37430,7 +37694,7 @@
   {
     "Name": "Karuzip",
     "Id": "Karuzip.Karuzip",
-    "Version": "3.3.3",
+    "Version": "3.3.5",
     "Source": "winget"
   },
   {
@@ -37455,6 +37719,12 @@
     "Name": "DZG Taktische Zeit",
     "Id": "KatS-Keiler.DZGTaktischeZeit",
     "Version": "1.0.1",
+    "Source": "winget"
+  },
+  {
+    "Name": "Lemon",
+    "Id": "Kataruna.Lemon",
+    "Version": "0.4.1",
     "Source": "winget"
   },
   {
@@ -37592,7 +37862,7 @@
   {
     "Name": "jc",
     "Id": "KellyBrazil.jc",
-    "Version": "1.26.3",
+    "Version": "1.27.0",
     "Source": "winget"
   },
   {
@@ -37604,7 +37874,7 @@
   {
     "Name": "QuickMail",
     "Id": "KellyLford.QuickMail",
-    "Version": "0.8.84",
+    "Version": "0.8.85",
     "Source": "winget"
   },
   {
@@ -37653,6 +37923,12 @@
     "Name": "Kerio Outlook Connector (Offline Edition)",
     "Id": "KerioTechnologiesInc.KerioOutlookConnector.OfflineEdition",
     "Version": "10.0.10320",
+    "Source": "winget"
+  },
+  {
+    "Name": "Mudroom",
+    "Id": "KernelHunter.Mudroom",
+    "Version": "0.7.3",
     "Source": "winget"
   },
   {
@@ -37742,7 +38018,7 @@
   {
     "Name": "KeyMaster-Pro",
     "Id": "KeyMasterPro.KeyMasterPro",
-    "Version": "0.5.1",
+    "Version": "0.5.2",
     "Source": "winget"
   },
   {
@@ -37862,13 +38138,13 @@
   {
     "Name": "Kilo",
     "Id": "KiloCode.Kilo",
-    "Version": "7.11.2",
+    "Version": "7.11.3",
     "Source": "winget"
   },
   {
     "Name": "Kilo (Baseline)",
     "Id": "KiloCode.Kilo.Baseline",
-    "Version": "7.11.2",
+    "Version": "7.11.3",
     "Source": "winget"
   },
   {
@@ -38042,7 +38318,7 @@
   {
     "Name": "MSBuild Structured Log Viewer",
     "Id": "KirillOsenkov.MSBuildStructuredLogViewer",
-    "Version": "2.3.246",
+    "Version": "2.3.285",
     "Source": "winget"
   },
   {
@@ -38186,7 +38462,7 @@
   {
     "Name": "Voidstrap",
     "Id": "KloBraticc.Voidstrap",
-    "Version": "1.1.3.7",
+    "Version": "2.0.0.0",
     "Source": "winget"
   },
   {
@@ -38216,7 +38492,7 @@
   {
     "Name": "Filee",
     "Id": "KnifeLemon.Filee",
-    "Version": "2.7.0",
+    "Version": "2.8.0",
     "Source": "winget"
   },
   {
@@ -38276,7 +38552,7 @@
   {
     "Name": "连连控",
     "Id": "Kongkong.AskLink",
-    "Version": "4.4.3.1",
+    "Version": "4.4.4.2",
     "Source": "winget"
   },
   {
@@ -38354,13 +38630,13 @@
   {
     "Name": "Kortix",
     "Id": "Kortix.Kortix",
-    "Version": "0.18.24",
+    "Version": "0.18.27",
     "Source": "winget"
   },
   {
     "Name": "Kortix Capture",
     "Id": "Kortix.KortixCapture",
-    "Version": "0.18.26",
+    "Version": "0.18.28",
     "Source": "winget"
   },
   {
@@ -38379,6 +38655,12 @@
     "Name": "Interactive Data Editor",
     "Id": "KoushikNaskar.InteractiveDataEditor",
     "Version": "2.13.1.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "KovaPDF",
+    "Id": "KovaPDF.KovaPDF",
+    "Version": "1.3.0",
     "Source": "winget"
   },
   {
@@ -38798,7 +39080,7 @@
   {
     "Name": "DustDesk",
     "Id": "LAIJiangFeng.DustDesk",
-    "Version": "0.1.16",
+    "Version": "0.1.17",
     "Source": "winget"
   },
   {
@@ -39008,7 +39290,13 @@
   {
     "Name": "Nomo",
     "Id": "LIXianSenQwQ.Nomo",
-    "Version": "0.8.1",
+    "Version": "0.8.2",
+    "Source": "winget"
+  },
+  {
+    "Name": "PortPilot",
+    "Id": "LJE.PortPilot",
+    "Version": "0.2.0",
     "Source": "winget"
   },
   {
@@ -39291,6 +39579,12 @@
     "Name": "malveon",
     "Id": "LadsonDavid.Malveon",
     "Version": "0.7.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "MDNote",
+    "Id": "LahaiRoi.MDNote",
+    "Version": "2.9.1",
     "Source": "winget"
   },
   {
@@ -39602,7 +39896,7 @@
   {
     "Name": "Leawo Blu-ray Player",
     "Id": "LeawoSoftware.Blu-rayPlayer",
-    "Version": "3.0.0.7",
+    "Version": "3.0.0.8",
     "Source": "winget"
   },
   {
@@ -39620,7 +39914,7 @@
   {
     "Name": "Ledgerful",
     "Id": "Ledgerful.Ledgerful",
-    "Version": "0.2.25",
+    "Version": "0.2.26",
     "Source": "winget"
   },
   {
@@ -39648,6 +39942,12 @@
     "Source": "winget"
   },
   {
+    "Name": "GPROXY Headless",
+    "Id": "LeenHawk.GPROXY.Headless",
+    "Version": "4.3.6",
+    "Source": "winget"
+  },
+  {
     "Name": "Diffscroll",
     "Id": "LeeorNahum.Diffscroll",
     "Version": "1.5.1",
@@ -39669,6 +39969,12 @@
     "Name": "Legacy Games Launcher",
     "Id": "LegacyInteractive.Launcher",
     "Version": "1.12.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "LHT Reader",
+    "Id": "LegalHiTech.LHTReader",
+    "Version": "1.0.7",
     "Source": "winget"
   },
   {
@@ -39968,7 +40274,7 @@
   {
     "Name": "DSH Manager",
     "Id": "Liaoyuanxinghuo.DSHManager",
-    "Version": "0.3.51",
+    "Version": "0.3.52",
     "Source": "winget"
   },
   {
@@ -39998,7 +40304,7 @@
   {
     "Name": "LibreDB Studio",
     "Id": "LibreDB.Studio",
-    "Version": "2.5.0",
+    "Version": "2.7.0",
     "Source": "winget"
   },
   {
@@ -40058,7 +40364,7 @@
   {
     "Name": "Huncrow",
     "Id": "Licoy.Huncrow",
-    "Version": "0.12.0",
+    "Version": "0.15.0",
     "Source": "winget"
   },
   {
@@ -40238,13 +40544,13 @@
   {
     "Name": "Win顺",
     "Id": "LingCore.WinShun",
-    "Version": "0.99.22",
+    "Version": "0.99.27",
     "Source": "winget"
   },
   {
     "Name": "EasyClaw",
     "Id": "Lingbao.EasyClaw",
-    "Version": "1.3.144",
+    "Version": "1.3.146",
     "Source": "winget"
   },
   {
@@ -40400,7 +40706,7 @@
   {
     "Name": "Litecoin Core",
     "Id": "Litecoin.Core",
-    "Version": "0.21.4",
+    "Version": "0.21.5.8",
     "Source": "winget"
   },
   {
@@ -40646,7 +40952,7 @@
   {
     "Name": "MemorySQL",
     "Id": "Logic647.MemorySQL",
-    "Version": "0.8.0",
+    "Version": "0.8.1",
     "Source": "winget"
   },
   {
@@ -40688,7 +40994,7 @@
   {
     "Name": "Logi Tune",
     "Id": "Logitech.LogiTune",
-    "Version": "3.15.96.0",
+    "Version": "3.16.46.0",
     "Source": "winget"
   },
   {
@@ -40784,7 +41090,7 @@
   {
     "Name": "Onyx Code",
     "Id": "Loko.OnyxCode",
-    "Version": "2.7.2",
+    "Version": "2.8.0",
     "Source": "winget"
   },
   {
@@ -40826,7 +41132,7 @@
   {
     "Name": "UEFIFind NE",
     "Id": "LongSoft.UEFIFind",
-    "Version": "78-alpha",
+    "Version": "0.40.0",
     "Source": "winget"
   },
   {
@@ -40838,7 +41144,7 @@
   {
     "Name": "Longbridge Terminal",
     "Id": "Longbridge.LongbridgeTerminal",
-    "Version": "0.35.0",
+    "Version": "0.35.1",
     "Source": "winget"
   },
   {
@@ -41060,7 +41366,7 @@
   {
     "Name": "OpenVolley eScoresheet",
     "Id": "Lucanepa.OpenVolley",
-    "Version": "26.12.11",
+    "Version": "26.12.14",
     "Source": "winget"
   },
   {
@@ -41132,7 +41438,7 @@
   {
     "Name": "CLI Proxy API",
     "Id": "LuisPater.CLIProxyAPI",
-    "Version": "8.1.36",
+    "Version": "8.1.38",
     "Source": "winget"
   },
   {
@@ -41228,7 +41534,7 @@
   {
     "Name": "SageThumbs 2K",
     "Id": "LunarWerxs.SageThumbs2K",
-    "Version": "7.1.0",
+    "Version": "8.0.0",
     "Source": "winget"
   },
   {
@@ -41438,7 +41744,7 @@
   {
     "Name": "MAILPLUG Messenger Desktop",
     "Id": "MAILPLUGInc.MAILPLUGMessengerDesktop",
-    "Version": "2.8.0",
+    "Version": "2.10.0",
     "Source": "winget"
   },
   {
@@ -41846,7 +42152,7 @@
   {
     "Name": "DoomTools",
     "Id": "MTrop.DoomTools",
-    "Version": "2026-12-16",
+    "Version": "2026-12-24",
     "Source": "winget"
   },
   {
@@ -42188,7 +42494,7 @@
   {
     "Name": "xTool Studio",
     "Id": "Makeblock.xToolStudio",
-    "Version": "1.12.8",
+    "Version": "1.12.9",
     "Source": "winget"
   },
   {
@@ -42272,7 +42578,7 @@
   {
     "Name": "FLOSS",
     "Id": "Mandiant.FLOSS",
-    "Version": "3.1.1",
+    "Version": "3.2.0",
     "Source": "winget"
   },
   {
@@ -42794,19 +43100,19 @@
   {
     "Name": "Axon",
     "Id": "MatrixAxon.Axon",
-    "Version": "0.3.13",
+    "Version": "0.3.16",
     "Source": "winget"
   },
   {
     "Name": "Axon Server",
     "Id": "MatrixAxon.AxonServer",
-    "Version": "0.3.14",
+    "Version": "0.3.16",
     "Source": "winget"
   },
   {
     "Name": "Axon TUI",
     "Id": "MatrixAxon.AxonTui",
-    "Version": "0.3.14",
+    "Version": "0.3.16",
     "Source": "winget"
   },
   {
@@ -42932,7 +43238,7 @@
   {
     "Name": "Maui.Sherpa",
     "Id": "Maui.Sherpa",
-    "Version": "0.16.0",
+    "Version": "0.20.2",
     "Source": "winget"
   },
   {
@@ -43064,7 +43370,7 @@
   {
     "Name": "Snow App",
     "Id": "MayDay.SnowApp",
-    "Version": "0.6.7",
+    "Version": "0.6.9",
     "Source": "winget"
   },
   {
@@ -43220,7 +43526,7 @@
   {
     "Name": "RadiAnt DICOM Viewer",
     "Id": "Medixant.RadiAntDICOMViewer",
-    "Version": "2026.2",
+    "Version": "2026.2.1",
     "Source": "winget"
   },
   {
@@ -43440,6 +43746,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Mentenaz Forge Super",
+    "Id": "Mentenaz.Forge.Super",
+    "Version": "1.34.0.81",
+    "Source": "winget"
+  },
+  {
     "Name": "CoinPulse",
     "Id": "Meowrypto.CoinPulse",
     "Version": "1.1.0.0",
@@ -43532,19 +43844,19 @@
   {
     "Name": "Mihomo",
     "Id": "MetaCubeX.Mihomo",
-    "Version": "1.19.35",
+    "Version": "1.19.36",
     "Source": "winget"
   },
   {
     "Name": "Mihomo (GOAMD64=v1)",
     "Id": "MetaCubeX.Mihomo.GOAMD64v1",
-    "Version": "1.19.35",
+    "Version": "1.19.36",
     "Source": "winget"
   },
   {
     "Name": "Mihomo (GOAMD64=v2)",
     "Id": "MetaCubeX.Mihomo.GOAMD64v2",
-    "Version": "1.19.35",
+    "Version": "1.19.36",
     "Source": "winget"
   },
   {
@@ -43562,7 +43874,7 @@
   {
     "Name": "mirrord",
     "Id": "MetalBear.mirrord",
-    "Version": "3.299.0",
+    "Version": "3.300.1",
     "Source": "winget"
   },
   {
@@ -43772,13 +44084,25 @@
   {
     "Name": "mailniño",
     "Id": "MichalFoist.mailnino",
-    "Version": "1.7.2",
+    "Version": "1.7.4",
     "Source": "winget"
   },
   {
     "Name": "QSpectrumAnalyzer",
     "Id": "MichalKrenek.QSpectrumAnalyzer",
     "Version": "2.2.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "BaseCreator",
+    "Id": "MichalSarna.BaseCreator",
+    "Version": "3.7.4",
+    "Source": "winget"
+  },
+  {
+    "Name": "MillCreator",
+    "Id": "MichalSarna.MillCreator",
+    "Version": "1.3.2",
     "Source": "winget"
   },
   {
@@ -43790,7 +44114,7 @@
   {
     "Name": "Stunnel",
     "Id": "MichalTrojnara.Stunnel",
-    "Version": "5.82",
+    "Version": "5.83",
     "Source": "winget"
   },
   {
@@ -43884,6 +44208,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Microsoft 365 Companion Apps (People/Files/Calendar)",
+    "Id": "Microsoft.365CompanionApps",
+    "Version": "2.2612.3001.0",
+    "Source": "winget"
+  },
+  {
     "Name": "Microsoft 365 Copilot",
     "Id": "Microsoft.365Copilot",
     "Version": "19.2611.32040.0",
@@ -43910,7 +44240,7 @@
   {
     "Name": "APM – Agent Package Manager",
     "Id": "Microsoft.APM",
-    "Version": "1.0.0",
+    "Version": "1.0.1",
     "Source": "winget"
   },
   {
@@ -44000,7 +44330,7 @@
   {
     "Name": "AzCopy v10",
     "Id": "Microsoft.Azure.AZCopy.10",
-    "Version": "10.34.3",
+    "Version": "10.34.4",
     "Source": "winget"
   },
   {
@@ -45416,7 +45746,7 @@
   {
     "Name": "Remote help",
     "Id": "Microsoft.RemoteHelp",
-    "Version": "5.2.1210.0",
+    "Version": "5.2.1284.0",
     "Source": "winget"
   },
   {
@@ -45530,7 +45860,7 @@
   {
     "Name": "Microsoft Safety Scanner",
     "Id": "Microsoft.SafetyScanner",
-    "Version": "1.467.136.0",
+    "Version": "1.467.168.0",
     "Source": "winget"
   },
   {
@@ -45621,6 +45951,12 @@
     "Name": "Sqlcmd Tools",
     "Id": "Microsoft.Sqlcmd",
     "Version": "1.10.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "Microsoft Surface Diagnostic Toolkit for Business",
+    "Id": "Microsoft.Surface.DiagnosticToolkitForBusiness",
+    "Version": "2.239.139",
     "Source": "winget"
   },
   {
@@ -46896,9 +47232,15 @@
     "Source": "winget"
   },
   {
+    "Name": "minhthetus-cli",
+    "Id": "MinhTuLeHoang.minhthetus-cli",
+    "Version": "v1.16.0",
+    "Source": "winget"
+  },
+  {
     "Name": "MiniMax Code",
     "Id": "MiniMax.MiniMaxCode",
-    "Version": "3.1.29",
+    "Version": "3.1.30",
     "Source": "winget"
   },
   {
@@ -46946,7 +47288,7 @@
   {
     "Name": "Minibee-Viewer",
     "Id": "Minibee.Viewer",
-    "Version": "0.15.2",
+    "Version": "0.16.0",
     "Source": "winget"
   },
   {
@@ -47078,7 +47420,7 @@
   {
     "Name": "Mistral Vibe (ACP mode)",
     "Id": "MistralAI.MistralVibe.ACP",
-    "Version": "3.2.8",
+    "Version": "3.2.9",
     "Source": "winget"
   },
   {
@@ -47300,7 +47642,7 @@
   {
     "Name": "Mogan STEM",
     "Id": "MoganLab.Mogan",
-    "Version": "2026.3.13",
+    "Version": "2026.3.14",
     "Source": "winget"
   },
   {
@@ -47336,7 +47678,7 @@
   {
     "Name": "Moises",
     "Id": "Moises.Moises",
-    "Version": "2.4.3",
+    "Version": "2.5.0",
     "Source": "winget"
   },
   {
@@ -47408,7 +47750,7 @@
   {
     "Name": "Monghoul",
     "Id": "Monghoul.Monghoul",
-    "Version": "2.3.0",
+    "Version": "3.0.0",
     "Source": "winget"
   },
   {
@@ -47420,19 +47762,19 @@
   {
     "Name": "MongoDB Compass",
     "Id": "MongoDB.Compass.Full",
-    "Version": "1.54.1.0",
+    "Version": "1.55.0.0",
     "Source": "winget"
   },
   {
     "Name": "MongoDB Compass Isolated Edition",
     "Id": "MongoDB.Compass.Isolated",
-    "Version": "1.54.1.0",
+    "Version": "1.55.0.0",
     "Source": "winget"
   },
   {
     "Name": "MongoDB Compass Readonly",
     "Id": "MongoDB.Compass.Readonly",
-    "Version": "1.54.1.0",
+    "Version": "1.55.0.0",
     "Source": "winget"
   },
   {
@@ -47564,7 +47906,7 @@
   {
     "Name": "Kimi",
     "Id": "MoonshotAI.Kimi",
-    "Version": "3.2.33",
+    "Version": "3.2.35",
     "Source": "winget"
   },
   {
@@ -47630,7 +47972,7 @@
   {
     "Name": "Morgen",
     "Id": "Morgen.Morgen",
-    "Version": "4.7.0",
+    "Version": "4.7.1",
     "Source": "winget"
   },
   {
@@ -50648,7 +50990,7 @@
   {
     "Name": "TideSI",
     "Id": "Muddyblack.Tidesi",
-    "Version": "4.1.2",
+    "Version": "4.1.7",
     "Source": "winget"
   },
   {
@@ -50750,13 +51092,13 @@
   {
     "Name": "Multica CLI",
     "Id": "Multica.MulticaCLI",
-    "Version": "0.17.2",
+    "Version": "0.17.4",
     "Source": "winget"
   },
   {
     "Name": "Multica",
     "Id": "Multica.MulticaDesktop",
-    "Version": "0.17.2",
+    "Version": "0.17.4",
     "Source": "winget"
   },
   {
@@ -50786,7 +51128,7 @@
   {
     "Name": "Taskbar Groups Fluent",
     "Id": "Mun1to.TaskbarGroupsFluent",
-    "Version": "1.10.15",
+    "Version": "1.10.17",
     "Source": "winget"
   },
   {
@@ -50882,7 +51224,7 @@
   {
     "Name": "YiLink",
     "Id": "MyCloudGame.YiLink",
-    "Version": "1.0.3",
+    "Version": "1.0.4",
     "Source": "winget"
   },
   {
@@ -51098,7 +51440,7 @@
   {
     "Name": "Wrok",
     "Id": "NASS.Wrok",
-    "Version": "2.3.0",
+    "Version": "2.3.1",
     "Source": "winget"
   },
   {
@@ -51116,7 +51458,7 @@
   {
     "Name": "NAS Salvage",
     "Id": "NASSalvage.NASSalvage",
-    "Version": "1.0.45",
+    "Version": "1.0.46",
     "Source": "winget"
   },
   {
@@ -51608,7 +51950,7 @@
   {
     "Name": "AMLL TTML Tool",
     "Id": "NaeNaeTart.AMLLTTMLTool",
-    "Version": "0.26.0",
+    "Version": "0.27.0",
     "Source": "winget"
   },
   {
@@ -51692,7 +52034,7 @@
   {
     "Name": "nsc",
     "Id": "Namespace.nsc",
-    "Version": "0.0.612",
+    "Version": "0.0.614",
     "Source": "winget"
   },
   {
@@ -51948,6 +52290,12 @@
     "Source": "winget"
   },
   {
+    "Name": "MeshCentral Windows Client",
+    "Id": "Nebur692.MeshCentralClient",
+    "Version": "0.14.0",
+    "Source": "winget"
+  },
+  {
     "Name": "EyeRest",
     "Id": "NecdetSanli.EyeRest",
     "Version": "1.3.0",
@@ -52142,13 +52490,13 @@
   {
     "Name": "网易叭哥说",
     "Id": "NetEase.BaGeShuo",
-    "Version": "1.3.2",
+    "Version": "1.3.3",
     "Source": "winget"
   },
   {
     "Name": "网易云音乐",
     "Id": "NetEase.CloudMusic",
-    "Version": "3.1.45.205680",
+    "Version": "3.1.46.205697",
     "Source": "winget"
   },
   {
@@ -52232,7 +52580,7 @@
   {
     "Name": "NetSentinel",
     "Id": "NetSentinel.NetSentinel",
-    "Version": "2.8.0",
+    "Version": "2.9.1",
     "Source": "winget"
   },
   {
@@ -52268,7 +52616,7 @@
   {
     "Name": "Netbird",
     "Id": "Netbird.Netbird",
-    "Version": "0.85.2",
+    "Version": "0.86.0",
     "Source": "winget"
   },
   {
@@ -52310,7 +52658,7 @@
   {
     "Name": "Netmaker",
     "Id": "Netmaker.Netmaker",
-    "Version": "1.8.0",
+    "Version": "1.8.5",
     "Source": "winget"
   },
   {
@@ -52394,7 +52742,7 @@
   {
     "Name": "CodeNomad",
     "Id": "NeuralNomadsAI.CodeNomad",
-    "Version": "2.0.7",
+    "Version": "2.1.0",
     "Source": "winget"
   },
   {
@@ -52826,7 +53174,7 @@
   {
     "Name": "Nightmare TV",
     "Id": "NightmareTv.NightmareTV",
-    "Version": "2.4.1",
+    "Version": "2.5.0",
     "Source": "winget"
   },
   {
@@ -52839,6 +53187,12 @@
     "Name": "NIIMBOT for Windows",
     "Id": "Niimbot.NIIMBOT",
     "Version": "3.12.7",
+    "Source": "winget"
+  },
+  {
+    "Name": "BananaConn",
+    "Id": "NijG.BananaConn",
+    "Version": "0.7.55",
     "Source": "winget"
   },
   {
@@ -52874,7 +53228,7 @@
   {
     "Name": "Strata",
     "Id": "Niko1221.Strata",
-    "Version": "0.2.40",
+    "Version": "0.2.42",
     "Source": "winget"
   },
   {
@@ -52922,7 +53276,7 @@
   {
     "Name": "Nimbus",
     "Id": "NimbusAgent.Nimbus",
-    "Version": "12.15.1",
+    "Version": "12.19.2",
     "Source": "winget"
   },
   {
@@ -53310,6 +53664,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Socrates",
+    "Id": "Nireus79.Socrates",
+    "Version": "0.1.0-beta.5",
+    "Source": "winget"
+  },
+  {
     "Name": "SerialFlow CLI",
     "Id": "Nirosoftware.SerialFlow",
     "Version": "0.4.0",
@@ -53636,7 +53996,7 @@
   {
     "Name": "RelayPony",
     "Id": "NorseHorse.RelayPony",
-    "Version": "5.0.1",
+    "Version": "5.0.2",
     "Source": "winget"
   },
   {
@@ -53648,7 +54008,7 @@
   {
     "Name": "LuminalShine",
     "Id": "NortheBridge.LuminalShine",
-    "Version": "26.11.1",
+    "Version": "26.12.0",
     "Source": "winget"
   },
   {
@@ -53720,7 +54080,7 @@
   {
     "Name": "Notion Calendar",
     "Id": "Notion.NotionCalendar",
-    "Version": "1.133.0",
+    "Version": "1.144.0",
     "Source": "winget"
   },
   {
@@ -53798,7 +54158,7 @@
   {
     "Name": "Novadeck",
     "Id": "Novadeck.Novadeck",
-    "Version": "1.27.16",
+    "Version": "1.27.25",
     "Source": "winget"
   },
   {
@@ -53900,7 +54260,7 @@
   {
     "Name": "Nub",
     "Id": "Nub.Nub",
-    "Version": "0.11.7",
+    "Version": "0.11.8",
     "Source": "winget"
   },
   {
@@ -53918,7 +54278,7 @@
   {
     "Name": "Nuclr Commander",
     "Id": "Nuclr.Commander",
-    "Version": "1.0.96",
+    "Version": "1.0.103",
     "Source": "winget"
   },
   {
@@ -53984,7 +54344,7 @@
   {
     "Name": "Nuphos",
     "Id": "Nuphos.Nuphos",
-    "Version": "0.178.0",
+    "Version": "0.180.2",
     "Source": "winget"
   },
   {
@@ -54176,7 +54536,7 @@
   {
     "Name": "Candeo",
     "Id": "O2CSI.Candeo",
-    "Version": "0.22.0",
+    "Version": "0.25.0",
     "Source": "winget"
   },
   {
@@ -54260,7 +54620,7 @@
   {
     "Name": "OE Classic",
     "Id": "OEClassic.OEClassic",
-    "Version": "5.4.1.0",
+    "Version": "5.5.0.0",
     "Source": "winget"
   },
   {
@@ -54326,7 +54686,7 @@
   {
     "Name": "O&O AutoBackup",
     "Id": "OO-Software.AutoBackup",
-    "Version": "8.2.1014",
+    "Version": "8.3.1029",
     "Source": "winget"
   },
   {
@@ -54500,7 +54860,7 @@
   {
     "Name": "kvx",
     "Id": "OakwoodCommons.kvx",
-    "Version": "0.19.0",
+    "Version": "0.23.0",
     "Source": "winget"
   },
   {
@@ -54554,7 +54914,7 @@
   {
     "Name": "ocenaudio",
     "Id": "Ocenaudio.Ocenaudio",
-    "Version": "3.22.4",
+    "Version": "3.22.5",
     "Source": "winget"
   },
   {
@@ -54578,13 +54938,13 @@
   {
     "Name": "octeliumctl",
     "Id": "Octelium.Octeliumctl",
-    "Version": "0.44.0",
+    "Version": "0.55.0",
     "Source": "winget"
   },
   {
     "Name": "octops",
     "Id": "Octelium.Octops",
-    "Version": "0.44.0",
+    "Version": "0.55.0",
     "Source": "winget"
   },
   {
@@ -54780,6 +55140,12 @@
     "Source": "winget"
   },
   {
+    "Name": "OkuRead",
+    "Id": "OkuFlow.OkuRead",
+    "Version": "0.2.38",
+    "Source": "winget"
+  },
+  {
     "Name": "ScreenCloud",
     "Id": "OlavSortlandThoresen.ScreenCloud",
     "Version": "1.5.3",
@@ -54878,7 +55244,7 @@
   {
     "Name": "ExifTool",
     "Id": "OliverBetz.ExifTool",
-    "Version": "13.70",
+    "Version": "13.71",
     "Source": "winget"
   },
   {
@@ -54908,13 +55274,13 @@
   {
     "Name": "Ollama",
     "Id": "Ollama.Ollama",
-    "Version": "0.40.25",
+    "Version": "0.40.26",
     "Source": "winget"
   },
   {
     "Name": "Ollama (Portable)",
     "Id": "Ollama.Ollama.Portable",
-    "Version": "0.40.25",
+    "Version": "0.40.26",
     "Source": "winget"
   },
   {
@@ -55130,7 +55496,7 @@
   {
     "Name": "Onion Board",
     "Id": "OnionAlien.OnionBoard",
-    "Version": "2.12.0",
+    "Version": "2.16.0",
     "Source": "winget"
   },
   {
@@ -55148,7 +55514,7 @@
   {
     "Name": "Onicord",
     "Id": "Oniverse.Onicord",
-    "Version": "0.5.0",
+    "Version": "0.5.2",
     "Source": "winget"
   },
   {
@@ -55184,13 +55550,13 @@
   {
     "Name": "Guestbay",
     "Id": "Ontiqo.Guestbay",
-    "Version": "1.9.1.0",
+    "Version": "2.0.0.0",
     "Source": "winget"
   },
   {
     "Name": "Leaf Viewer",
     "Id": "Ontiqo.LeafViewer",
-    "Version": "3.1.0.0",
+    "Version": "3.2.1.0",
     "Source": "winget"
   },
   {
@@ -55220,13 +55586,13 @@
   {
     "Name": "Open PDF Studio",
     "Id": "OpenAEC.OpenPDFStudio",
-    "Version": "2026.52.2",
+    "Version": "2026.52.7",
     "Source": "winget"
   },
   {
     "Name": "ChatGPT",
     "Id": "OpenAI.ChatGPT",
-    "Version": "26.1215.2850.0",
+    "Version": "26.1218.6710.0",
     "Source": "winget"
   },
   {
@@ -55268,7 +55634,7 @@
   {
     "Name": "PilotDeck",
     "Id": "OpenBMB.PilotDeck",
-    "Version": "2026.1221.0",
+    "Version": "2026.1225.1",
     "Source": "winget"
   },
   {
@@ -55292,7 +55658,7 @@
   {
     "Name": "Retune",
     "Id": "OpenCLICollective.Retune",
-    "Version": "0.3.144",
+    "Version": "0.3.145",
     "Source": "winget"
   },
   {
@@ -55304,7 +55670,7 @@
   {
     "Name": "Code Review CLI",
     "Id": "OpenCLICollective.codereview-cli",
-    "Version": "0.11.392",
+    "Version": "0.11.397",
     "Source": "winget"
   },
   {
@@ -55382,7 +55748,7 @@
   {
     "Name": "OpenChamber",
     "Id": "OpenChamber.OpenChamber",
-    "Version": "2.11.2",
+    "Version": "2.12.0",
     "Source": "winget"
   },
   {
@@ -55400,7 +55766,7 @@
   {
     "Name": "Open CoDesign",
     "Id": "OpenCoworkAI.OpenCoDesign",
-    "Version": "0.4.0",
+    "Version": "0.5.1",
     "Source": "winget"
   },
   {
@@ -55472,7 +55838,7 @@
   {
     "Name": "OpenExtract",
     "Id": "OpenExtract.OpenExtract",
-    "Version": "0.27.4",
+    "Version": "0.27.5",
     "Source": "winget"
   },
   {
@@ -55496,7 +55862,7 @@
   {
     "Name": "RustGIS",
     "Id": "OpenGeos.RustGIS",
-    "Version": "0.5.0",
+    "Version": "0.12.0",
     "Source": "winget"
   },
   {
@@ -55742,7 +56108,7 @@
   {
     "Name": "OpenList Desktop",
     "Id": "OpenListTeam.OpenListDesktop",
-    "Version": "0.7.0",
+    "Version": "0.9.1",
     "Source": "winget"
   },
   {
@@ -55916,7 +56282,7 @@
   {
     "Name": "OpenPencil",
     "Id": "OpenPencil.OpenPencil",
-    "Version": "0.18.0",
+    "Version": "0.19.0",
     "Source": "winget"
   },
   {
@@ -56000,13 +56366,13 @@
   {
     "Name": "OpenRocket",
     "Id": "OpenRocket.OpenRocket",
-    "Version": "23.09",
+    "Version": "24.12",
     "Source": "winget"
   },
   {
     "Name": "OpenRun",
     "Id": "OpenRunDev.OpenRun",
-    "Version": "1.2612.210",
+    "Version": "1.2612.230",
     "Source": "winget"
   },
   {
@@ -56090,7 +56456,7 @@
   {
     "Name": "Plover",
     "Id": "OpenStenoProject.Plover",
-    "Version": "5.4.2",
+    "Version": "5.4.3",
     "Source": "winget"
   },
   {
@@ -56210,7 +56576,7 @@
   {
     "Name": "OpenWhispr",
     "Id": "OpenWhispr.OpenWhispr",
-    "Version": "1.12.7",
+    "Version": "1.12.8",
     "Source": "winget"
   },
   {
@@ -56516,7 +56882,7 @@
   {
     "Name": "Pixelorama",
     "Id": "OramaInteractive.Pixelorama",
-    "Version": "1.2.4",
+    "Version": "1.2.5",
     "Source": "winget"
   },
   {
@@ -56636,7 +57002,7 @@
   {
     "Name": "Orkas",
     "Id": "Orkas-AI.Orkas",
-    "Version": "3.0.1",
+    "Version": "3.5.1",
     "Source": "winget"
   },
   {
@@ -56804,7 +57170,7 @@
   {
     "Name": "Outcasts Lorekeel",
     "Id": "Outcasts.Lorekeel",
-    "Version": "0.7.12",
+    "Version": "0.8.0",
     "Source": "winget"
   },
   {
@@ -56954,7 +57320,7 @@
   {
     "Name": "Oxolan",
     "Id": "Oxolan.Oxolan",
-    "Version": "1.6.0",
+    "Version": "1.6.3",
     "Source": "winget"
   },
   {
@@ -57254,7 +57620,7 @@
   {
     "Name": "PikPak",
     "Id": "PIKCLOUD.PikPak",
-    "Version": "2.17.1",
+    "Version": "2.18.0",
     "Source": "winget"
   },
   {
@@ -57410,7 +57776,7 @@
   {
     "Name": "UVtools",
     "Id": "PTRTECH.UVtools",
-    "Version": "7.2.3",
+    "Version": "7.2.4",
     "Source": "winget"
   },
   {
@@ -57572,7 +57938,7 @@
   {
     "Name": "Pane",
     "Id": "Pane.Pane",
-    "Version": "0.5.10",
+    "Version": "0.5.11",
     "Source": "winget"
   },
   {
@@ -58110,9 +58476,15 @@
     "Source": "winget"
   },
   {
+    "Name": "repoke",
+    "Id": "PavelDelPozo.repoke",
+    "Version": "0.8.1",
+    "Source": "winget"
+  },
+  {
     "Name": "Tandem Commander",
     "Id": "PavelStupka.TandemCommander",
-    "Version": "0.6.1",
+    "Version": "0.7.0",
     "Source": "winget"
   },
   {
@@ -58130,7 +58502,7 @@
   {
     "Name": "Pakko CLI",
     "Id": "PavloRybchenko.PakkoCLI",
-    "Version": "1.7.2",
+    "Version": "1.14.2",
     "Source": "winget"
   },
   {
@@ -58172,7 +58544,7 @@
   {
     "Name": "Pass Order",
     "Id": "PaytaLab.PassOrder",
-    "Version": "3.5.3.0",
+    "Version": "3.5.4.0",
     "Source": "winget"
   },
   {
@@ -58232,7 +58604,7 @@
   {
     "Name": "Harmony",
     "Id": "Pencil9.Harmony",
-    "Version": "1.7.0",
+    "Version": "1.7.1",
     "Source": "winget"
   },
   {
@@ -58388,7 +58760,7 @@
   {
     "Name": "foobar2000 Free Encoder Pack",
     "Id": "PeterPawlowski.foobar2000.EncoderPack",
-    "Version": "2026-03-13",
+    "Version": "2026-12-23",
     "Source": "winget"
   },
   {
@@ -58460,13 +58832,13 @@
   {
     "Name": "VKey",
     "Id": "PhatMT97.VKey",
-    "Version": "4.4.0",
+    "Version": "4.4.1",
     "Source": "winget"
   },
   {
     "Name": "VKey Classic",
     "Id": "PhatMT97.VKey.Classic",
-    "Version": "4.4.0",
+    "Version": "4.4.1",
     "Source": "winget"
   },
   {
@@ -58688,7 +59060,7 @@
   {
     "Name": "cadenas",
     "Id": "PierreEbele.cadenas",
-    "Version": "1.7.1",
+    "Version": "1.8.0",
     "Source": "winget"
   },
   {
@@ -58886,7 +59258,7 @@
   {
     "Name": "像素蛋糕",
     "Id": "PixCake.PixCake",
-    "Version": "10.2.5-17",
+    "Version": "10.2.5-23",
     "Source": "winget"
   },
   {
@@ -58898,7 +59270,7 @@
   {
     "Name": "PixPin (Beta)",
     "Id": "PixPin.PixPin.Beta",
-    "Version": "3.8.1.1",
+    "Version": "3.8.2.3",
     "Source": "winget"
   },
   {
@@ -59006,7 +59378,7 @@
   {
     "Name": "Playnite",
     "Id": "Playnite.Playnite",
-    "Version": "10.67",
+    "Version": "10.68",
     "Source": "winget"
   },
   {
@@ -59072,7 +59444,7 @@
   {
     "Name": "Plexamp",
     "Id": "Plex.Plexamp",
-    "Version": "4.75.1",
+    "Version": "5.0.1",
     "Source": "winget"
   },
   {
@@ -59156,7 +59528,7 @@
   {
     "Name": "BluetoothDevicePairing",
     "Id": "PolarGoose.BluetoothDevicePairing",
-    "Version": "14.0",
+    "Version": "15.0",
     "Source": "winget"
   },
   {
@@ -59252,7 +59624,7 @@
   {
     "Name": "POLYV云直播",
     "Id": "Polyv.PolyvLive",
-    "Version": "4.40.0.0",
+    "Version": "4.41.0.0",
     "Source": "winget"
   },
   {
@@ -59648,7 +60020,7 @@
   {
     "Name": "Power Platform ToolBox",
     "Id": "PowerPlatformToolBox.PowerPlatformToolBox",
-    "Version": "1.2.8",
+    "Version": "1.2.9",
     "Source": "winget"
   },
   {
@@ -59672,7 +60044,7 @@
   {
     "Name": "OpenTokenUsage",
     "Id": "PowerUserZ.OpenTokenUsage",
-    "Version": "0.10.0",
+    "Version": "0.10.1",
     "Source": "winget"
   },
   {
@@ -60036,9 +60408,15 @@
     "Source": "winget"
   },
   {
+    "Name": "Lenovo LOQ Backlight Customizer",
+    "Id": "PrinceRaj.LenovoLOQBacklightCustomizer",
+    "Version": "1.0.1",
+    "Source": "winget"
+  },
+  {
     "Name": "FlowPrompter",
     "Id": "Principle.FlowPrompter",
-    "Version": "2.0.61",
+    "Version": "2.0.62",
     "Source": "winget"
   },
   {
@@ -60074,7 +60452,7 @@
   {
     "Name": "PrivadoVPN",
     "Id": "PrivadoNetworksAG.PrivadoVPN",
-    "Version": "4.1.4.0",
+    "Version": "4.2.0.0",
     "Source": "winget"
   },
   {
@@ -60170,7 +60548,7 @@
   {
     "Name": "ProgDVB Free",
     "Id": "Prog.ProgDVB.Free",
-    "Version": "7.80.4",
+    "Version": "7.80.5",
     "Source": "winget"
   },
   {
@@ -60266,7 +60644,7 @@
   {
     "Name": "WindowLayout",
     "Id": "ProjectTeamForYou.WindowLayout",
-    "Version": "1.16.0",
+    "Version": "1.19.3",
     "Source": "winget"
   },
   {
@@ -60284,13 +60662,13 @@
   {
     "Name": "Proma",
     "Id": "Proma.Proma",
-    "Version": "0.25.29",
+    "Version": "0.25.62",
     "Source": "winget"
   },
   {
     "Name": "Bottleneck",
     "Id": "PromecSystems.Bottleneck",
-    "Version": "1.6.38",
+    "Version": "1.6.40",
     "Source": "winget"
   },
   {
@@ -60494,7 +60872,7 @@
   {
     "Name": "Kimoyo",
     "Id": "Pulkitxm.Kimoyo",
-    "Version": "0.7.40",
+    "Version": "0.7.46",
     "Source": "winget"
   },
   {
@@ -60774,6 +61152,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Q-0 AI",
+    "Id": "Q0.AI",
+    "Version": "3.2.21",
+    "Source": "winget"
+  },
+  {
     "Name": "GMX MillionenKlick",
     "Id": "Q14siX.de.GMXMillionenKlick",
     "Version": "1.0.0.0",
@@ -61022,7 +61406,7 @@
   {
     "Name": "黑盒语音",
     "Id": "Qingfeng.HeyboxChat",
-    "Version": "1.66.0",
+    "Version": "1.66.1",
     "Source": "winget"
   },
   {
@@ -61034,13 +61418,13 @@
   {
     "Name": "青简",
     "Id": "Qingjian.Qingjian",
-    "Version": "0.3.5",
+    "Version": "0.4.1",
     "Source": "winget"
   },
   {
     "Name": "PingYi",
     "Id": "Qingshihuan.PingYi",
-    "Version": "0.10.3",
+    "Version": "0.11.0",
     "Source": "winget"
   },
   {
@@ -61094,7 +61478,7 @@
   {
     "Name": "QBrowse",
     "Id": "QuBI.QBrowse",
-    "Version": "1.6.4",
+    "Version": "1.6.5",
     "Source": "winget"
   },
   {
@@ -61124,13 +61508,19 @@
   {
     "Name": "Qualcomm GenieX CLI",
     "Id": "Qualcomm.GenieX.CLI",
-    "Version": "0.13.0",
+    "Version": "0.14.0",
     "Source": "winget"
   },
   {
     "Name": "Qualcomm Hexagon NPU Driver",
     "Id": "Qualcomm.HexagonNPUDriver",
     "Version": "1.0.0.14",
+    "Source": "winget"
+  },
+  {
+    "Name": "Qualcomm Launcher",
+    "Id": "Qualcomm.Launcher",
+    "Version": "2.2",
     "Source": "winget"
   },
   {
@@ -61436,7 +61826,7 @@
   {
     "Name": "Writer Studio",
     "Id": "RALIST.WriterStudio",
-    "Version": "1.50.1",
+    "Version": "1.51.0",
     "Source": "winget"
   },
   {
@@ -61898,7 +62288,7 @@
   {
     "Name": "Rainmeter",
     "Id": "Rainmeter.Rainmeter",
-    "Version": "5.0.1.5402",
+    "Version": "5.0.2.5423",
     "Source": "winget"
   },
   {
@@ -62348,7 +62738,7 @@
   {
     "Name": "Rebon",
     "Id": "RebonAI.RebonDesktop",
-    "Version": "1.36.1",
+    "Version": "1.39.0",
     "Source": "winget"
   },
   {
@@ -62780,7 +63170,7 @@
   {
     "Name": "Reliant",
     "Id": "ReliantLabs.Reliant",
-    "Version": "1.82.0",
+    "Version": "1.91.0",
     "Source": "winget"
   },
   {
@@ -62804,7 +63194,7 @@
   {
     "Name": "FanControl",
     "Id": "Rem0o.FanControl",
-    "Version": "290",
+    "Version": "291",
     "Source": "winget"
   },
   {
@@ -62858,7 +63248,7 @@
   {
     "Name": "Remote Utilities Server",
     "Id": "RemoteUtilities.Server",
-    "Version": "3.5.8.0",
+    "Version": "3.5.9.0",
     "Source": "winget"
   },
   {
@@ -62912,7 +63302,7 @@
   {
     "Name": "Renoise",
     "Id": "Renoise.Renoise",
-    "Version": "3.4.4",
+    "Version": "3.5.5",
     "Source": "winget"
   },
   {
@@ -63192,6 +63582,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Lorenz",
+    "Id": "Rheosoft.Lorenz",
+    "Version": "0.1.0",
+    "Source": "winget"
+  },
+  {
     "Name": "Trading Paints",
     "Id": "Rhinode.TradingPaints",
     "Version": "2.0.37",
@@ -63290,7 +63686,7 @@
   {
     "Name": "RidoGuard",
     "Id": "RidoIT.RidoGuard",
-    "Version": "1.3.8",
+    "Version": "1.3.9",
     "Source": "winget"
   },
   {
@@ -63668,7 +64064,7 @@
   {
     "Name": "RiverScript",
     "Id": "RiverScript.RiverScript",
-    "Version": "1.5.1",
+    "Version": "1.5.2",
     "Source": "winget"
   },
   {
@@ -63692,13 +64088,13 @@
   {
     "Name": "smtp4dev",
     "Id": "Rnwood.Smtp4dev",
-    "Version": "3.16.1",
+    "Version": "3.19.0",
     "Source": "winget"
   },
   {
     "Name": "smtp4dev desktop",
     "Id": "Rnwood.Smtp4dev.Desktop",
-    "Version": "3.16.1",
+    "Version": "3.21.0",
     "Source": "winget"
   },
   {
@@ -63758,7 +64154,7 @@
   {
     "Name": "PDFKeeper",
     "Id": "RobertFFrasca.PDFKeeper",
-    "Version": "12.0.1",
+    "Version": "12.1.0",
     "Source": "winget"
   },
   {
@@ -64100,7 +64496,7 @@
   {
     "Name": "MicCamWatch",
     "Id": "RomanCuisset.MicCamWatch",
-    "Version": "0.22.2",
+    "Version": "0.23.0",
     "Source": "winget"
   },
   {
@@ -64152,9 +64548,15 @@
     "Source": "winget"
   },
   {
+    "Name": "NOC Dashboard",
+    "Id": "RonaldGoodchild.NOCDashboard",
+    "Version": "3.0.0",
+    "Source": "winget"
+  },
+  {
     "Name": "Grok App",
     "Id": "RongleCat.GrokApp",
-    "Version": "0.2.51",
+    "Version": "0.2.54",
     "Source": "winget"
   },
   {
@@ -64196,7 +64598,7 @@
   {
     "Name": "Password Safe",
     "Id": "RonyShapiro.PasswordSafe",
-    "Version": "3.73.0",
+    "Version": "3.74.0",
     "Source": "winget"
   },
   {
@@ -64214,7 +64616,7 @@
   {
     "Name": "Rooste SSH",
     "Id": "RoosteSSH.RoosteSSH",
-    "Version": "0.5.1",
+    "Version": "0.7.0",
     "Source": "winget"
   },
   {
@@ -64274,7 +64676,7 @@
   {
     "Name": "asc",
     "Id": "Rorkai.ASC",
-    "Version": "7.21.6",
+    "Version": "7.22.1",
     "Source": "winget"
   },
   {
@@ -64568,13 +64970,13 @@
   {
     "Name": "AoM Counters",
     "Id": "Rupprath.AoMCounters",
-    "Version": "1.0.0",
+    "Version": "1.1.0",
     "Source": "winget"
   },
   {
     "Name": "ModelMeter",
     "Id": "Rupprath.ModelMeter",
-    "Version": "1.3.0",
+    "Version": "1.4.0",
     "Source": "winget"
   },
   {
@@ -64616,19 +65018,19 @@
   {
     "Name": "Rust (GNU)",
     "Id": "Rustlang.Rust.GNU",
-    "Version": "1.100.1",
+    "Version": "1.101.0",
     "Source": "winget"
   },
   {
     "Name": "Rust (GNU LLVM)",
     "Id": "Rustlang.Rust.GNU.LLVM",
-    "Version": "1.100.1",
+    "Version": "1.101.0",
     "Source": "winget"
   },
   {
     "Name": "Rust (MSVC)",
     "Id": "Rustlang.Rust.MSVC",
-    "Version": "1.100.1",
+    "Version": "1.101.0",
     "Source": "winget"
   },
   {
@@ -64952,13 +65354,13 @@
   {
     "Name": "HEIC Studio",
     "Id": "SCSoftware.HEICStudio",
-    "Version": "1.2.9",
+    "Version": "1.2.12",
     "Source": "winget"
   },
   {
     "Name": "SC Utility Suite",
     "Id": "SCSoftware.UtilitySuite",
-    "Version": "1.2.9",
+    "Version": "1.2.12",
     "Source": "winget"
   },
   {
@@ -65174,7 +65576,7 @@
   {
     "Name": "NInfer RTX 4090",
     "Id": "SPKC.NInferRTX4090",
-    "Version": "0.1.27",
+    "Version": "0.1.29",
     "Source": "winget"
   },
   {
@@ -65204,7 +65606,7 @@
   {
     "Name": "SRWare Iron",
     "Id": "SRWare.Iron",
-    "Version": "154.0.8100.0",
+    "Version": "159.0.8350.0",
     "Source": "winget"
   },
   {
@@ -65312,7 +65714,7 @@
   {
     "Name": "Media Preservation Frontend",
     "Id": "SabreTools.MPF",
-    "Version": "3.12.0",
+    "Version": "4.0.0",
     "Source": "winget"
   },
   {
@@ -65940,6 +66342,12 @@
     "Source": "winget"
   },
   {
+    "Name": "InstaWords",
+    "Id": "Sarmad.InstaWords",
+    "Version": "1.1.0",
+    "Source": "winget"
+  },
+  {
     "Name": "Audacium",
     "Id": "SartoxOnlyGNU.Audacium",
     "Version": "1.0.0",
@@ -66060,6 +66468,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Winsta",
+    "Id": "Savoreux.Winsta",
+    "Version": "0.1.0",
+    "Source": "winget"
+  },
+  {
     "Name": "Lighthouse Studio",
     "Id": "SawtoothSoftware.LighthouseStudio",
     "Version": "9.17.4",
@@ -66146,7 +66560,7 @@
   {
     "Name": "Hatoba",
     "Id": "ScarletKc.Hatoba",
-    "Version": "0.9.2",
+    "Version": "0.9.3",
     "Source": "winget"
   },
   {
@@ -66320,7 +66734,7 @@
   {
     "Name": "Capy",
     "Id": "Scrapybara.Capy",
-    "Version": "0.13.2",
+    "Version": "0.13.3",
     "Source": "winget"
   },
   {
@@ -66386,7 +66800,7 @@
   {
     "Name": "SculptForge",
     "Id": "SculptForge.SculptForge",
-    "Version": "0.16.23",
+    "Version": "0.16.25",
     "Source": "winget"
   },
   {
@@ -66446,7 +66860,7 @@
   {
     "Name": "Netpas Estimator & Tramper",
     "Id": "Seafuture.NetpasEstimatorTramper",
-    "Version": "5.2",
+    "Version": "5.3",
     "Source": "winget"
   },
   {
@@ -66494,7 +66908,7 @@
   {
     "Name": "SeaMeet Snap Recorder",
     "Id": "SeasaltAI.SeaMeetSnapRecorder",
-    "Version": "6.5.0",
+    "Version": "6.6.0",
     "Source": "winget"
   },
   {
@@ -66626,13 +67040,13 @@
   {
     "Name": "SeeBoop",
     "Id": "SeeBoop.SeeBoop",
-    "Version": "1.0.13",
+    "Version": "1.0.14",
     "Source": "winget"
   },
   {
     "Name": "Seelen UI",
     "Id": "Seelen.SeelenUI",
-    "Version": "2.8.12",
+    "Version": "2.9.0",
     "Source": "winget"
   },
   {
@@ -66740,7 +67154,7 @@
   {
     "Name": "希沃输入法",
     "Id": "Seewo.SeewoInput",
-    "Version": "1.2.3.932",
+    "Version": "1.2.3.934",
     "Source": "winget"
   },
   {
@@ -66854,7 +67268,7 @@
   {
     "Name": "jAER",
     "Id": "SensorsINI.jAER",
-    "Version": "3.8.0",
+    "Version": "3.10.0",
     "Source": "winget"
   },
   {
@@ -66962,7 +67376,7 @@
   {
     "Name": "Caramba Switcher",
     "Id": "SergeyMoskalev.CarambaSwitcher",
-    "Version": "2026.12.05.1",
+    "Version": "2026.12.24.2",
     "Source": "winget"
   },
   {
@@ -67262,7 +67676,7 @@
   {
     "Name": "BitBoxApp",
     "Id": "ShiftCryptoAG.BitBoxApp",
-    "Version": "4.48.5.0",
+    "Version": "4.53.2.0",
     "Source": "winget"
   },
   {
@@ -67482,6 +67896,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Cooonfig",
+    "Id": "SiakHooi.Cooonfig",
+    "Version": "0.2.0",
+    "Source": "winget"
+  },
+  {
     "Name": "JexlExecutor",
     "Id": "SiakHooi.JexlExecutor",
     "Version": "1.6.4",
@@ -67574,13 +67994,13 @@
   {
     "Name": "omnictl",
     "Id": "Sidero.omnictl",
-    "Version": "1.15.1",
+    "Version": "1.15.2",
     "Source": "winget"
   },
   {
     "Name": "talosctl",
     "Id": "Sidero.talosctl",
-    "Version": "1.14.9",
+    "Version": "1.15.0",
     "Source": "winget"
   },
   {
@@ -67700,7 +68120,7 @@
   {
     "Name": "Visual Analyser version",
     "Id": "SillanumSoftware.VisualAnalyser",
-    "Version": "27.12",
+    "Version": "27.13",
     "Source": "winget"
   },
   {
@@ -68060,7 +68480,7 @@
   {
     "Name": "Robo-XCopy",
     "Id": "Skyflash.RoboXCopy",
-    "Version": "0.1.1",
+    "Version": "0.2.0",
     "Source": "winget"
   },
   {
@@ -68372,7 +68792,7 @@
   {
     "Name": "SmoothCSV",
     "Id": "SmoothCSV.SmoothCSV",
-    "Version": "3.25.1",
+    "Version": "3.27.2",
     "Source": "winget"
   },
   {
@@ -68718,6 +69138,12 @@
     "Source": "winget"
   },
   {
+    "Name": "AI Photo Editor",
+    "Id": "SoftOrbits.AIPhotoEditor",
+    "Version": "11.1",
+    "Source": "winget"
+  },
+  {
     "Name": "Auto Video Redaction Software",
     "Id": "SoftOrbits.AutoVideoRedactionSoftware",
     "Version": "1.14",
@@ -68730,9 +69156,27 @@
     "Source": "winget"
   },
   {
+    "Name": "CSV to PDF Converter",
+    "Id": "SoftOrbits.CSVToPDFConverter",
+    "Version": "1.6",
+    "Source": "winget"
+  },
+  {
+    "Name": "CSV to VCF Converter",
+    "Id": "SoftOrbits.CSVToVCFConverter",
+    "Version": "1.0",
+    "Source": "winget"
+  },
+  {
     "Name": "Corrupted SSD Recovery Tool",
     "Id": "SoftOrbits.CorruptedSSDRecoveryTool",
     "Version": "4.5",
+    "Source": "winget"
+  },
+  {
+    "Name": "SoftOrbits Digital Photo Suite",
+    "Id": "SoftOrbits.DigitalPhotoSuite",
+    "Version": "16.5",
     "Source": "winget"
   },
   {
@@ -68754,6 +69198,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Flash Drive Recovery",
+    "Id": "SoftOrbits.FlashDriveRecovery",
+    "Version": "4.8",
+    "Source": "winget"
+  },
+  {
     "Name": "Folder Password Protector",
     "Id": "SoftOrbits.FolderPasswordProtector",
     "Version": "3.3",
@@ -68772,6 +69222,12 @@
     "Source": "winget"
   },
   {
+    "Name": "MBOX Viewer Tool",
+    "Id": "SoftOrbits.MBOXViewerTool",
+    "Version": "3.2",
+    "Source": "winget"
+  },
+  {
     "Name": "MSG to EML Converter",
     "Id": "SoftOrbits.MSGToEMLConverter",
     "Version": "1.3",
@@ -68780,7 +69236,13 @@
   {
     "Name": "MSG to PDF Converter",
     "Id": "SoftOrbits.MSGToPDFConverter",
-    "Version": "1.3",
+    "Version": "1.9",
+    "Source": "winget"
+  },
+  {
+    "Name": "NSF to PST Converter Tool",
+    "Id": "SoftOrbits.NSFToPSTConverterTool",
+    "Version": "1.5",
     "Source": "winget"
   },
   {
@@ -68790,15 +69252,33 @@
     "Source": "winget"
   },
   {
+    "Name": "Outlook Duplicate Remover",
+    "Id": "SoftOrbits.OutlookDuplicateRemover",
+    "Version": "1.4",
+    "Source": "winget"
+  },
+  {
     "Name": "Outlook PST Password Recovery",
     "Id": "SoftOrbits.OutlookPSTPasswordRecovery",
     "Version": "1.5",
     "Source": "winget"
   },
   {
+    "Name": "PC Optimizer Software - Speed Up",
+    "Id": "SoftOrbits.PCOptimizerSoftware",
+    "Version": "1.3",
+    "Source": "winget"
+  },
+  {
     "Name": "PDF Password Recovery",
     "Id": "SoftOrbits.PDFPasswordRecovery",
     "Version": "1.2",
+    "Source": "winget"
+  },
+  {
+    "Name": "PDF to CSV Converter",
+    "Id": "SoftOrbits.PDFToCSVConverter",
+    "Version": "2.15",
     "Source": "winget"
   },
   {
@@ -68820,9 +69300,33 @@
     "Source": "winget"
   },
   {
+    "Name": "PST to PDF Converter",
+    "Id": "SoftOrbits.PSTToPDFConverter",
+    "Version": "1.3",
+    "Source": "winget"
+  },
+  {
+    "Name": "Password Remover Tool for PowerPoint",
+    "Id": "SoftOrbits.PasswordRemoverToolForPowerPoint",
+    "Version": "1.2",
+    "Source": "winget"
+  },
+  {
+    "Name": "Photo Retoucher",
+    "Id": "SoftOrbits.PhotoRetoucher",
+    "Version": "14.10",
+    "Source": "winget"
+  },
+  {
     "Name": "Photo Stamp Remover",
     "Id": "SoftOrbits.PhotoStampRemover",
     "Version": "19.1",
+    "Source": "winget"
+  },
+  {
+    "Name": "Picture Doctor",
+    "Id": "SoftOrbits.PictureDoctor",
+    "Version": "4.0",
     "Source": "winget"
   },
   {
@@ -68832,9 +69336,33 @@
     "Source": "winget"
   },
   {
+    "Name": "QIF to QBO Converter",
+    "Id": "SoftOrbits.QIFToQBOConverter",
+    "Version": "1.1",
+    "Source": "winget"
+  },
+  {
+    "Name": "SayOnce - Voice Dictation Software",
+    "Id": "SoftOrbits.SayOnce",
+    "Version": "1.3.0",
+    "Source": "winget"
+  },
+  {
     "Name": "Sketch Drawer",
     "Id": "SoftOrbits.SketchDrawer",
     "Version": "13.1",
+    "Source": "winget"
+  },
+  {
+    "Name": "USB Drive Encryption",
+    "Id": "SoftOrbits.USBDriveEncryption",
+    "Version": "3.3",
+    "Source": "winget"
+  },
+  {
+    "Name": "ZIP Password Recovery",
+    "Id": "SoftOrbits.ZIPPasswordRecovery",
+    "Version": "1.2",
     "Source": "winget"
   },
   {
@@ -69386,7 +69914,7 @@
   {
     "Name": "Total Thunderbird Converter Pro",
     "Id": "Softplicity.TotalThunderbirdConverterPro",
-    "Version": "5.1.9842.26214",
+    "Version": "5.1.9852.43086",
     "Source": "winget"
   },
   {
@@ -69530,7 +70058,7 @@
   {
     "Name": "Q-Dir",
     "Id": "SoftwareOK.Q-Dir",
-    "Version": "12.91",
+    "Version": "12.92",
     "Source": "winget"
   },
   {
@@ -69920,13 +70448,19 @@
   {
     "Name": "Nexa SQL",
     "Id": "SosomLab.NexaSQL",
-    "Version": "0.14.2",
+    "Version": "0.15.1",
     "Source": "winget"
   },
   {
     "Name": "nShiftSpace",
     "Id": "SosomLab.nShiftSpace",
     "Version": "0.3.2",
+    "Source": "winget"
+  },
+  {
+    "Name": "InstantClone",
+    "Id": "Soulhackzlol.InstantClone",
+    "Version": "0.2.2",
     "Source": "winget"
   },
   {
@@ -69998,7 +70532,7 @@
   {
     "Name": "Amp CLI",
     "Id": "Sourcegraph.Amp",
-    "Version": "0.0.1798012850-g854f0b",
+    "Version": "0.0.1798200054-gda733e",
     "Source": "winget"
   },
   {
@@ -70052,7 +70586,7 @@
   {
     "Name": "Boltex",
     "Id": "Sparcle.BoltEnterprise",
-    "Version": "1.0.7",
+    "Version": "1.0.10",
     "Source": "winget"
   },
   {
@@ -70136,7 +70670,7 @@
   {
     "Name": "Special K",
     "Id": "SpecialK.SpecialK",
-    "Version": "26.12.22.1 (Frosted K 9403a2b8)",
+    "Version": "26.12.24.7",
     "Source": "winget"
   },
   {
@@ -70484,7 +71018,7 @@
   {
     "Name": "Orca",
     "Id": "StablyAI.Orca",
-    "Version": "1.4.317",
+    "Version": "1.4.322",
     "Source": "winget"
   },
   {
@@ -71108,7 +71642,7 @@
   {
     "Name": "KillerShell",
     "Id": "SteveTheKiller.KillerShell",
-    "Version": "1.8.1",
+    "Version": "1.8.2",
     "Source": "winget"
   },
   {
@@ -71168,7 +71702,7 @@
   {
     "Name": "Stirling-PDF",
     "Id": "StirlingTools.StirlingPDF",
-    "Version": "3.6.2",
+    "Version": "3.6.3",
     "Source": "winget"
   },
   {
@@ -71348,7 +71882,7 @@
   {
     "Name": "Stretchly",
     "Id": "Stretchly.Stretchly",
-    "Version": "1.22.1",
+    "Version": "1.23.0",
     "Source": "winget"
   },
   {
@@ -71432,7 +71966,7 @@
   {
     "Name": "ProtoPie",
     "Id": "StudioXID.ProtoPie",
-    "Version": "8.3.1",
+    "Version": "10.7.0",
     "Source": "winget"
   },
   {
@@ -71486,7 +72020,7 @@
   {
     "Name": "ControlFreak",
     "Id": "SubhransuDe.ControlFreak",
-    "Version": "0.1.0",
+    "Version": "0.4.0",
     "Source": "winget"
   },
   {
@@ -71558,7 +72092,7 @@
   {
     "Name": "Endstate",
     "Id": "SubstrateSystems.Endstate",
-    "Version": "3.18.1",
+    "Version": "3.18.2",
     "Source": "winget"
   },
   {
@@ -71768,7 +72302,7 @@
   {
     "Name": "UPDF",
     "Id": "Superace.UPDF",
-    "Version": "3.1.0.724",
+    "Version": "3.1.1.744",
     "Source": "winget"
   },
   {
@@ -71786,13 +72320,13 @@
   {
     "Name": "Surco",
     "Id": "SurcoApp.Surco",
-    "Version": "1.54.0",
+    "Version": "1.56.0",
     "Source": "winget"
   },
   {
     "Name": "Gemini Desktop",
     "Id": "SureshJanakiReddy.GeminiDesktop",
-    "Version": "0.22.0",
+    "Version": "0.24.0",
     "Source": "winget"
   },
   {
@@ -71910,6 +72444,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Swiftwave Tweaks",
+    "Id": "Swiftwave.SwiftwaveTweaks",
+    "Version": "3.1.0",
+    "Source": "winget"
+  },
+  {
     "Name": "Pendulums",
     "Id": "SwingTeam.Pendulums",
     "Version": "1.1.0",
@@ -71919,6 +72459,12 @@
     "Name": "Swit",
     "Id": "SwitTechnologiesInc.Swit",
     "Version": "12.2.13",
+    "Source": "winget"
+  },
+  {
+    "Name": "Deskvert",
+    "Id": "Syedtaj7.Deskvert",
+    "Version": "1.17.0",
     "Source": "winget"
   },
   {
@@ -71936,7 +72482,7 @@
   {
     "Name": "anymd",
     "Id": "Sylphx.anymd",
-    "Version": "8.5.4",
+    "Version": "8.5.19",
     "Source": "winget"
   },
   {
@@ -72086,7 +72632,7 @@
   {
     "Name": "Synheart",
     "Id": "SynheartAI.Synheart",
-    "Version": "0.46.2",
+    "Version": "0.47.0",
     "Source": "winget"
   },
   {
@@ -72206,7 +72752,7 @@
   {
     "Name": "OpenBot",
     "Id": "SynthetifyLabs.OpenBot",
-    "Version": "0.95.0",
+    "Version": "0.96.4",
     "Source": "winget"
   },
   {
@@ -72408,6 +72954,12 @@
     "Source": "winget"
   },
   {
+    "Name": "piikey",
+    "Id": "TBLgGamin.piikey",
+    "Version": "0.2.0",
+    "Source": "winget"
+  },
+  {
     "Name": "MicaPDF",
     "Id": "TCDev.MicaPDF",
     "Version": "2.2.1",
@@ -72458,7 +73010,7 @@
   {
     "Name": "同花顺远航版",
     "Id": "THS.THS.Hevo",
-    "Version": "15.2.1.18",
+    "Version": "15.2.1.21",
     "Source": "winget"
   },
   {
@@ -72500,7 +73052,7 @@
   {
     "Name": "anodizer",
     "Id": "TJSmith.Anodizer",
-    "Version": "0.31.3",
+    "Version": "0.31.4",
     "Source": "winget"
   },
   {
@@ -72626,7 +73178,7 @@
   {
     "Name": "TV Rename",
     "Id": "TVRename.TVRename",
-    "Version": "5.3.3",
+    "Version": "5.3.4",
     "Source": "winget"
   },
   {
@@ -72770,7 +73322,7 @@
   {
     "Name": "ILens",
     "Id": "Tadis.ILens",
-    "Version": "16",
+    "Version": "18",
     "Source": "winget"
   },
   {
@@ -72902,7 +73454,7 @@
   {
     "Name": "Tandem",
     "Id": "TandemHealth.Tandem",
-    "Version": "2026.12.22",
+    "Version": "2026.12.23",
     "Source": "winget"
   },
   {
@@ -73046,7 +73598,7 @@
   {
     "Name": "FreeLLMAPI",
     "Id": "TashfeenAhmed.FreeLLMAPI",
-    "Version": "0.16.83",
+    "Version": "0.16.85",
     "Source": "winget"
   },
   {
@@ -73208,7 +73760,7 @@
   {
     "Name": "Prowlarr",
     "Id": "TeamProwlarr.Prowlarr",
-    "Version": "2.7.0",
+    "Version": "3.2.1.5871",
     "Source": "winget"
   },
   {
@@ -73286,7 +73838,7 @@
   {
     "Name": "TeamViewer QuickSupport",
     "Id": "TeamViewer.TeamViewer.QuickSupport",
-    "Version": "15.85.3",
+    "Version": "15.85.6.0",
     "Source": "winget"
   },
   {
@@ -73562,7 +74114,7 @@
   {
     "Name": "消极压制",
     "Id": "TedZyzsdy.NegativeEncoder",
-    "Version": "6.0",
+    "Version": "6.0.1",
     "Source": "winget"
   },
   {
@@ -73578,9 +74130,15 @@
     "Source": "winget"
   },
   {
+    "Name": "SEZOY",
+    "Id": "TekDT.SEZOY",
+    "Version": "0.2.1.0-beta",
+    "Source": "winget"
+  },
+  {
     "Name": "Tekinote",
     "Id": "Tekinsv.Tekinote",
-    "Version": "1.8.2",
+    "Version": "1.8.3",
     "Source": "winget"
   },
   {
@@ -73652,7 +74210,7 @@
   {
     "Name": "Tempr CLI",
     "Id": "Tempr.Cli",
-    "Version": "0.9.30",
+    "Version": "0.9.31",
     "Source": "winget"
   },
   {
@@ -73710,15 +74268,15 @@
     "Source": "winget"
   },
   {
-    "Name": "CodeBuddy CN",
+    "Name": "WorkBuddy Code CN",
     "Id": "Tencent.CodeBuddy.CN",
-    "Version": "1.106.1",
+    "Version": "1.122.1",
     "Source": "winget"
   },
   {
     "Name": "腾讯桌面整理",
     "Id": "Tencent.DeskGo",
-    "Version": "5.1.9.17",
+    "Version": "5.1.10.21",
     "Source": "winget"
   },
   {
@@ -73730,7 +74288,7 @@
   {
     "Name": "Foxmail",
     "Id": "Tencent.Foxmail",
-    "Version": "7.2.25.621",
+    "Version": "7.2.25.626",
     "Source": "winget"
   },
   {
@@ -73868,7 +74426,7 @@
   {
     "Name": "WeChat",
     "Id": "Tencent.WeChat.Universal",
-    "Version": "4.2.2.8",
+    "Version": "4.2.2.13",
     "Source": "winget"
   },
   {
@@ -73898,7 +74456,7 @@
   {
     "Name": "微信输入法",
     "Id": "Tencent.WeType",
-    "Version": "3.0.4.27",
+    "Version": "3.0.5.10",
     "Source": "winget"
   },
   {
@@ -73928,7 +74486,7 @@
   {
     "Name": "WorkBuddy AI",
     "Id": "Tencent.WorkBuddy.Global",
-    "Version": "5.12.5",
+    "Version": "5.13.4",
     "Source": "winget"
   },
   {
@@ -74048,7 +74606,7 @@
   {
     "Name": "Termaxa",
     "Id": "Termaxa.Termaxa",
-    "Version": "0.30.0",
+    "Version": "0.30.1",
     "Source": "winget"
   },
   {
@@ -74078,7 +74636,7 @@
   {
     "Name": "Termius Beta",
     "Id": "Termius.Termius.Beta",
-    "Version": "10.4.1",
+    "Version": "10.5.0",
     "Source": "winget"
   },
   {
@@ -74348,7 +74906,7 @@
   {
     "Name": "T-Shell",
     "Id": "TheBlind.T-Shell",
-    "Version": "2.0.6",
+    "Version": "2.0.7",
     "Source": "winget"
   },
   {
@@ -74432,7 +74990,7 @@
   {
     "Name": "GridTracker2",
     "Id": "TheGridTrackerTeam.GridTracker2",
-    "Version": "2.261211.0",
+    "Version": "2.261223.1",
     "Source": "winget"
   },
   {
@@ -74670,6 +75228,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Ravkit Desktop",
+    "Id": "Theonefolio.Ravkit",
+    "Version": "1.2.0",
+    "Source": "winget"
+  },
+  {
     "Name": "Thermo Scientific TM Amira-Avizo 2D Software",
     "Id": "ThermoFisher.AmiraAvizo2D",
     "Version": "2023.3.1",
@@ -74726,7 +75290,7 @@
   {
     "Name": "LeanCTX",
     "Id": "Thinkery.LeanCTX",
-    "Version": "3.12.26",
+    "Version": "3.12.28",
     "Source": "winget"
   },
   {
@@ -75218,7 +75782,7 @@
   {
     "Name": "WxClient",
     "Id": "Thunderhead.WxClient",
-    "Version": "1.9",
+    "Version": "1.9.12",
     "Source": "winget"
   },
   {
@@ -75236,7 +75800,7 @@
   {
     "Name": "thurbox",
     "Id": "Thurbeen.thurbox",
-    "Version": "3.45.13",
+    "Version": "3.45.17",
     "Source": "winget"
   },
   {
@@ -75296,7 +75860,7 @@
   {
     "Name": "Publii",
     "Id": "TidyCustoms.Publii",
-    "Version": "0.48.3",
+    "Version": "0.48.4",
     "Source": "winget"
   },
   {
@@ -75386,7 +75950,7 @@
   {
     "Name": "QStudio",
     "Id": "TimeStored.QStudio",
-    "Version": "5.0.1.0",
+    "Version": "5.0.9.0",
     "Source": "winget"
   },
   {
@@ -75596,7 +76160,7 @@
   {
     "Name": "Today",
     "Id": "TodayAI.Today",
-    "Version": "1.31.0",
+    "Version": "1.32.0",
     "Source": "winget"
   },
   {
@@ -75932,13 +76496,13 @@
   {
     "Name": "Trace Commons Contributor",
     "Id": "TraceCommons.Contributor",
-    "Version": "1.0.8",
+    "Version": "1.0.48",
     "Source": "winget"
   },
   {
     "Name": "OpenSRE",
     "Id": "Tracer-Cloud.OpenSRE",
-    "Version": "0.1.2026.12.23",
+    "Version": "0.1.2026.12.25",
     "Source": "winget"
   },
   {
@@ -76136,7 +76700,7 @@
   {
     "Name": "JanusX",
     "Id": "TreeX-xx.JanusX",
-    "Version": "0.9.13",
+    "Version": "0.9.14",
     "Source": "winget"
   },
   {
@@ -76364,7 +76928,7 @@
   {
     "Name": "ClipMate",
     "Id": "Tsabo.ClipMate",
-    "Version": "1.5.0-beta",
+    "Version": "1.6.0-beta",
     "Source": "winget"
   },
   {
@@ -76748,7 +77312,7 @@
   {
     "Name": "Ubiquiti UniFi Network Server",
     "Id": "Ubiquiti.UniFiNetworkServer",
-    "Version": "10.6.109",
+    "Version": "10.6.111",
     "Source": "winget"
   },
   {
@@ -77132,7 +77696,7 @@
   {
     "Name": "Praat",
     "Id": "UniversityOfAmsterdam.praat",
-    "Version": "7.0.03",
+    "Version": "7.0.04",
     "Source": "winget"
   },
   {
@@ -77198,7 +77762,7 @@
   {
     "Name": "Unsloth",
     "Id": "UnslothAI.Unsloth",
-    "Version": "0.1.940-beta",
+    "Version": "0.1.942-beta",
     "Source": "winget"
   },
   {
@@ -77301,6 +77865,12 @@
     "Name": "UserBenchmark (Portable)",
     "Id": "UserBenchmark.UserBenchmark",
     "Version": "5.4",
+    "Source": "winget"
+  },
+  {
+    "Name": "Untrail",
+    "Id": "UsmanMateen.Untrail",
+    "Version": "1.1.4",
     "Source": "winget"
   },
   {
@@ -77456,7 +78026,7 @@
   {
     "Name": "VGN VHUB",
     "Id": "VGN.VGNHUB",
-    "Version": "4.0.11",
+    "Version": "5.0.0",
     "Source": "winget"
   },
   {
@@ -77558,7 +78128,7 @@
   {
     "Name": "VPNDetection CLI",
     "Id": "VPNDetection.CLI",
-    "Version": "2.1.4",
+    "Version": "2.3.0",
     "Source": "winget"
   },
   {
@@ -77828,7 +78398,7 @@
   {
     "Name": "Binary Ninja",
     "Id": "Vector35.BinaryNinja",
-    "Version": "5.2.8722",
+    "Version": "6.0.10905",
     "Source": "winget"
   },
   {
@@ -77864,7 +78434,7 @@
   {
     "Name": "Velociraptor",
     "Id": "Velocidex.Velociraptor",
-    "Version": "0.65.3",
+    "Version": "0.77.6",
     "Source": "winget"
   },
   {
@@ -77888,13 +78458,13 @@
   {
     "Name": "Vencord",
     "Id": "Vendicated.Vencord",
-    "Version": "1.5.2",
+    "Version": "1.6.1",
     "Source": "winget"
   },
   {
     "Name": "Vencord",
     "Id": "Vendicated.Vencord.PTB",
-    "Version": "1.5.3",
+    "Version": "1.6.1",
     "Source": "winget"
   },
   {
@@ -78122,13 +78692,13 @@
   {
     "Name": "Vicoa",
     "Id": "Vicoa.Vicoa",
-    "Version": "0.2.14",
+    "Version": "0.2.15",
     "Source": "winget"
   },
   {
     "Name": "Axiopera",
     "Id": "Victor-Quqi.Axiopera",
-    "Version": "0.5.6",
+    "Version": "0.6.0",
     "Source": "winget"
   },
   {
@@ -78200,7 +78770,7 @@
   {
     "Name": "VictronConnect",
     "Id": "VictronEnergy.VictronConnect",
-    "Version": "6.52",
+    "Version": "6.53",
     "Source": "winget"
   },
   {
@@ -78255,6 +78825,12 @@
     "Name": "myViewBoard Whiteboard",
     "Id": "ViewSonic.myViewBoard.Whiteboard",
     "Version": "3.2.25",
+    "Source": "winget"
+  },
+  {
+    "Name": "MidFlow",
+    "Id": "VijayATM.MidFlow",
+    "Version": "0.1.0.0",
     "Source": "winget"
   },
   {
@@ -78740,7 +79316,7 @@
   {
     "Name": "Vita3K",
     "Id": "Vita3K.Vita3K",
-    "Version": "0.2.1.4715",
+    "Version": "0.2.1.4752",
     "Source": "winget"
   },
   {
@@ -78908,7 +79484,7 @@
   {
     "Name": "Lific",
     "Id": "VoidNullable.lific",
-    "Version": "3.1.1",
+    "Version": "4.0.0",
     "Source": "winget"
   },
   {
@@ -79754,7 +80330,7 @@
   {
     "Name": "Vovsoft SEO Checker",
     "Id": "VovSoft.SEOChecker",
-    "Version": "11.1.0.0",
+    "Version": "11.2.0.0",
     "Source": "winget"
   },
   {
@@ -79988,7 +80564,7 @@
   {
     "Name": "Vov Sticky Notes",
     "Id": "VovSoft.VovStickyNotes",
-    "Version": "11.2.0.0",
+    "Version": "11.3.0.0",
     "Source": "winget"
   },
   {
@@ -80270,7 +80846,7 @@
   {
     "Name": "BiliMaku",
     "Id": "WJZ_P.BiliMaku",
-    "Version": "1.0.4",
+    "Version": "1.0.5",
     "Source": "winget"
   },
   {
@@ -80552,7 +81128,7 @@
   {
     "Name": "MomentBackup",
     "Id": "WatariLabs.MomentBackup",
-    "Version": "2.0.1",
+    "Version": "3.2.1",
     "Source": "winget"
   },
   {
@@ -80606,7 +81182,7 @@
   {
     "Name": "ClashRS",
     "Id": "Watfaq.ClashRS",
-    "Version": "0.13.0",
+    "Version": "0.14.1",
     "Source": "winget"
   },
   {
@@ -80858,7 +81434,7 @@
   {
     "Name": "wenget",
     "Id": "WenanLin.wenget",
-    "Version": "4.2.2",
+    "Version": "4.3.0",
     "Source": "winget"
   },
   {
@@ -81182,7 +81758,7 @@
   {
     "Name": "Wildix Integration Service",
     "Id": "Wildix.WildixIntegrationService",
-    "Version": "3.25.8",
+    "Version": "3.26.1",
     "Source": "winget"
   },
   {
@@ -81434,7 +82010,13 @@
   {
     "Name": "Windscribe",
     "Id": "Windscribe.Windscribe",
-    "Version": "2.25.8",
+    "Version": "2.26.9",
+    "Source": "winget"
+  },
+  {
+    "Name": "WageTracker",
+    "Id": "WindthornDevelopment.WageTracker",
+    "Version": "1.0.0",
     "Source": "winget"
   },
   {
@@ -81590,7 +82172,7 @@
   {
     "Name": "Wiremux",
     "Id": "Wiremux.Wiremux",
-    "Version": "0.12.0",
+    "Version": "0.12.3",
     "Source": "winget"
   },
   {
@@ -81770,7 +82352,7 @@
   {
     "Name": "WisprFlow",
     "Id": "WisprFlow.WisprFlow",
-    "Version": "1.6.1948",
+    "Version": "1.6.1959",
     "Source": "winget"
   },
   {
@@ -81992,13 +82574,13 @@
   {
     "Name": "Wondershare Filmora",
     "Id": "Wondershare.Filmora",
-    "Version": "16.2.1.23542",
+    "Version": "16.2.11.23778",
     "Source": "winget"
   },
   {
     "Name": "万兴喵影",
     "Id": "Wondershare.Filmora.CN",
-    "Version": "16.2.1.23541",
+    "Version": "16.2.11.23779",
     "Source": "winget"
   },
   {
@@ -82070,7 +82652,7 @@
   {
     "Name": "墨刀AI",
     "Id": "Wondershare.ModaoAI",
-    "Version": "1.3.6",
+    "Version": "1.3.7",
     "Source": "winget"
   },
   {
@@ -82118,7 +82700,7 @@
   {
     "Name": "Wondershare PDFelement 13",
     "Id": "Wondershare.PDFelement.13",
-    "Version": "13.0.15",
+    "Version": "13.0.16",
     "Source": "winget"
   },
   {
@@ -82172,7 +82754,7 @@
   {
     "Name": "Wondershare Repairit",
     "Id": "Wondershare.Repairit",
-    "Version": "6.8.7.11",
+    "Version": "6.8.8.8",
     "Source": "winget"
   },
   {
@@ -82220,7 +82802,7 @@
   {
     "Name": "Wondershare UniConverter 18",
     "Id": "Wondershare.UniConverter.18",
-    "Version": "18.0.9.94",
+    "Version": "18.0.10.103",
     "Source": "winget"
   },
   {
@@ -82550,7 +83132,7 @@
   {
     "Name": "XMedia Recode",
     "Id": "XMediaRecode.XMediaRecode",
-    "Version": "3.6.4.2",
+    "Version": "3.6.4.3",
     "Source": "winget"
   },
   {
@@ -82670,7 +83252,7 @@
   {
     "Name": "rudbgen",
     "Id": "Xcomart.Rudbgen",
-    "Version": "0.2.4",
+    "Version": "0.2.12",
     "Source": "winget"
   },
   {
@@ -82766,7 +83348,7 @@
   {
     "Name": "Ghost Downloader",
     "Id": "XiaoYouChR.GhostDownloader",
-    "Version": "4.7.0",
+    "Version": "4.7.1",
     "Source": "winget"
   },
   {
@@ -82904,7 +83486,7 @@
   {
     "Name": "codeg",
     "Id": "XinTaoFei.Codeg",
-    "Version": "0.58.2",
+    "Version": "0.60.0",
     "Source": "winget"
   },
   {
@@ -83036,7 +83618,7 @@
   {
     "Name": "Xreveal",
     "Id": "XrevealTeam.Xreveal",
-    "Version": "3.0.3",
+    "Version": "3.0.4",
     "Source": "winget"
   },
   {
@@ -83282,7 +83864,7 @@
   {
     "Name": "Yandex Browser",
     "Id": "Yandex.Browser",
-    "Version": "26.12.1.2518",
+    "Version": "26.12.1.2539",
     "Source": "winget"
   },
   {
@@ -83300,7 +83882,7 @@
   {
     "Name": "Яндекс Музыка",
     "Id": "Yandex.Music",
-    "Version": "5.132.0",
+    "Version": "5.133.2",
     "Source": "winget"
   },
   {
@@ -83349,6 +83931,12 @@
     "Name": "Sera Antivirus",
     "Id": "Yash12007.SeraAntivirus",
     "Version": "3.0.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "Skykeep",
+    "Id": "YashwanthKamireddi.Skykeep",
+    "Version": "0.1.4",
     "Source": "winget"
   },
   {
@@ -83414,7 +84002,7 @@
   {
     "Name": "YARC",
     "Id": "YenebebSchwarze.YARC",
-    "Version": "0.4.25",
+    "Version": "0.5.2",
     "Source": "winget"
   },
   {
@@ -83450,7 +84038,7 @@
   {
     "Name": "Runner",
     "Id": "YichengWang.Runner",
-    "Version": "0.22.2.20261221.0157",
+    "Version": "0.22.3.20261224.0301",
     "Source": "winget"
   },
   {
@@ -83480,7 +84068,13 @@
   {
     "Name": "NCurator",
     "Id": "Yoan98.NCurator",
-    "Version": "2.1.10",
+    "Version": "2.1.11",
+    "Source": "winget"
+  },
+  {
+    "Name": "AgentManager",
+    "Id": "YoanWai.AgentManager",
+    "Version": "0.47.1",
     "Source": "winget"
   },
   {
@@ -83528,7 +84122,7 @@
   {
     "Name": "Game Save Manager",
     "Id": "YongcanYang.GameSaveManager",
-    "Version": "2.2.0",
+    "Version": "2.2.1",
     "Source": "winget"
   },
   {
@@ -83546,7 +84140,7 @@
   {
     "Name": "YXFile",
     "Id": "YouXiao.YXFile",
-    "Version": "2.6.12.21",
+    "Version": "2.6.12.23",
     "Source": "winget"
   },
   {
@@ -83624,7 +84218,7 @@
   {
     "Name": "uTools",
     "Id": "Yuanli.uTools",
-    "Version": "8.0.2",
+    "Version": "8.1.1",
     "Source": "winget"
   },
   {
@@ -83804,7 +84398,7 @@
   {
     "Name": "Kivio",
     "Id": "ZMGID.Kivio",
-    "Version": "4.0.9",
+    "Version": "4.1.0",
     "Source": "winget"
   },
   {
@@ -83828,7 +84422,7 @@
   {
     "Name": "OpenPencil",
     "Id": "ZSeven-W.OpenPencil",
-    "Version": "0.10.1",
+    "Version": "0.11.0",
     "Source": "winget"
   },
   {
@@ -84032,7 +84626,7 @@
   {
     "Name": "Zen Browser",
     "Id": "Zen-Team.Zen-Browser",
-    "Version": "1.27.1b",
+    "Version": "1.28b",
     "Source": "winget"
   },
   {
@@ -84218,7 +84812,7 @@
   {
     "Name": "AutoClaw",
     "Id": "ZhipuAI.AutoClaw",
-    "Version": "1.20.0",
+    "Version": "1.21.0",
     "Source": "winget"
   },
   {
@@ -84279,6 +84873,12 @@
     "Name": "StackMap",
     "Id": "ZiadElraggal.StackMap",
     "Version": "0.4.3",
+    "Source": "winget"
+  },
+  {
+    "Name": "WinVelo",
+    "Id": "Ziadtareks.WinVelo",
+    "Version": "1.0.8",
     "Source": "winget"
   },
   {
@@ -84482,7 +85082,7 @@
   {
     "Name": "ORDNA",
     "Id": "Zuentec.ORDNA",
-    "Version": "0.53.4",
+    "Version": "0.54.1",
     "Source": "winget"
   },
   {
@@ -84662,19 +85262,19 @@
   {
     "Name": "LeanDoc",
     "Id": "abooodbah.LeanDoc",
-    "Version": "0.7.0",
+    "Version": "0.7.1",
     "Source": "winget"
   },
   {
     "Name": "LeanMark",
     "Id": "abooodbah.LeanMark",
-    "Version": "0.13.0",
+    "Version": "0.13.1",
     "Source": "winget"
   },
   {
     "Name": "LeanRows",
     "Id": "abooodbah.LeanRows",
-    "Version": "0.10.0",
+    "Version": "0.11.0",
     "Source": "winget"
   },
   {
@@ -84786,6 +85386,12 @@
     "Source": "winget"
   },
   {
+    "Name": "moca",
+    "Id": "adeotek.moca",
+    "Version": "0.9.7",
+    "Source": "winget"
+  },
+  {
     "Name": "Punto Banco (Baccarat) on Go",
     "Id": "adequatica.Punto-Banco-Golango",
     "Version": "1.0.3",
@@ -84878,7 +85484,7 @@
   {
     "Name": "Motrix",
     "Id": "agalwood.Motrix",
-    "Version": "2.7.1",
+    "Version": "2.7.2",
     "Source": "winget"
   },
   {
@@ -84950,7 +85556,7 @@
   {
     "Name": "VoxScribe",
     "Id": "ahmedhmam1994.VoxScribe",
-    "Version": "1.9.3",
+    "Version": "1.9.4",
     "Source": "winget"
   },
   {
@@ -84987,6 +85593,12 @@
     "Name": "Copyloft",
     "Id": "ai94iq.Copyloft",
     "Version": "0.5.2",
+    "Source": "winget"
+  },
+  {
+    "Name": ".XPANDER",
+    "Id": "aiVOLUTION.dotXPANDER",
+    "Version": "0.5.15",
     "Source": "winget"
   },
   {
@@ -85064,7 +85676,7 @@
   {
     "Name": "Claude Account Switcher",
     "Id": "akon47.ClaudeAccountSwitcher",
-    "Version": "0.22.1",
+    "Version": "0.24.1",
     "Source": "winget"
   },
   {
@@ -85346,7 +85958,7 @@
   {
     "Name": "Keet",
     "Id": "amsdias.Keet",
-    "Version": "2.4.0",
+    "Version": "2.4.1",
     "Source": "winget"
   },
   {
@@ -85358,7 +85970,7 @@
   {
     "Name": "Antra",
     "Id": "anandprtp.Antra",
-    "Version": "1.1.8",
+    "Version": "3.0.0",
     "Source": "winget"
   },
   {
@@ -85424,7 +86036,7 @@
   {
     "Name": "angr-management",
     "Id": "angr.angr-management",
-    "Version": "10.0.9.0",
+    "Version": "10.0.10.0",
     "Source": "winget"
   },
   {
@@ -85514,7 +86126,7 @@
   {
     "Name": "spotify_player",
     "Id": "aome510.spotify-player",
-    "Version": "0.25.2",
+    "Version": "0.26.0",
     "Source": "winget"
   },
   {
@@ -85539,6 +86151,12 @@
     "Name": "Typora",
     "Id": "appmakes.Typora",
     "Version": "1.14.18",
+    "Source": "winget"
+  },
+  {
+    "Name": "HWSuite",
+    "Id": "aprodrigues31.HWSuite",
+    "Version": "0.27.1",
     "Source": "winget"
   },
   {
@@ -85574,7 +86192,7 @@
   {
     "Name": "YTSubConverter",
     "Id": "arcusmaximus.YTSubConverter",
-    "Version": "1.6.5",
+    "Version": "1.6.6",
     "Source": "winget"
   },
   {
@@ -85628,7 +86246,7 @@
   {
     "Name": "WinKnife",
     "Id": "armadavalor.WinKnife",
-    "Version": "0.5.0",
+    "Version": "0.7.1",
     "Source": "winget"
   },
   {
@@ -85718,7 +86336,7 @@
   {
     "Name": "Hister",
     "Id": "asciimoo.hister",
-    "Version": "0.22.0",
+    "Version": "0.23.0",
     "Source": "winget"
   },
   {
@@ -85760,7 +86378,7 @@
   {
     "Name": "secret",
     "Id": "asnowfix.secret",
-    "Version": "0.3.1",
+    "Version": "0.4.1",
     "Source": "winget"
   },
   {
@@ -85946,7 +86564,7 @@
   {
     "Name": "HyperHDR",
     "Id": "awawa-dev.HyperHDR",
-    "Version": "21.0.0.0",
+    "Version": "22.0.0.0",
     "Source": "winget"
   },
   {
@@ -85958,7 +86576,7 @@
   {
     "Name": "AnonHub",
     "Id": "awoaCrim.AnonHub",
-    "Version": "0.2.15",
+    "Version": "0.2.19",
     "Source": "winget"
   },
   {
@@ -86210,7 +86828,7 @@
   {
     "Name": "Beekeeper Studio",
     "Id": "beekeeper-studio.beekeeper-studio",
-    "Version": "6.3.6",
+    "Version": "6.3.7",
     "Source": "winget"
   },
   {
@@ -86324,7 +86942,7 @@
   {
     "Name": "SolidCraft",
     "Id": "bherbruck.SolidCraft",
-    "Version": "0.70.0",
+    "Version": "0.72.0",
     "Source": "winget"
   },
   {
@@ -86606,7 +87224,7 @@
   {
     "Name": "Numara",
     "Id": "bornova.numara",
-    "Version": "8.2.1",
+    "Version": "8.2.2",
     "Source": "winget"
   },
   {
@@ -86888,7 +87506,7 @@
   {
     "Name": "Gear",
     "Id": "cLLeB.Gear",
-    "Version": "0.1.18",
+    "Version": "0.1.20",
     "Source": "winget"
   },
   {
@@ -86900,7 +87518,7 @@
   {
     "Name": "trurl",
     "Id": "cURL.trurl",
-    "Version": "0.16.1",
+    "Version": "0.16.2",
     "Source": "winget"
   },
   {
@@ -86924,7 +87542,7 @@
   {
     "Name": "Incipit",
     "Id": "caelyreth.Incipit",
-    "Version": "1.0.0-alpha.22",
+    "Version": "1.0.0-alpha.23",
     "Source": "winget"
   },
   {
@@ -86984,7 +87602,7 @@
   {
     "Name": "oh-my-pi",
     "Id": "can1357.oh-my-pi",
-    "Version": "19.8.11",
+    "Version": "19.8.14",
     "Source": "winget"
   },
   {
@@ -87062,7 +87680,7 @@
   {
     "Name": "ghr",
     "Id": "cataggar.ghr",
-    "Version": "0.10.5",
+    "Version": "0.11.1",
     "Source": "winget"
   },
   {
@@ -87104,7 +87722,7 @@
   {
     "Name": "dsh-TUI",
     "Id": "ccch1mneyyy.dsh-TUI",
-    "Version": "0.21.3",
+    "Version": "0.21.4",
     "Source": "winget"
   },
   {
@@ -87170,7 +87788,7 @@
   {
     "Name": "clif",
     "Id": "cfmleditor.clif",
-    "Version": "0.9.8",
+    "Version": "0.9.10",
     "Source": "winget"
   },
   {
@@ -87356,7 +87974,7 @@
   {
     "Name": "Codex Remote",
     "Id": "chensunlai.CodexRemote",
-    "Version": "3.1.1",
+    "Version": "3.1.4",
     "Source": "winget"
   },
   {
@@ -87386,13 +88004,13 @@
   {
     "Name": "Clink",
     "Id": "chrisant996.Clink",
-    "Version": "1.9.37",
+    "Version": "1.9.38",
     "Source": "winget"
   },
   {
     "Name": "Pickets",
     "Id": "chrisdfennell.Pickets",
-    "Version": "1.18.2",
+    "Version": "1.18.3",
     "Source": "winget"
   },
   {
@@ -87458,7 +88076,7 @@
   {
     "Name": "Metapi",
     "Id": "cita-777.Metapi",
-    "Version": "1.4.0",
+    "Version": "1.4.1",
     "Source": "winget"
   },
   {
@@ -87554,7 +88172,7 @@
   {
     "Name": "Anchors",
     "Id": "co2lab.Anchors",
-    "Version": "0.2.125",
+    "Version": "0.2.146",
     "Source": "winget"
   },
   {
@@ -87590,13 +88208,13 @@
   {
     "Name": "OmO",
     "Id": "code-yeongyu.OmO",
-    "Version": "5.1.188",
+    "Version": "5.1.193",
     "Source": "winget"
   },
   {
     "Name": "OmO (Baseline)",
     "Id": "code-yeongyu.OmO.Baseline",
-    "Version": "5.1.188",
+    "Version": "5.1.193",
     "Source": "winget"
   },
   {
@@ -87632,7 +88250,7 @@
   {
     "Name": "NoteGen",
     "Id": "codexu.NoteGen",
-    "Version": "0.41.0",
+    "Version": "0.42.0",
     "Source": "winget"
   },
   {
@@ -87651,6 +88269,12 @@
     "Name": "ManagedDrive",
     "Id": "coldhighsun.ManagedDrive",
     "Version": "2.8.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "PayBeat",
+    "Id": "coldhighsun.PayBeat",
+    "Version": "1.3.6",
     "Source": "winget"
   },
   {
@@ -87686,7 +88310,7 @@
   {
     "Name": "commet",
     "Id": "commetchat.commet",
-    "Version": "0.4.2",
+    "Version": "0.5.2",
     "Source": "winget"
   },
   {
@@ -87854,7 +88478,7 @@
   {
     "Name": "Cubic",
     "Id": "cubic-vm.cubic",
-    "Version": "v0.27.0",
+    "Version": "v0.27.1",
     "Source": "winget"
   },
   {
@@ -87878,7 +88502,7 @@
   {
     "Name": "Project Manager",
     "Id": "cuteyuchen.ProjectManager",
-    "Version": "1.11.0",
+    "Version": "1.11.1",
     "Source": "winget"
   },
   {
@@ -87948,6 +88572,18 @@
     "Source": "winget"
   },
   {
+    "Name": "OrkaNote",
+    "Id": "cyz-yt.OrkaNote",
+    "Version": "3.2.1",
+    "Source": "winget"
+  },
+  {
+    "Name": "OrkaPlayer",
+    "Id": "cyz-yt.OrkaPlayer",
+    "Version": "2.6.3",
+    "Source": "winget"
+  },
+  {
     "Name": "Trellis-Card",
     "Id": "czm15053.TrellisCard",
     "Version": "0.2.6",
@@ -87998,19 +88634,19 @@
   {
     "Name": "Qube",
     "Id": "dagaza.Qube",
-    "Version": "1.4.9",
+    "Version": "1.5.0",
     "Source": "winget"
   },
   {
     "Name": "Qube (CUDA)",
     "Id": "dagaza.Qube.CUDA",
-    "Version": "1.4.9",
+    "Version": "1.5.0",
     "Source": "winget"
   },
   {
     "Name": "Qube (Vulkan)",
     "Id": "dagaza.Qube.Vulkan",
-    "Version": "1.4.9",
+    "Version": "1.5.0",
     "Source": "winget"
   },
   {
@@ -88100,7 +88736,7 @@
   {
     "Name": "rmstale",
     "Id": "danstis.rmstale",
-    "Version": "1.19.39",
+    "Version": "1.19.45",
     "Source": "winget"
   },
   {
@@ -88346,19 +88982,19 @@
   {
     "Name": "rCommander",
     "Id": "degoya.rCommander",
-    "Version": "0.46.0",
+    "Version": "0.52.0",
     "Source": "winget"
   },
   {
     "Name": "rDownloader",
     "Id": "degoya.rDownloader",
-    "Version": "1.63.0",
+    "Version": "1.67.0",
     "Source": "winget"
   },
   {
     "Name": "Argy Code",
     "Id": "demkada.ArgyCode",
-    "Version": "3.3.3",
+    "Version": "3.4.1",
     "Source": "winget"
   },
   {
@@ -88598,7 +89234,7 @@
   {
     "Name": "sdroxide",
     "Id": "dividebysandwich.SDROxide",
-    "Version": "1.8.1",
+    "Version": "1.9.0",
     "Source": "winget"
   },
   {
@@ -88820,7 +89456,7 @@
   {
     "Name": "Sotto",
     "Id": "doyuli.Sotto",
-    "Version": "0.4.3",
+    "Version": "0.4.4",
     "Source": "winget"
   },
   {
@@ -88872,9 +89508,15 @@
     "Source": "winget"
   },
   {
+    "Name": "DreamPaper",
+    "Id": "dream-rec.DreamPaper",
+    "Version": "0.2.1",
+    "Source": "winget"
+  },
+  {
     "Name": "Mini-Term",
     "Id": "dreamlonglll.Mini-Term",
-    "Version": "1.14.31",
+    "Version": "1.14.34",
     "Source": "winget"
   },
   {
@@ -88940,7 +89582,7 @@
   {
     "Name": "IsleBar",
     "Id": "ds3owl.IsleBar",
-    "Version": "0.3.2",
+    "Version": "0.3.3",
     "Source": "winget"
   },
   {
@@ -88964,7 +89606,7 @@
   {
     "Name": "Caprock",
     "Id": "dspv.CaprockDesktop",
-    "Version": "0.241.2",
+    "Version": "0.244.0",
     "Source": "winget"
   },
   {
@@ -89072,7 +89714,7 @@
   {
     "Name": "Rulesync",
     "Id": "dyoshikawa.Rulesync",
-    "Version": "43.4.2",
+    "Version": "55.0.0",
     "Source": "winget"
   },
   {
@@ -89456,7 +90098,7 @@
   {
     "Name": "Kojoo Mail",
     "Id": "ekoouu.KojooMail",
-    "Version": "0.4.0",
+    "Version": "0.5.0",
     "Source": "winget"
   },
   {
@@ -89474,7 +90116,7 @@
   {
     "Name": "mtop",
     "Id": "eladser.mtop",
-    "Version": "1.8.0",
+    "Version": "1.9.0",
     "Source": "winget"
   },
   {
@@ -89576,7 +90218,7 @@
   {
     "Name": "Abundio",
     "Id": "emullernl.Abundio",
-    "Version": "4.6.1",
+    "Version": "4.7.0",
     "Source": "winget"
   },
   {
@@ -89660,7 +90302,7 @@
   {
     "Name": "neovim-qt",
     "Id": "equalsraf.neovim-qt",
-    "Version": "0.2.19",
+    "Version": "0.2.20",
     "Source": "winget"
   },
   {
@@ -89750,7 +90392,7 @@
   {
     "Name": "Vale",
     "Id": "errata-ai.Vale",
-    "Version": "3.32.0",
+    "Version": "3.33.1",
     "Source": "winget"
   },
   {
@@ -89811,6 +90453,12 @@
     "Name": "donotsleep",
     "Id": "everettjf.donotsleep",
     "Version": "0.1.5",
+    "Source": "winget"
+  },
+  {
+    "Name": "TailWag Studio",
+    "Id": "everyday3d.TailWagStudio",
+    "Version": "1.5.1",
     "Source": "winget"
   },
   {
@@ -89894,7 +90542,7 @@
   {
     "Name": "SDRangel",
     "Id": "f4exb.sdrangel",
-    "Version": "8.3.0",
+    "Version": "8.4.0",
     "Source": "winget"
   },
   {
@@ -89948,7 +90596,7 @@
   {
     "Name": "htop-win",
     "Id": "faratech.htop-win",
-    "Version": "0.3.0",
+    "Version": "0.3.1",
     "Source": "winget"
   },
   {
@@ -90392,7 +91040,7 @@
   {
     "Name": "grind",
     "Id": "fwilhe2.Grind",
-    "Version": "0.8.1",
+    "Version": "0.10.0",
     "Source": "winget"
   },
   {
@@ -90438,6 +91086,18 @@
     "Source": "winget"
   },
   {
+    "Name": "MouseModes",
+    "Id": "gabrielolvv.MouseModes",
+    "Version": "1.25.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "PlayPets",
+    "Id": "gaerae.PlayPets",
+    "Version": "1.10.4",
+    "Source": "winget"
+  },
+  {
     "Name": "ZNinja",
     "Id": "gajju44.ZNinja",
     "Version": "2.7.0",
@@ -90470,7 +91130,7 @@
   {
     "Name": "BoxPlayer",
     "Id": "gaozhangmin.BoxPlayer",
-    "Version": "6.0.9",
+    "Version": "6.0.11",
     "Source": "winget"
   },
   {
@@ -90560,7 +91220,7 @@
   {
     "Name": "Koukai2 Editor",
     "Id": "genishs.Koukai2Editor",
-    "Version": "0.4.26",
+    "Version": "0.4.27",
     "Source": "winget"
   },
   {
@@ -90638,7 +91298,7 @@
   {
     "Name": "llama.cpp",
     "Id": "ggml.llamacpp",
-    "Version": "b13642",
+    "Version": "b13709",
     "Source": "winget"
   },
   {
@@ -90680,7 +91340,7 @@
   {
     "Name": "souko",
     "Id": "gifnksm.souko",
-    "Version": "0.4.7",
+    "Version": "0.5.0",
     "Source": "winget"
   },
   {
@@ -90920,7 +91580,7 @@
   {
     "Name": "gohide",
     "Id": "gohide.gohide",
-    "Version": "6.8.9",
+    "Version": "6.8.10",
     "Source": "winget"
   },
   {
@@ -91148,7 +91808,7 @@
   {
     "Name": "GG",
     "Id": "gulbanana.gg",
-    "Version": "0.46.0",
+    "Version": "0.48.0",
     "Source": "winget"
   },
   {
@@ -91278,9 +91938,15 @@
     "Source": "winget"
   },
   {
+    "Name": "ser2netweb",
+    "Id": "haliskilic.ser2netweb",
+    "Version": "3.1.0",
+    "Source": "winget"
+  },
+  {
     "Name": "ctx",
     "Id": "halloffame12.CTX",
-    "Version": "0.1.6",
+    "Version": "0.1.7",
     "Source": "winget"
   },
   {
@@ -91440,6 +92106,12 @@
     "Source": "winget"
   },
   {
+    "Name": "summoner",
+    "Id": "hclivess.summoner",
+    "Version": "1.2",
+    "Source": "winget"
+  },
+  {
     "Name": "ww2ogg",
     "Id": "hcs64.ww2ogg",
     "Version": "0.24",
@@ -91586,13 +92258,13 @@
   {
     "Name": "JayJay",
     "Id": "hewig.JayJay",
-    "Version": "0.3.25",
+    "Version": "0.3.26",
     "Source": "winget"
   },
   {
     "Name": "PeriHub",
     "Id": "hex-dump.PeriHub",
-    "Version": "0.17.0",
+    "Version": "0.18.1",
     "Source": "winget"
   },
   {
@@ -91610,7 +92282,7 @@
   {
     "Name": "WinObjEx64",
     "Id": "hfiref0x.WinObjEx64",
-    "Version": "2.1.1",
+    "Version": "2.1.2",
     "Source": "winget"
   },
   {
@@ -91623,6 +92295,12 @@
     "Name": "LNReaderTUI",
     "Id": "hhdtc.LNReaderTUI",
     "Version": "1.1.12",
+    "Source": "winget"
+  },
+  {
+    "Name": "Trayforge",
+    "Id": "hhhhhffd.Trayforge",
+    "Version": "1.0.0",
     "Source": "winget"
   },
   {
@@ -91712,13 +92390,13 @@
   {
     "Name": "Bloxsmith",
     "Id": "holland-built.Bloxsmith",
-    "Version": "3.255.0",
+    "Version": "3.260.0",
     "Source": "winget"
   },
   {
     "Name": "Strata Manager",
     "Id": "hongfaqiu.StrataManager",
-    "Version": "0.2.72",
+    "Version": "0.2.73",
     "Source": "winget"
   },
   {
@@ -91760,13 +92438,13 @@
   {
     "Name": "GPUpad",
     "Id": "houmain.GPUpad",
-    "Version": "4.10.0",
+    "Version": "4.11.0",
     "Source": "winget"
   },
   {
     "Name": "keymapper",
     "Id": "houmain.keymapper",
-    "Version": "5.8.2",
+    "Version": "5.8.3",
     "Source": "winget"
   },
   {
@@ -92132,7 +92810,7 @@
   {
     "Name": "iPlato toolbar",
     "Id": "iPlato.iPlatoToolbar",
-    "Version": "3.8.2725.0",
+    "Version": "3.11.3008.0",
     "Source": "winget"
   },
   {
@@ -92204,7 +92882,7 @@
   {
     "Name": "iTop Easy Desktop",
     "Id": "iTop.iTopEasyDesktop",
-    "Version": "4.5.0.349",
+    "Version": "5.0.0.403",
     "Source": "winget"
   },
   {
@@ -92388,6 +93066,12 @@
     "Source": "winget"
   },
   {
+    "Name": "PastePhoto",
+    "Id": "igarbayo.paste-photo",
+    "Version": "0.4.6",
+    "Source": "winget"
+  },
+  {
     "Name": "MakeBookCLI",
     "Id": "ignatandrei.MakeBookCLI",
     "Version": "8.2024.822.523",
@@ -92414,7 +93098,7 @@
   {
     "Name": "DiffCode",
     "Id": "ihou.DiffCode",
-    "Version": "0.57.0",
+    "Version": "0.63.0",
     "Source": "winget"
   },
   {
@@ -92666,25 +93350,25 @@
   {
     "Name": "CapsNumTray",
     "Id": "itsnateai.CapsNumTray",
-    "Version": "2.6.0",
+    "Version": "2.7.1",
     "Source": "winget"
   },
   {
     "Name": "MWBToggle",
     "Id": "itsnateai.MWBToggle",
-    "Version": "2.5.24",
+    "Version": "2.6.2",
     "Source": "winget"
   },
   {
     "Name": "MicMute",
     "Id": "itsnateai.MicMute",
-    "Version": "2.3.2",
+    "Version": "2.4.3",
     "Source": "winget"
   },
   {
     "Name": "SyncthingPause",
     "Id": "itsnateai.SyncthingPause",
-    "Version": "3.2.18",
+    "Version": "3.3.2",
     "Source": "winget"
   },
   {
@@ -93152,7 +93836,7 @@
   {
     "Name": "163 Music Lyrics",
     "Id": "jitwxs.163MusicLyrics",
-    "Version": "7.3",
+    "Version": "8.1",
     "Source": "winget"
   },
   {
@@ -93314,19 +93998,19 @@
   {
     "Name": "joy",
     "Id": "joyint.joy",
-    "Version": "0.24.2",
+    "Version": "0.25.4",
     "Source": "winget"
   },
   {
     "Name": "jyn",
     "Id": "joyint.jyn",
-    "Version": "0.9.0",
+    "Version": "0.9.3",
     "Source": "winget"
   },
   {
     "Name": "Tunero",
     "Id": "jozuern.Tunero",
-    "Version": "1.8.2",
+    "Version": "1.8.5",
     "Source": "winget"
   },
   {
@@ -93380,7 +94064,7 @@
   {
     "Name": "Kanata GUI",
     "Id": "jtroo.kanata_gui",
-    "Version": "1.12.0",
+    "Version": "1.13.0",
     "Source": "winget"
   },
   {
@@ -93398,7 +94082,7 @@
   {
     "Name": "CoDock",
     "Id": "juejijianghuaa.CoDock",
-    "Version": "0.6.23",
+    "Version": "0.6.24",
     "Source": "winget"
   },
   {
@@ -93510,6 +94194,12 @@
     "Source": "winget"
   },
   {
+    "Name": "RightType",
+    "Id": "k-affan-th.RightType",
+    "Version": "2.7.2",
+    "Source": "winget"
+  },
+  {
     "Name": "k0sctl",
     "Id": "k0sproject.k0sctl",
     "Version": "0.34.0",
@@ -93566,7 +94256,7 @@
   {
     "Name": "Crush",
     "Id": "kalink0.Crush",
-    "Version": "0.27.0",
+    "Version": "0.27.1",
     "Source": "winget"
   },
   {
@@ -93596,7 +94286,7 @@
   {
     "Name": "Cherry Studio",
     "Id": "kangfenmao.CherryStudio",
-    "Version": "2.2.11",
+    "Version": "2.2.12",
     "Source": "winget"
   },
   {
@@ -93686,13 +94376,13 @@
   {
     "Name": "P-ai",
     "Id": "kawayiYokami.P-ai",
-    "Version": "1.1.9",
+    "Version": "1.1.10",
     "Source": "winget"
   },
   {
     "Name": "SimTradeDesk",
     "Id": "kay-ou.SimTradeDesk",
-    "Version": "0.8.3",
+    "Version": "0.8.4",
     "Source": "winget"
   },
   {
@@ -93870,6 +94560,12 @@
     "Source": "winget"
   },
   {
+    "Name": "ImeBadge",
+    "Id": "kimch0627.ImeBadge",
+    "Version": "1.16.0",
+    "Source": "winget"
+  },
+  {
     "Name": "ScreenRecorder",
     "Id": "kimhwan.ScreenRecorder",
     "Version": "3.3.0",
@@ -94010,7 +94706,7 @@
   {
     "Name": "ChordSketch",
     "Id": "koedame.chordsketch",
-    "Version": "0.10.0",
+    "Version": "0.11.0",
     "Source": "winget"
   },
   {
@@ -94065,6 +94761,12 @@
     "Name": "Cartridges",
     "Id": "kramo.Cartridges",
     "Version": "2.12.1",
+    "Source": "winget"
+  },
+  {
+    "Name": "Framecalm",
+    "Id": "krezio.Framecalm",
+    "Version": "0.5.2",
     "Source": "winget"
   },
   {
@@ -94172,7 +94874,7 @@
   {
     "Name": "kache",
     "Id": "kunobi-ninja.kache",
-    "Version": "2.5.1",
+    "Version": "2.6.0",
     "Source": "winget"
   },
   {
@@ -94196,7 +94898,7 @@
   {
     "Name": "Kunobi (Unstable)",
     "Id": "kunobi-ninja.kunobi.Unstable",
-    "Version": "2.0.0-rc.22",
+    "Version": "2.0.0-rc.23",
     "Source": "winget"
   },
   {
@@ -94220,7 +94922,7 @@
   {
     "Name": "RisuAI",
     "Id": "kwaroran.RisuAI",
-    "Version": "2026.10.295",
+    "Version": "2026.12.242",
     "Source": "winget"
   },
   {
@@ -94358,7 +95060,7 @@
   {
     "Name": "CommandCodeGo Manager",
     "Id": "learningdog1.CommandCodeGoManager",
-    "Version": "0.2.17",
+    "Version": "0.2.18",
     "Source": "winget"
   },
   {
@@ -94394,7 +95096,7 @@
   {
     "Name": "PromptHub",
     "Id": "legeling.PromptHub",
-    "Version": "0.7.2",
+    "Version": "0.7.3",
     "Source": "winget"
   },
   {
@@ -94538,7 +95240,7 @@
   {
     "Name": "OpenCodex",
     "Id": "lidge-jun.OpenCodex",
-    "Version": "2.100.34",
+    "Version": "2.100.35",
     "Source": "winget"
   },
   {
@@ -94550,7 +95252,7 @@
   {
     "Name": "lightBench",
     "Id": "lightnet.lightbench",
-    "Version": "0.5.4-beta",
+    "Version": "0.5.5-beta",
     "Source": "winget"
   },
   {
@@ -94820,7 +95522,7 @@
   {
     "Name": "Mako",
     "Id": "loreste.mako",
-    "Version": "0.7.6",
+    "Version": "0.8.0",
     "Source": "winget"
   },
   {
@@ -94970,7 +95672,7 @@
   {
     "Name": "图吧工具箱winui3",
     "Id": "luolangaga.tubatools",
-    "Version": "2.0.0",
+    "Version": "2.0.1",
     "Source": "winget"
   },
   {
@@ -94988,7 +95690,7 @@
   {
     "Name": "DockMapper",
     "Id": "luqiangbo.DockMapper",
-    "Version": "2026.1220.1",
+    "Version": "2026.1224.1",
     "Source": "winget"
   },
   {
@@ -95037,6 +95739,12 @@
     "Name": "lx-music-desktop",
     "Id": "lyswhut.lx-music-desktop",
     "Version": "2.12.7",
+    "Source": "winget"
+  },
+  {
+    "Name": "Flux Launcher",
+    "Id": "m1nuzz.FluxLauncher",
+    "Version": "0.1.146",
     "Source": "winget"
   },
   {
@@ -95096,7 +95804,13 @@
   {
     "Name": "Ghostex",
     "Id": "maddada.Ghostex",
-    "Version": "14.1.0",
+    "Version": "14.2.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "Promethea",
+    "Id": "madirewolf.Promethea",
+    "Version": "0.2.0",
     "Source": "winget"
   },
   {
@@ -95516,7 +96230,7 @@
   {
     "Name": "hvtop",
     "Id": "mazvazzeg.hvtop",
-    "Version": "0.9.2",
+    "Version": "0.9.3",
     "Source": "winget"
   },
   {
@@ -95624,7 +96338,7 @@
   {
     "Name": "karikari",
     "Id": "megamega39.karikari",
-    "Version": "1.9.2",
+    "Version": "1.9.3",
     "Source": "winget"
   },
   {
@@ -95694,6 +96408,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Pulse",
+    "Id": "mercy123xz.Pulse",
+    "Version": "1.2.4",
+    "Source": "winget"
+  },
+  {
     "Name": "Prime95",
     "Id": "mersenne.prime95",
     "Version": "30.19b20",
@@ -95756,7 +96476,7 @@
   {
     "Name": "Snow Shot",
     "Id": "mg-chao.snow-shot",
-    "Version": "1.9.4",
+    "Version": "1.9.6",
     "Source": "winget"
   },
   {
@@ -95930,7 +96650,7 @@
   {
     "Name": "minijinja-cli",
     "Id": "mitsuhiko.minijinja-cli",
-    "Version": "3.0.4",
+    "Version": "3.1.0",
     "Source": "winget"
   },
   {
@@ -96156,15 +96876,21 @@
     "Source": "winget"
   },
   {
+    "Name": "Shardload",
+    "Id": "monurpalan.Shardload",
+    "Version": "0.1.7",
+    "Source": "winget"
+  },
+  {
     "Name": "moq",
     "Id": "moq-dev.moq",
-    "Version": "0.22.7",
+    "Version": "0.22.9",
     "Source": "winget"
   },
   {
     "Name": "moq-relay",
     "Id": "moq-dev.moq-relay",
-    "Version": "0.22.4",
+    "Version": "0.22.6",
     "Source": "winget"
   },
   {
@@ -96284,7 +97010,7 @@
   {
     "Name": "Agency Agents",
     "Id": "msitarzewski.AgencyAgents",
-    "Version": "0.3.2",
+    "Version": "0.3.3",
     "Source": "winget"
   },
   {
@@ -96308,7 +97034,7 @@
   {
     "Name": "ludusavi",
     "Id": "mtkennerly.ludusavi",
-    "Version": "0.31.0",
+    "Version": "0.32.1",
     "Source": "winget"
   },
   {
@@ -96416,7 +97142,7 @@
   {
     "Name": "Rovai AI",
     "Id": "murray17.RovaiAI",
-    "Version": "0.5.26",
+    "Version": "0.5.27",
     "Source": "winget"
   },
   {
@@ -96848,7 +97574,7 @@
   {
     "Name": "N-Air",
     "Id": "niconico.nair.live",
-    "Version": "1.1.20261222-2",
+    "Version": "1.1.20261223-1",
     "Source": "winget"
   },
   {
@@ -96908,7 +97634,7 @@
   {
     "Name": "DeepSeek Harness Desktop",
     "Id": "ningbainb.DeepSeekHarnessDesktop",
-    "Version": "8.0.2",
+    "Version": "8.0.3",
     "Source": "winget"
   },
   {
@@ -97064,7 +97790,7 @@
   {
     "Name": "Alt-Tab Terminator",
     "Id": "ntwind.AltTabTer",
-    "Version": "6.9",
+    "Version": "7.0",
     "Source": "winget"
   },
   {
@@ -97194,6 +97920,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Nacho Viewer",
+    "Id": "nuncaeslupus.NachoViewer",
+    "Version": "0.1.0",
+    "Source": "winget"
+  },
+  {
     "Name": "Silent BT Awake",
     "Id": "nunuvin.SilentBTAwake",
     "Version": "0.0.2",
@@ -97305,6 +98037,12 @@
     "Name": "tiddlywiki-app",
     "Id": "oeyoews.tiddlywiki-app",
     "Version": "4.8.2",
+    "Source": "winget"
+  },
+  {
+    "Name": "MirrorHold",
+    "Id": "offcutworks.MirrorHold",
+    "Version": "2026.12.2",
     "Source": "winget"
   },
   {
@@ -97484,7 +98222,7 @@
   {
     "Name": "WorkSwarm",
     "Id": "openJiuwen.WorkSwarm",
-    "Version": "0.2.10",
+    "Version": "0.2.11",
     "Source": "winget"
   },
   {
@@ -97640,7 +98378,7 @@
   {
     "Name": "astro-sight",
     "Id": "owayo.astro-sight",
-    "Version": "26.12.110",
+    "Version": "26.12.111",
     "Source": "winget"
   },
   {
@@ -97734,6 +98472,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Ration",
+    "Id": "ozkancirak.Ration",
+    "Version": "0.9.1",
+    "Source": "winget"
+  },
+  {
     "Name": "Dark7zip",
     "Id": "ozone10.7zip.Dark",
     "Version": "26.02-0.70.0",
@@ -97760,7 +98504,7 @@
   {
     "Name": "Baudrun",
     "Id": "packetThrower.Baudrun",
-    "Version": "0.17.1",
+    "Version": "0.18.0",
     "Source": "winget"
   },
   {
@@ -97784,7 +98528,7 @@
   {
     "Name": "maxdop",
     "Id": "pagebrooks.maxdop",
-    "Version": "0.2.0",
+    "Version": "0.2.1",
     "Source": "winget"
   },
   {
@@ -97838,7 +98582,7 @@
   {
     "Name": "AIOForge",
     "Id": "patched.AIOForge",
-    "Version": "0.36.0",
+    "Version": "0.40.1",
     "Source": "winget"
   },
   {
@@ -97866,9 +98610,9 @@
     "Source": "winget"
   },
   {
-    "Name": "Deskreen",
+    "Name": "Deskreen CE",
     "Id": "pavlobu.deskreen",
-    "Version": "2.0.4",
+    "Version": "3.2.16",
     "Source": "winget"
   },
   {
@@ -97880,7 +98624,7 @@
   {
     "Name": "Payhere Seller",
     "Id": "payhereinc.PayhereSeller",
-    "Version": "3.7.6",
+    "Version": "3.7.8",
     "Source": "winget"
   },
   {
@@ -97958,7 +98702,7 @@
   {
     "Name": "Waft",
     "Id": "peng2132.WaftMail",
-    "Version": "0.5.8",
+    "Version": "0.5.10",
     "Source": "winget"
   },
   {
@@ -98378,7 +99122,7 @@
   {
     "Name": "VietTelex",
     "Id": "ptrinh.VietTelex",
-    "Version": "1.3.52",
+    "Version": "2.0.0",
     "Source": "winget"
   },
   {
@@ -98414,7 +99158,7 @@
   {
     "Name": "mprocs",
     "Id": "pvolok.mprocs",
-    "Version": "0.11.0",
+    "Version": "0.12.1",
     "Source": "winget"
   },
   {
@@ -98426,13 +99170,13 @@
   {
     "Name": "pyRevit",
     "Id": "pyRevit.pyRevit",
-    "Version": "7.1.0.26319",
+    "Version": "7.2.0.26357",
     "Source": "winget"
   },
   {
     "Name": "pyRevit CLI",
     "Id": "pyRevit.pyRevit.CLI",
-    "Version": "7.1.0.26319",
+    "Version": "7.2.0.26357",
     "Source": "winget"
   },
   {
@@ -98474,7 +99218,7 @@
   {
     "Name": "qBittorrent",
     "Id": "qBittorrent.qBittorrent",
-    "Version": "5.3.1",
+    "Version": "5.3.2",
     "Source": "winget"
   },
   {
@@ -98546,7 +99290,7 @@
   {
     "Name": "奇语言",
     "Id": "qilang.qi",
-    "Version": "2026.12.23-1",
+    "Version": "2026.12.25-3",
     "Source": "winget"
   },
   {
@@ -98582,7 +99326,7 @@
   {
     "Name": "BaiduPCS-Go",
     "Id": "qjfoidnh.BaiduPCS-Go",
-    "Version": "4.0.1",
+    "Version": "4.0.2",
     "Source": "winget"
   },
   {
@@ -98624,7 +99368,7 @@
   {
     "Name": "MarkGo",
     "Id": "quietseek.MarkGo",
-    "Version": "0.7.6",
+    "Version": "0.7.7",
     "Source": "winget"
   },
   {
@@ -98702,7 +99446,7 @@
   {
     "Name": "hoppy",
     "Id": "ractive.hoppy",
-    "Version": "0.10.0",
+    "Version": "0.11.0",
     "Source": "winget"
   },
   {
@@ -98817,6 +99561,12 @@
     "Name": "hx",
     "Id": "raskell-io.hx",
     "Version": "0.11.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "DriveSweep",
+    "Id": "rauell1.DriveSweep",
+    "Version": "0.7.6",
     "Source": "winget"
   },
   {
@@ -99050,13 +99800,13 @@
   {
     "Name": "CoPanda",
     "Id": "rgdevment.CoPanda",
-    "Version": "3.16.0",
+    "Version": "3.17.0",
     "Source": "winget"
   },
   {
     "Name": "TaBear",
     "Id": "rgdevment.LinkUnbound",
-    "Version": "2.20.0",
+    "Version": "2.21.1",
     "Source": "winget"
   },
   {
@@ -99206,7 +99956,7 @@
   {
     "Name": "Libation",
     "Id": "rmcrackan.Libation",
-    "Version": "14.2.5",
+    "Version": "14.3.4",
     "Source": "winget"
   },
   {
@@ -99438,6 +100188,12 @@
     "Source": "winget"
   },
   {
+    "Name": "Decrypt PDFs",
+    "Id": "rukpat.DecryptPDFs",
+    "Version": "2.0.4",
+    "Source": "winget"
+  },
+  {
     "Name": "Clawd on Desk",
     "Id": "rullerzhou-afk.clawd-on-desk",
     "Version": "1.8.1",
@@ -99488,7 +100244,7 @@
   {
     "Name": "rumdl",
     "Id": "rvben.rumdl",
-    "Version": "0.4.3",
+    "Version": "0.4.4",
     "Source": "winget"
   },
   {
@@ -99543,6 +100299,12 @@
     "Name": "Subtitler",
     "Id": "s8sachin.subtitler",
     "Version": "1.5.5",
+    "Source": "winget"
+  },
+  {
+    "Name": "O-Lock",
+    "Id": "sLingli.O-Lock",
+    "Version": "1.5.0",
     "Source": "winget"
   },
   {
@@ -99602,7 +100364,7 @@
   {
     "Name": "Sailry Code",
     "Id": "sailry.SailryCode",
-    "Version": "0.6.2",
+    "Version": "0.7.1",
     "Source": "winget"
   },
   {
@@ -99722,7 +100484,7 @@
   {
     "Name": "Kova",
     "Id": "scarletjess77.Kova",
-    "Version": "0.8.3",
+    "Version": "0.8.4",
     "Source": "winget"
   },
   {
@@ -99776,7 +100538,7 @@
   {
     "Name": "Codem",
     "Id": "sdcxb.Codem",
-    "Version": "1.18.32",
+    "Version": "1.18.35",
     "Source": "winget"
   },
   {
@@ -99878,7 +100640,7 @@
   {
     "Name": "PrintView3D",
     "Id": "sevagjb.PrintView3D",
-    "Version": "0.32.1",
+    "Version": "0.34.0",
     "Source": "winget"
   },
   {
@@ -99926,7 +100688,7 @@
   {
     "Name": "shadPS4",
     "Id": "shadps4-emu.shadPS4",
-    "Version": "0.21.0",
+    "Version": "0.22.0",
     "Source": "winget"
   },
   {
@@ -99944,7 +100706,7 @@
   {
     "Name": "Whatly",
     "Id": "shakaran.whatly",
-    "Version": "7.8.0",
+    "Version": "7.9.2",
     "Source": "winget"
   },
   {
@@ -100004,7 +100766,7 @@
   {
     "Name": "ViceSharp",
     "Id": "sharpninja.ViceSharp",
-    "Version": "1.5.3",
+    "Version": "1.6.0",
     "Source": "winget"
   },
   {
@@ -100058,7 +100820,7 @@
   {
     "Name": "Quill",
     "Id": "shinycake.Quill",
-    "Version": "2026.1222.7499",
+    "Version": "2026.1225.7543",
     "Source": "winget"
   },
   {
@@ -100232,7 +100994,7 @@
   {
     "Name": "hledger",
     "Id": "simonmichael.hledger",
-    "Version": "2.0",
+    "Version": "2.0.2",
     "Source": "winget"
   },
   {
@@ -100275,6 +101037,12 @@
     "Name": "sipgate softphone",
     "Id": "sipgate.sipgatesoftphone",
     "Version": "1.17.19",
+    "Source": "winget"
+  },
+  {
+    "Name": "Wallpy",
+    "Id": "siphyshu.Wallpy",
+    "Version": "3.0.0",
     "Source": "winget"
   },
   {
@@ -100508,13 +101276,13 @@
   {
     "Name": "journal",
     "Id": "solpbc.Journal",
-    "Version": "2.0.118",
+    "Version": "2.0.121",
     "Source": "winget"
   },
   {
     "Name": "solstone",
     "Id": "solpbc.Solstone",
-    "Version": "2.0.83",
+    "Version": "2.0.84",
     "Source": "winget"
   },
   {
@@ -100698,6 +101466,12 @@
     "Source": "winget"
   },
   {
+    "Name": "SpacePie",
+    "Id": "sphrd.SpacePie",
+    "Version": "2.0.1",
+    "Source": "winget"
+  },
+  {
     "Name": "Flying Carpet",
     "Id": "spieglt.FlyingCarpet",
     "Version": "10.0.1",
@@ -100712,7 +101486,7 @@
   {
     "Name": "QuickBuds",
     "Id": "spizganed.QuickBuds",
-    "Version": "6.6.4",
+    "Version": "6.6.6",
     "Source": "winget"
   },
   {
@@ -100856,7 +101630,7 @@
   {
     "Name": "thv",
     "Id": "stacklok.thv",
-    "Version": "0.81.0",
+    "Version": "0.82.0",
     "Source": "winget"
   },
   {
@@ -100928,7 +101702,7 @@
   {
     "Name": "gogcli",
     "Id": "steipete.gogcli",
-    "Version": "0.50.1",
+    "Version": "0.52.0",
     "Source": "winget"
   },
   {
@@ -100941,6 +101715,12 @@
     "Name": "JWMV",
     "Id": "stescobedo92.JWMV",
     "Version": "2.0.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "TicketOCR Studio",
+    "Id": "stescobedo92.TicketOCR",
+    "Version": "1.1.0",
     "Source": "winget"
   },
   {
@@ -101040,6 +101820,12 @@
     "Source": "winget"
   },
   {
+    "Name": "mezura",
+    "Id": "subamanis.mezura",
+    "Version": "3.4.0",
+    "Source": "winget"
+  },
+  {
     "Name": "pong-ball",
     "Id": "subhadeeproy3902.pong-ball",
     "Version": "1.0.1",
@@ -101073,6 +101859,12 @@
     "Name": "Qawl",
     "Id": "sufone.qawl",
     "Version": "0.0.7",
+    "Source": "winget"
+  },
+  {
+    "Name": "Irori Desk",
+    "Id": "sugumura.IroriDesk",
+    "Version": "1.1.2",
     "Source": "winget"
   },
   {
@@ -101288,7 +102080,7 @@
   {
     "Name": "Markview",
     "Id": "szdytom.Markview",
-    "Version": "0.8.0",
+    "Version": "0.8.1",
     "Source": "winget"
   },
   {
@@ -101306,13 +102098,13 @@
   {
     "Name": "DBX",
     "Id": "t8y2.DBX",
-    "Version": "0.6.84",
+    "Version": "0.6.85",
     "Source": "winget"
   },
   {
     "Name": "Motty",
     "Id": "t8y2.Motty",
-    "Version": "0.5.3",
+    "Version": "0.5.8",
     "Source": "winget"
   },
   {
@@ -101522,7 +102314,7 @@
   {
     "Name": "Digital Detox",
     "Id": "telcoray.DigitalDetox",
-    "Version": "2.15.0",
+    "Version": "2.16.0",
     "Source": "winget"
   },
   {
@@ -101966,7 +102758,7 @@
   {
     "Name": "OpenKara",
     "Id": "thedavidweng.OpenKara",
-    "Version": "0.28.2",
+    "Version": "0.29.1",
     "Source": "winget"
   },
   {
@@ -102050,13 +102842,13 @@
   {
     "Name": "EasyMint",
     "Id": "tianemon.EasyMint",
-    "Version": "1.10.4",
+    "Version": "1.11.1",
     "Source": "winget"
   },
   {
     "Name": "EdgeEver",
     "Id": "tianma-if.EdgeEver",
-    "Version": "2.73.0",
+    "Version": "2.75.0",
     "Source": "winget"
   },
   {
@@ -102128,7 +102920,7 @@
   {
     "Name": "2FAGuard",
     "Id": "timokoessler.2FAGuard",
-    "Version": "1.8.4",
+    "Version": "1.9.0",
     "Source": "winget"
   },
   {
@@ -102218,7 +103010,7 @@
   {
     "Name": "Clawmeter",
     "Id": "tnunamak.Clawmeter",
-    "Version": "0.70.0",
+    "Version": "0.70.3",
     "Source": "winget"
   },
   {
@@ -102266,7 +103058,7 @@
   {
     "Name": "fido2-manage",
     "Id": "token2.fido2-manage",
-    "Version": "0.2.3",
+    "Version": "0.2.4",
     "Source": "winget"
   },
   {
@@ -102296,7 +103088,7 @@
   {
     "Name": "cash",
     "Id": "tomcoolpxl.cash",
-    "Version": "2.6.1",
+    "Version": "2.6.2",
     "Source": "winget"
   },
   {
@@ -102788,7 +103580,7 @@
   {
     "Name": "CharacterArc",
     "Id": "uu201.CharacterArc",
-    "Version": "1.24.2",
+    "Version": "1.24.3",
     "Source": "winget"
   },
   {
@@ -102920,7 +103712,7 @@
   {
     "Name": "VCMI",
     "Id": "vcmi.vcmi",
-    "Version": "1.7.5",
+    "Version": "1.8.0",
     "Source": "winget"
   },
   {
@@ -102956,7 +103748,7 @@
   {
     "Name": "YouTube Music for Desktop",
     "Id": "venipa.ytmdesktop",
-    "Version": "1.12.1",
+    "Version": "1.12.2",
     "Source": "winget"
   },
   {
@@ -102998,7 +103790,7 @@
   {
     "Name": "VT Code",
     "Id": "vinhnx.VTCode",
-    "Version": "0.193.0",
+    "Version": "0.194.0",
     "Source": "winget"
   },
   {
@@ -103100,13 +103892,13 @@
   {
     "Name": "柳如烟",
     "Id": "vooccc.Liuruyan",
-    "Version": "2.0.34",
+    "Version": "2.0.35",
     "Source": "winget"
   },
   {
     "Name": "Capsule",
     "Id": "vorgtrom.Capsule",
-    "Version": "1.16.0",
+    "Version": "1.17.0",
     "Source": "winget"
   },
   {
@@ -103136,7 +103928,7 @@
   {
     "Name": "deja-vu",
     "Id": "vshulcz.deja-vu",
-    "Version": "0.26.2",
+    "Version": "0.26.3",
     "Source": "winget"
   },
   {
@@ -103268,7 +104060,7 @@
   {
     "Name": "USKMaker",
     "Id": "walterfr.USKMaker",
-    "Version": "2.15.1",
+    "Version": "2.15.2",
     "Source": "winget"
   },
   {
@@ -103350,6 +104142,12 @@
     "Source": "winget"
   },
   {
+    "Name": "flipfile",
+    "Id": "wcksnrdn.flipfile",
+    "Version": "0.16.0",
+    "Source": "winget"
+  },
+  {
     "Name": "TypR",
     "Id": "we-data-ch.TypR",
     "Version": "0.6.1",
@@ -103382,7 +104180,7 @@
   {
     "Name": "Yobi",
     "Id": "wellstsai.Yobi",
-    "Version": "1.16.0",
+    "Version": "1.17.0",
     "Source": "winget"
   },
   {
@@ -103406,7 +104204,7 @@
   {
     "Name": "WSA-Next",
     "Id": "wesmar.WSA-Next",
-    "Version": "0.5.7",
+    "Version": "0.5.8",
     "Source": "winget"
   },
   {
@@ -103700,7 +104498,7 @@
   {
     "Name": "jellytoast",
     "Id": "wolfgangwarehaus.jellytoast",
-    "Version": "0.2.5",
+    "Version": "0.3.0",
     "Source": "winget"
   },
   {
@@ -103760,7 +104558,7 @@
   {
     "Name": "cc-panes",
     "Id": "wuxiran.CC-Panes",
-    "Version": "0.13.12",
+    "Version": "0.13.13",
     "Source": "winget"
   },
   {
@@ -103808,7 +104606,7 @@
   {
     "Name": "Grok Bot",
     "Id": "xAI.GrokBot",
-    "Version": "1.15.0",
+    "Version": "1.15.1",
     "Source": "winget"
   },
   {
@@ -103832,7 +104630,7 @@
   {
     "Name": "xLights",
     "Id": "xLightsSequencer.xLights",
-    "Version": "2026.23",
+    "Version": "2026.24",
     "Source": "winget"
   },
   {
@@ -104030,7 +104828,7 @@
   {
     "Name": "TokenTracker",
     "Id": "xiufengsun.TokenTracker",
-    "Version": "1.5.67",
+    "Version": "1.5.69",
     "Source": "winget"
   },
   {
@@ -104048,7 +104846,7 @@
   {
     "Name": "Trackhop",
     "Id": "xlollx.Trackhop",
-    "Version": "2.4.6",
+    "Version": "2.5.0",
     "Source": "winget"
   },
   {
@@ -104144,13 +104942,13 @@
   {
     "Name": "g4f-go",
     "Id": "xtekky.g4f-go",
-    "Version": "9.2.9",
+    "Version": "9.3.0",
     "Source": "winget"
   },
   {
     "Name": "g4f-rs",
     "Id": "xtekky.g4f-rs",
-    "Version": "9.2.9",
+    "Version": "9.3.0",
     "Source": "winget"
   },
   {
@@ -104342,7 +105140,7 @@
   {
     "Name": "Alma",
     "Id": "yetone.Alma",
-    "Version": "0.4.2998",
+    "Version": "0.4.3059",
     "Source": "winget"
   },
   {
@@ -104360,7 +105158,7 @@
   {
     "Name": "magpie CLI",
     "Id": "yetone.Magpie.CLI",
-    "Version": "0.1.7198",
+    "Version": "0.1.7576",
     "Source": "winget"
   },
   {
@@ -104390,7 +105188,7 @@
   {
     "Name": "culebra",
     "Id": "yhirose.culebra",
-    "Version": "0.12.0",
+    "Version": "0.12.1",
     "Source": "winget"
   },
   {
@@ -104498,7 +105296,7 @@
   {
     "Name": "Rikkahub",
     "Id": "yuh-G.RikkaHub",
-    "Version": "2.0.0-preview-v8",
+    "Version": "2.0.0-preview-v9",
     "Source": "winget"
   },
   {
@@ -104516,7 +105314,7 @@
   {
     "Name": "CoreInstaller.exe",
     "Id": "yummyzzzz.CoreInstaller",
-    "Version": "2.2",
+    "Version": "2.3.0.0",
     "Source": "winget"
   },
   {
@@ -104565,6 +105363,12 @@
     "Name": "Cumulonimbus",
     "Id": "z-------------.cpod.Pre-release",
     "Version": "1.3.0",
+    "Source": "winget"
+  },
+  {
+    "Name": "GitHub PR Check",
+    "Id": "z-x.GitHubPRCheck",
+    "Version": "0.1.2",
     "Source": "winget"
   },
   {
@@ -104648,7 +105452,7 @@
   {
     "Name": "LogExpert",
     "Id": "zarunbal.LogExpert",
-    "Version": "1.50.0",
+    "Version": "1.60.0",
     "Source": "winget"
   },
   {
@@ -104714,7 +105518,7 @@
   {
     "Name": "Konjugate",
     "Id": "zenineasa.Konjugate",
-    "Version": "3.0.9",
+    "Version": "3.1.1",
     "Source": "winget"
   },
   {
@@ -104792,7 +105596,7 @@
   {
     "Name": "SoloMD",
     "Id": "zhitong.SoloMD",
-    "Version": "5.6.8",
+    "Version": "5.7.1",
     "Source": "winget"
   },
   {
